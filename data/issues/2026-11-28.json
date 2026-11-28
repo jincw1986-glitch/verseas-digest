@@ -861,6 +861,124 @@
       "name": "书籍与作家",
       "items": [
         {
+          "headline": "勒卡雷笔下的史迈利来到美国，哈卡韦新作《The Taper Man》推出大字版",
+          "summary": "英国作家尼克·哈卡韦续写约翰·勒卡雷的史迈利系列，《The Taper Man》美国版于11月17日出版，大字版于11月24日推出。新作将时间设在1965年，史迈利追查一起反情报案件，线索从赫尔辛基延伸到洛杉矶。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "企鹅兰登：作品及各版本日期",
+              "url": "https://www.penguinrandomhouse.com/books/865730/the-taper-man-by-nick-harkaway/9798217356249/"
+            }
+          ],
+          "image": {
+            "url": "https://images3.penguinrandomhouse.com/cover/9798217414109",
+            "credit": "《The Taper Man》大字版书封，企鹅兰登出版社。"
+          },
+          "glossary": [
+            {
+              "term": "乔治·史迈利",
+              "type": "person",
+              "explanation": "乔治·史迈利是约翰·勒卡雷创作的虚构英国情报人员。尼克·哈卡韦在这部续作中把他的调查推进到冷战时期的美国。"
+            }
+          ]
+        },
+        {
+          "headline": "菲律宾帕兰卡文学奖揭晓，两名作家分获儿童短篇与电影剧本二等奖",
+          "summary": "第76届菲律宾帕兰卡文学奖于11月24日颁发，圣托马斯大学公布两位校友的获奖情况。史蒂文·马修·索利斯凭《Five Months Before Christmas》获儿童短篇类二等奖，约瑟夫·安德鲁·阿韦略凭《VL During the End of the World》获电影剧本类二等奖。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "圣托马斯大学：两位作者及获奖作品",
+              "url": "https://www.ust.edu.ph/thomasian-alumni-reap-plums-in-76th-carlos-palanca-memorial-awards-for-literature/"
+            },
+            {
+              "name": "帕兰卡文学奖：第76届评奖类别及规则",
+              "url": "https://palancaawards.com.ph/press-releases/76th-palanca-awards-issues-call-for-entries/"
+            }
+          ],
+          "image": {
+            "url": "https://www.ust.edu.ph/wp-content/uploads/2026/11/image-64.png?image=1",
+            "credit": "圣托马斯大学发布的本届帕兰卡文学奖报道配图。"
+          },
+          "glossary": [
+            {
+              "term": "帕兰卡文学奖",
+              "type": "award",
+              "explanation": "该文学奖于1950年在菲律宾设立。奖项设有小说、短篇、诗歌和剧本等类别。"
+            }
+          ]
+        },
+        {
+          "headline": "曾译介佩索阿的诗人费拉里出版多语诗集《Mud Songs》",
+          "summary": "Fence Books于11月24日出版帕特里西奥·费拉里的《Mud Songs: Elsehere Book I》，这是其多语诗歌三部曲的第一册。诗集在西班牙语、英语和意大利语之间切换，围绕迁徙、家族记忆与失落展开。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "Itasca Books：发行资料及作者简介",
+              "url": "https://itascabooks.com/collections/all-books/products/mud-songs-elsehere-book-i-1"
+            },
+            {
+              "name": "美国文学杂志与出版社协会：11月新书",
+              "url": "https://www.clmp.org/news/books-launching-in-november-2026/"
+            }
+          ],
+          "image": {
+            "url": "https://itascabooks.com/cdn/shop/files/9781944380298ita_19d4bae3-9689-4d39-a299-672294dc4db1.jpg?v=1783442631&width=1445",
+            "credit": "《Mud Songs: Elsehere Book I》书封，Fence Books／Itasca Books。"
+          },
+          "glossary": [
+            {
+              "term": "帕特里西奥·费拉里",
+              "type": "person",
+              "explanation": "费拉里是诗人、文学译者和编辑，曾参与出版费尔南多·佩索阿多个异名人物的英语译本。《Mud Songs》获选入2026年Fence现代诗人系列。"
+            }
+          ]
+        },
+        {
+          "headline": "林恩·卡洪新推小镇推理《New Year, New Murder》，电子版先行",
+          "summary": "美国作家林恩·卡洪的《New Year, New Murder》于11月24日发行电子版，出版社将平装版列在12月15日。故事发生在加州海边小镇，两家餐馆争夺新年游行席位，一宗命案让经营书咖的吉尔卷入调查。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Kensington：小说简介和版本日期",
+              "url": "https://www.kensingtonbooks.com/shop/new-year-new-murder/"
+            }
+          ],
+          "image": {
+            "url": "https://images.penguinrandomhouse.com/cover/9781516112227",
+            "credit": "《New Year, New Murder》平装版书封，Kensington／Lyrical Press。"
+          },
+          "glossary": [
+            {
+              "term": "Tourist Trap Mystery",
+              "type": "term",
+              "explanation": "这是林恩·卡洪创作的系列推理小说。系列设定在加州小镇，以经营咖啡书店的吉尔·加德纳·金为主人公。"
+            }
+          ]
+        },
+        {
+          "headline": "萨拉·德里斯科尔出版《Killer Abyss》，搜救犬系列走进肯塔基洞穴",
+          "summary": "萨拉·德里斯科尔的《Killer Abyss》于11月24日推出精装及电子版。小说写一名少女失踪后，联邦调查局训导员梅格和搜救犬霍克沿线索进入肯塔基州的猛犸洞。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Kensington：出版日期与情节简介",
+              "url": "https://www.kensingtonbooks.com/shop/killer-abyss/"
+            }
+          ],
+          "image": {
+            "url": "https://images.penguinrandomhouse.com/cover/9781496756336",
+            "credit": "《Killer Abyss》精装版书封，Kensington。"
+          },
+          "glossary": [
+            {
+              "term": "猛犸洞国家公园",
+              "type": "term",
+              "explanation": "猛犸洞国家公园位于美国肯塔基州，是小说搜救行动的主要背景。书中梅格与拉布拉多犬霍克沿着失踪少女的线索进入洞穴。"
+            }
+          ]
+        },
+        {
           "headline": "苏黎世乔伊斯基金会新展厅重访《尤利西斯》的出版过程",
           "summary": "苏黎世乔伊斯基金会把新展厅的开放活动安排在当地11月27日晚。首个特展回顾美国书商西尔维娅·比奇如何与第戎的印刷商合作、筹措印刷资金，并在1922年于巴黎出版《尤利西斯》。",
           "importance": "routine",

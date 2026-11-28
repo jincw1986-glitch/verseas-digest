@@ -463,8 +463,10 @@ def check_issue(issue: dict, path: Path, index_date: str | None) -> None:
                     label = item.get("handle") if isinstance(item, dict) else None
                     check_joke(item, f"{section_where} / {label or f'第{index}条'}")
             continue
-        if not isinstance(items, list) or not (4 <= len(items) <= 7):
-            error(f"{section_where}: 新闻栏目大约 5 则，允许 4 到 7 则")
+        expanded_books = expected == "书籍与作家" and date is not None and date >= "2026-11-28"
+        minimum, maximum = (7, 10) if expanded_books else (4, 7)
+        if not minimum <= len(items) <= maximum:
+            error(f"{section_where}: 允许 {minimum} 到 {maximum} 则新闻，实际为 {len(items)} 则")
             continue
         for index, item in enumerate(items, start=1):
             headline = item.get("headline") if isinstance(item, dict) else None
