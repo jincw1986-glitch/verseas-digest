@@ -158,14 +158,14 @@ def check_image(image: dict, where: str) -> None:
         error(f"{where}: image.url 必须是 https 地址")
 
 
-def check_item(item: object, where: str) -> None:
+def check_item(item: object, where: str, *, needs_china_comparison: bool = False) -> None:
     if not isinstance(item, dict):
         error(f"{where}: 条目必须是对象")
         return
     check_no_extra(item, {"headline", "summary", "sources", "image", "glossary", "importance"}, where)
     if "importance" in item and item["importance"] not in ("major", "notable", "routine"):
         error(f"{where}: importance 只能为 major、notable 或 routine")
-    headline = require_string(item, "headline", where)
+    require_string(item, "headline", where)
     summary = require_string(item, "summary", where)
     if summary is not None:
         count = count_sentences(summary)
@@ -214,8 +214,8 @@ def check_item(item: object, where: str) -> None:
             count = count_sentences(explanation)
             if count < 2 or count > 4:
                 error(f"{entry_where}: explanation 须为 2 到 4 句，实际 {count} 句：{explanation}")
-    if headline is None:
-        return
+    if needs_china_comparison and "中国对照" not in seen_terms:
+        error(f"{where}: 经济与市场条目须在 glossary 中加入「中国对照」")
 
 
 def check_joke(joke: object, where: str) -> None:
@@ -463,13 +463,19 @@ def check_issue(issue: dict, path: Path, index_date: str | None) -> None:
                     label = item.get("handle") if isinstance(item, dict) else None
                     check_joke(item, f"{section_where} / {label or f'第{index}条'}")
             continue
-        if not isinstance(items, list) or not (4 <= len(items) <= 7):
-            error(f"{section_where}: 新闻栏目大约 5 则，允许 4 到 7 则")
+        expanded_books = expected == "书籍与作家" and date is not None and date >= "2026-11-28"
+        minimum, maximum = (7, 10) if expanded_books else (4, 7)
+        if not minimum <= len(items) <= maximum:
+            error(f"{section_where}: 允许 {minimum} 到 {maximum} 则新闻，实际为 {len(items)} 则")
             continue
         for index, item in enumerate(items, start=1):
             headline = item.get("headline") if isinstance(item, dict) else None
             label = headline if isinstance(headline, str) and headline else f"第{index}条"
-            check_item(item, f"{section_where} / {label}")
+            check_item(
+                item,
+                f"{section_where} / {label}",
+                needs_china_comparison=expected == "经济与市场" and date is not None and date >= "2026-11-28",
+            )
 
 
 def check_index(index: dict) -> list[tuple[str, str, Path]]:
