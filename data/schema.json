@@ -192,10 +192,21 @@
         "items": {
           "type": "array",
           "minItems": 4,
-          "maxItems": 7,
+          "maxItems": 10,
+          "description": "书籍与作家从 2026-11-28 起每期 7 到 10 则，旧期使用原有 4 到 7 则。日期门槛由出刊校验脚本检查。",
           "items": {
             "$ref": "#/$defs/item"
           }
+        }
+      },
+      "if": {
+        "properties": {
+          "name": { "const": "书籍与作家" }
+        }
+      },
+      "else": {
+        "properties": {
+          "items": { "maxItems": 7 }
         }
       }
     },

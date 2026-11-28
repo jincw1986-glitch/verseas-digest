@@ -8,34 +8,50 @@ final class DigestModel: ObservableObject {
     @Published private var archivedSectionNames: [IndexEntry: [String]] = [:]
     @Published private(set) var isRefreshing = false
     @Published private(set) var banner: String?
+    @Published private(set) var refreshStatus: String?
 
     private let repository: DigestRepository
 
     init(repository: DigestRepository = .shared) {
         self.repository = repository
         index = repository.loadIndex()
-        if let latest = index?.issues.first, let issue = repository.loadIssue(latest) {
-            issues[latest.date] = issue
+        for entry in index?.issues ?? [] {
+            if let issue = repository.loadIssue(entry) {
+                issues[entry.date] = issue
+                break
+            }
         }
     }
 
     var latestIssue: DigestIssue? {
-        guard let date = index?.issues.first?.date else { return nil }
-        return issues[date]
+        index?.issues.lazy.compactMap { self.issues[$0.date] }.first
     }
 
     func refresh() async {
         if isRefreshing { return }
         isRefreshing = true
         defer { isRefreshing = false }
+        let previous = latestIssue
+        refreshStatus = nil
         do {
             let fetched = try await repository.fetchIndex()
-            index = fetched
-            var wanted = Set(issues.keys)
-            if let latest = fetched.issues.first?.date {
-                wanted.insert(latest)
+            guard let entry = fetched.issues.first else {
+                banner = "线上目录暂时没有简报。"
+                return
             }
-            for entry in fetched.issues where wanted.contains(entry.date) {
+            let latest = try await repository.fetchIssue(entry)
+            try Task.checkCancellation()
+            let cachedEditions = Set(issues.keys)
+            issues[latest.date] = latest
+            index = fetched
+            banner = nil
+            let changed = previous != latest
+            refreshStatus = "\(changed ? "已更新" : "已是最新") · \(ChineseDate.string(from: latest.date))"
+            if let previous, changed, latest.date >= previous.date {
+                await ReminderSettings.notifyOfUpdate(date: latest.date)
+            }
+            for entry in fetched.issues.dropFirst() where cachedEditions.contains(entry.date) {
+                if Task.isCancelled { return }
                 do {
                     issues[entry.date] = try await repository.fetchIssue(entry)
                 } catch {
@@ -44,12 +60,8 @@ final class DigestModel: ObservableObject {
                     }
                 }
             }
-            if let latest = fetched.issues.first?.date, issues[latest] == nil {
-                banner = "最新一期暂时无法打开，请下拉重试。"
-            } else {
-                banner = nil
-            }
         } catch {
+            if Task.isCancelled { return }
             if index == nil {
                 index = repository.loadIndex()
             }
@@ -60,9 +72,9 @@ final class DigestModel: ObservableObject {
                     }
                 }
             }
-            banner = issues.isEmpty
-                ? "无法获取简报，请检查网络后下拉重试。"
-                : "暂时连不上线上数据，正在显示已保存在这台手机上的简报。"
+            banner = latestIssue == nil
+                ? "刷新失败，未能读取线上简报。请检查网络后重试。"
+                : "刷新失败，正在显示手机上保存的简报。"
         }
     }
 

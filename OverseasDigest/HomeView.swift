@@ -93,6 +93,10 @@ struct DigestOverview: View {
                     Text(banner)
                         .font(.footnote)
                         .foregroundStyle(.secondary)
+                } else if showsRefresh, let status = model.refreshStatus {
+                    Text(status)
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
                 }
                 if let section = issue.sections.first(where: { $0.photo != nil }), let photo = section.photo {
                     dailyPhoto(photo, section: section)
