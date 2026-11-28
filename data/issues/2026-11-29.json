@@ -1,0 +1,1177 @@
+{
+  "date": "2026-11-29",
+  "title": "2026年11月29日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "哈勃看见一条横过星系的星光长棒",
+        "interpretation": "哈勃望远镜从接近正面的方向看见了棒旋星系NGC 4394。把视线放在画面中央，会看到明亮的核心及横贯盘面的浅黄色长棒，两侧向外舒展的旋臂则带有暗色尘带和蓝、粉色的斑点。\n\n这种长棒并非星系外围的一条线，而是盘内许多恒星的轨道共同形成的结构。恒星盘不稳定时，原本近圆的部分轨道可能被拉长，这是一种解释。我们身在银河系内部，不能从正上方拍摄银河系全貌；这张外星系照片提供了一个直观的对照。\n\n欧洲航天局与哈勃团队11月24日发布了这幅多波段图像，把不同观测项目获得的数据合在一起。较早一批数据来自对附近星系M85的观测，NGC 4394恰好落进另一台仪器的视场；新观测则用于研究星系团中恒星形成如何减弱。图里的亮点不只是装饰，也让研究人员能比较不同星团。",
+        "image": {
+          "url": "https://cdn.esahubble.org/archives/images/screen/potm2611a.jpg",
+          "credit": "NGC 4394的可见光和其他波段合成观测图，2026年11月24日发布。ESA/Hubble & NASA, E. Peng, D. Thilker and the MAUVE-HST Team，CC BY 4.0；https://creativecommons.org/licenses/by/4.0/。"
+        },
+        "sources": [
+          {
+            "name": "欧洲空间局与哈勃观测团队",
+            "url": "https://esahubble.org/images/potm2611a/"
+          },
+          {
+            "name": "ESA/Hubble图像许可",
+            "url": "https://esahubble.org/copyright/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "乌克兰多地遭无人机袭击，官方通报至少10名平民死亡",
+          "summary": "乌克兰地方官员11月28日通报，新一轮俄方无人机袭击在多地造成至少10名平民死亡，基辅及敖德萨等地报告住宅或能源设施受损。死亡数字为美联社依据各地通报汇总。",
+          "importance": "major",
+          "sources": [
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/7b90073462b64e1936285ec6bcf62cd2"
+            },
+            {
+              "name": "半岛电视台",
+              "url": "https://www.aljazeera.com/amp/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kyiv_skyline_%2815688086793%29.jpg/960px-Kyiv_skyline_%2815688086793%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "基辅天际线，2015年资料图，非袭击现场。Sergey Galyonkin / Wikimedia Commons，CC BY-SA 2.0；https://creativecommons.org/licenses/by-sa/2.0/。"
+          },
+          "glossary": [
+            {
+              "term": "变电站",
+              "type": "term",
+              "explanation": "变电站在不同电压等级的输配电线路间转换电压。设施受损可造成供电中断，但停电范围还取决于备用线路和抢修进度。"
+            },
+            {
+              "term": "地方伤亡通报",
+              "type": "concept",
+              "explanation": "记者常汇总各州、市及救援部门分别发布的数字。救援仍在进行时，初步人数会调整，也不应把不同日期的数字直接相加。"
+            }
+          ]
+        },
+        {
+          "headline": "无国界医生称两名加沙诊所工作人员在空袭中死亡",
+          "summary": "无国界医生11月28日说，前一晚以军袭击加沙城一处诊所时，两名值班警卫死亡，机构将于当地29日暂停该诊所医疗服务。以军确认发动袭击并指两人与哈马斯有关，无国界医生称两人为未携武器的雇员，美联社报道以军未提供佐证。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "无国界医生声明",
+              "url": "https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city"
+            },
+            {
+              "name": "美联社：双方说法",
+              "url": "https://apnews.com/article/088cd858cd7def5c2c2296882e6e5be4"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Gaza_City.JPG/960px-Gaza_City.JPG?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "加沙城全景，2007年资料图，不代表战后城市状态或事发诊所。OneArmedMan / Wikimedia Commons，公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "无国界医生",
+              "type": "org",
+              "explanation": "这一人道组织在冲突与灾难地区运营诊所，提供医疗照护。它在声明中说，这处诊所提供伤口处理、孕产和心理健康等服务。"
+            },
+            {
+              "term": "暂停医疗服务",
+              "type": "concept",
+              "explanation": "这里指该组织宣布暂停加沙城这一处诊所的医疗活动。声明没有说加沙其他诊所或医院也一同关停。"
+            }
+          ]
+        },
+        {
+          "headline": "台湾地方选举开票，国民党与民进党各赢三席直辖市市长",
+          "summary": "台湾11月28日举行地方选举，国民党保住台北，民进党赢回台中，双方在六个直辖市各赢三席市长。结果是地方职务选举，不改变现有领导人任期。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "中央选举委员会开票查询",
+              "url": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html?cr=0"
+            },
+            {
+              "name": "路透社",
+              "url": "https://theprint.in/world/ruling-party-makes-gains-in-taiwan-local-elections-watched-by-china/3111936/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Top_of_Taipei_City_Hall_and_Taipei_101_20240506.png/960px-Top_of_Taipei_City_Hall_and_Taipei_101_20240506.png?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "台北市政大楼与台北101，2024年资料图，非投票现场。台北市政府性别平等办公室 / Wikimedia Commons，政府网站资料开放授权；https://www.oge.gov.taipei/News_Content.aspx?ccms_cs=1&n=50F733DEB2A5BAF1&s=CA20E3189B6D6518&sms=530DBF632BB920FF。"
+          },
+          "glossary": [
+            {
+              "term": "六都",
+              "type": "term",
+              "explanation": "指台北、新北、桃园、台中、台南和高雄六个直辖市。六都结果不包括其他县市，也不等同于台湾地区整体得票。"
+            },
+            {
+              "term": "九合一地方选举",
+              "type": "term",
+              "explanation": "这是同日选出市长、地方议员和村里长等九种地方公职的通称。各类职务分别投票，不能把市长票与议员票合并计算。"
+            }
+          ]
+        },
+        {
+          "headline": "加拿大最高法院维持魁北克世俗法多数规定，省议员遮面限制失效",
+          "summary": "加拿大最高法院11月27日裁定，魁北克《国家世俗法》大体有效，受覆盖的公立学校教师、警员等在工作时仍不得佩戴宗教标志。要求露出面部的条款仅在适用于该省国民议会议员时失效，因为它侵犯了宪章保障的民主权利。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "加拿大最高法院",
+              "url": "https://scc-csc.ca/judgments-jugements/cb/2026/41231/"
+            },
+            {
+              "name": "加拿大宪章",
+              "url": "https://laws-lois.justice.gc.ca/eng/Const/FullText.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Supreme_Court_of_Canada_building.jpg/960px-Supreme_Court_of_Canada_building.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "渥太华加拿大最高法院，2026年8月资料图。Hayden Soloviev / Wikimedia Commons，CC BY 4.0；https://creativecommons.org/licenses/by/4.0/。"
+          },
+          "glossary": [
+            {
+              "term": "宪章第33条",
+              "type": "term",
+              "explanation": "联邦议会或省立法机构可用明文声明，让一部法律在最长五年内不受宪章指定权利条款的约束，声明可以续期。选举和参选等第3条权利不在其中。"
+            },
+            {
+              "term": "魁北克《国家世俗法》",
+              "type": "term",
+              "explanation": "魁北克2019年通过的省法，约束部分公职人员工作时佩戴宗教标志。另有露出面部的规定，这次判决仅排除了它对省议员的适用。"
+            }
+          ]
+        },
+        {
+          "headline": "阿尔巴尼亚首都示威出现冲突，反对党要求总理辞职",
+          "summary": "阿尔巴尼亚首都地拉那11月28日出现反政府示威和警民冲突，反对派要求总理埃迪·拉马辞职。美联社报道，这是5月以来持续多轮的示威之一，最初的争议涉及南部海岸一项旅游开发计划。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/6f9308aae6e5919cdd8b921c1e1287e3"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Tirana_city_hall_-_Skanderbeg_square.jpg",
+            "credit": "地拉那市政厅和斯坎德培广场，2008年资料图，非示威现场。Martijn Munneke / Wikimedia Commons，CC BY 2.0；https://creativecommons.org/licenses/by/2.0/。"
+          },
+          "glossary": [
+            {
+              "term": "地拉那",
+              "type": "term",
+              "explanation": "地拉那是阿尔巴尼亚首都及主要行政中心。议会和总理府都在该市，因此全国性政治示威常在市中心举行。"
+            },
+            {
+              "term": "阿尔巴尼亚社会党",
+              "type": "org",
+              "explanation": "它是总理埃迪·拉马所在政党。在议会制下，反对派要求政府下台的政治诉求与议会或选举程序不同。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "德国联邦议院通过2027年预算和临时电力税调降案",
+          "summary": "德国联邦议院11月27日通过2027年核心预算，计划支出5559.4亿欧元、净借款1229.7亿欧元。下院另通过配套法案，拟将2027年标准电力税从每兆瓦时20.50欧元降至1欧元，方案不等于家庭账单已经下调。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "德国联邦议院",
+              "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-dritte-lesung-1232350"
+            },
+            {
+              "name": "德国联邦政府",
+              "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/stromsteuer-spritpreisdeckel-2461514"
+            },
+            {
+              "name": "中国2026年预算报告",
+              "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202603/t20260316_3985331.htm"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Reichstag_building_fa%C3%A7ade.jpg/960px-Reichstag_building_fa%C3%A7ade.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "柏林国会大厦，2026年10月资料图。Gravitatas / Wikimedia Commons，CC0 1.0；https://creativecommons.org/publicdomain/zero/1.0/。"
+          },
+          "glossary": [
+            {
+              "term": "联邦核心预算",
+              "type": "term",
+              "explanation": "它列出联邦政府的常规收入、支出和借款。比较不同年度数字时，要看是否计入另行列账的专项基金。"
+            },
+            {
+              "term": "电力税",
+              "type": "term",
+              "explanation": "电力税按用电量征收，与供电公司报出的电能价格不同。法案估算年用电3000度的家庭含税支出可少约69欧元，但账单还受其他费用影响。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国财政部预算报告分列中央和地方预算，并区分一般公共预算、政府性基金预算等口径。德国这笔数字是联邦核心预算，不宜直接和中国全国一般公共预算相除作比较。"
+            }
+          ]
+        },
+        {
+          "headline": "台湾核能政策公投通过，核三厂重启仍须审查",
+          "summary": "台湾11月28日核能政策公投开票结果为7434677票赞成、4557768票反对，赞成票占有效票61.99%、占有投票权者37.17%，达到两项门槛。有关部门须采取政策后续措施，但屏东核三厂仍需完成安全审查，公投本身不等于发放运转执照。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "中央社：中选会公布开票",
+              "url": "https://www.cna.com.tw/news/aipl/202611290009.aspx"
+            },
+            {
+              "name": "公民投票法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=d0020050"
+            },
+            {
+              "name": "核能安全委员会",
+              "url": "https://www.nusc.gov.tw/newsdetail/headline/7675.html"
+            },
+            {
+              "name": "中国大陆核安全许可程序",
+              "url": "https://www.mee.gov.cn/gzk/gz/202112/t20211214_964042.shtml"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Hengchun_Taiwan_Maanshan-Nuclear-Power-Plant-01.jpg/960px-Hengchun_Taiwan_Maanshan-Nuclear-Power-Plant-01.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "屏东恒春核三厂，2015年12月31日资料图。Photo by CEphoto, Uwe Aranas / Wikimedia Commons，CC BY-SA 3.0；https://creativecommons.org/licenses/by-sa/3.0/。"
+          },
+          "glossary": [
+            {
+              "term": "公投双门槛",
+              "type": "concept",
+              "explanation": "有效赞成票须多于有效反对票，而且须达到有投票权者总数的四分之一。后一门槛的分母包括未投票者。"
+            },
+            {
+              "term": "核三厂再运转审查",
+              "type": "term",
+              "explanation": "监管机构9月核准的是台电的准备计划，不是运行执照。台电仍需完成后续工作，提交执行结果及安全技术报告接受审查。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国大陆也设有民用核电厂运行的安全许可程序，由监管机构审查。两地制度不同，但对照时都要区分能源政策表态与针对单个核设施授予的运行许可。"
+            }
+          ]
+        },
+        {
+          "headline": "感恩节后美股半日上涨，同日沪指涨约3.7%",
+          "summary": "美股11月27日缩短交易，标普500指数涨约1.6%，纳斯达克综合指数当天涨约2.3%、全周累计涨6.7%。在较早收盘的亚洲市场，沪指同日涨约3.7%，国务院常务会议当天提出加大稳市支持。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美联社：指数收盘",
+              "url": "https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2"
+            },
+            {
+              "name": "美联社：市场收盘",
+              "url": "https://apnews.com/article/c7ef10c1dbc5fa09668bd4fe0729c613"
+            },
+            {
+              "name": "证监会：国务院常务会议",
+              "url": "https://www.csrc.gov.cn/csrc/c100028/c7673432/content.shtml"
+            },
+            {
+              "name": "海湾时报：亚洲市场收盘",
+              "url": "https://www.gulf-times.com/gulf-times/uploads/pdf/2026/11/28/business-20261128-1-1795816939.pdf?ts=1795816939"
+            },
+            {
+              "name": "上海证券交易所交易时段",
+              "url": "https://english.sse.com.cn/start/trading/schedule/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/New_York_Stock_Exchange_August_2017_04.jpg/960px-New_York_Stock_Exchange_August_2017_04.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "纽约证券交易所外观，2017年资料图。Arild Vågen / Wikimedia Commons，CC BY-SA 4.0；https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "glossary": [
+            {
+              "term": "纳斯达克综合指数",
+              "type": "term",
+              "explanation": "该指数覆盖纳斯达克市场大量上市证券，科技公司的权重较高。它和只选一部分大型非金融公司的纳斯达克100指数不同。"
+            },
+            {
+              "term": "半日交易",
+              "type": "term",
+              "explanation": "感恩节后首个交易日，美国主要股票交易所提前收盘。交易窗口缩短，但当日涨跌仍按前一交易日与当天收盘值比较。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "上交所普通股票竞价时段分上午和下午，下午收盘集合竞价到北京时间15时。沪指收盘早于纽约当天开盘，两个市场同日上涨并不意味着互相追随。"
+            }
+          ]
+        },
+        {
+          "headline": "西班牙预估明年缴费型养老金提高3.5%",
+          "summary": "西班牙社会保障主管部门11月27日估计，2027年约1060万笔缴费型养老金上调3.5%，涉及约960万人。该估算使用11月物价初值，最终调整仍须等正式数据和程序。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "西班牙社会保障部",
+              "url": "https://www.inclusion.gob.es/w/mas-de-10-6-millones-de-pensiones-contributivas-subiran-el-3-5-y-las-minimas-y-no-contributivas-lo-haran-entre-el-8-8-y-el-14-2-en-2027"
+            },
+            {
+              "name": "中国2025年基本养老金调整通知",
+              "url": "https://app.www.gov.cn/govdata/gov/202507/10/532540/article.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Madrid-_Puerta_del_Sol.jpg/960px-Madrid-_Puerta_del_Sol.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "西班牙马德里太阳门广场，资料图。Jorge Franganillo / Wikimedia Commons，CC BY 2.0；https://creativecommons.org/licenses/by/2.0/。"
+          },
+          "glossary": [
+            {
+              "term": "缴费型养老金",
+              "type": "term",
+              "explanation": "领取资格和金额通常与劳动者以往的社会保障缴费记录有关。一个人可能领取不止一笔给付，因此养老金笔数和人数不是同一统计。"
+            },
+            {
+              "term": "养老金指数化",
+              "type": "concept",
+              "explanation": "按法定规则把养老金调整与物价变化挂钩，用意是维护购买力。这里的3.5%是全年通胀计算口径的初步结果，不是11月单月同比。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "例如中国2025年退休人员基本养老金调整使用定额、挂钩和适当倾斜相结合的办法，多缴长缴者可按规则体现差别。西班牙这次公布的3.5%是缴费型养老金按物价口径计算的初值，和中国个体最后实际增幅不能直接同比。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "智利检察署指控苹果限制iOS应用分发和付款",
+          "summary": "智利国家经济检察署11月26日宣布，已向竞争法庭请求对苹果处以折合逾8000万美元罚款，并要求允许其他安装渠道和数字商品付款方式。检察署称电商Mercado Libre曾无法在应用内销售含流媒体的会员计划或链接到购买页，后来虽可销售但仍不能在应用内推广，目前未见裁决。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "智利国家经济检察署",
+              "url": "https://www.fne.gob.cl/fne-acusa-a-apple-por-abuso-de-posicion-dominante-y-pide-al-tdlc-multa-de-us-80-millones/"
+            },
+            {
+              "name": "检察署诉状",
+              "url": "https://www.fne.gob.cl/wp-content/uploads/2026/11/Requerimiento_FNE_en_contra_de_Apple_Inc_vf.pdf"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Apple_store_fifth_avenue.jpg/960px-Apple_store_fifth_avenue.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "纽约第五大道苹果零售店，2006年资料图，非智利案现场。Ed Uthman, MD / Wikimedia Commons，CC BY-SA 2.5；https://creativecommons.org/licenses/by-sa/2.5/。"
+          },
+          "glossary": [
+            {
+              "term": "应用侧载",
+              "type": "term",
+              "explanation": "指从官方应用商店以外的渠道安装应用，例如开发者网站或第三方商店。是否开放以及是否需要审核，取决于当地规则与平台安排。"
+            },
+            {
+              "term": "禁止引导外部付款",
+              "type": "concept",
+              "explanation": "指限制开发者在应用内提示或链接到其他支付渠道。禁止外链与强制使用平台的应用内付款系统是不同的限制，智利检察署要求同时处理。"
+            }
+          ]
+        },
+        {
+          "headline": "芬兰IQM接到韩国数据中心54量子比特设备订单",
+          "summary": "芬兰IQM与韩国QAI于11月25日公布量子计算设备订单，双方预计2027年底前在首尔数据中心交付和安装。QAI拟在运行后把设备纳入云服务，目前尚未交付。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "IQM公告",
+              "url": "https://iqm.gcs-web.com/news-releases/news-release-details/iqm-quantum-computers-partners-qai-south-korean-quantum-ai"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Seoul_panorama_from_N_Seoul_Tower.jpg/960px-Seoul_panorama_from_N_Seoul_Tower.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "从首尔塔向南眺望的城市景观，2019年区域资料图，不是数据中心。cafuego / Wikimedia Commons，CC BY-SA 2.0；https://creativecommons.org/licenses/by-sa/2.0/。"
+          },
+          "glossary": [
+            {
+              "term": "超导量子比特",
+              "type": "term",
+              "explanation": "这种量子比特依靠低温下的超导电路实现。比特数是描述设备规模的一项指标，并不单独决定计算准确率或实用性。"
+            },
+            {
+              "term": "量子计算即服务",
+              "type": "concept",
+              "explanation": "用户不必持有设备，通过网络提交适合量子计算的任务。此案尚处于设备订单阶段，用户能否使用取决于安装及服务开放。"
+            }
+          ]
+        },
+        {
+          "headline": "东盟与中日韩将设工作组讨论跨境数字支付",
+          "summary": "东盟与中日韩财金副手11月26日在京都同意设立跨境数字支付项目和工作组，讨论零售与批发支付系统如何互联，并交流数字资产监管经验。尚未公布面向用户的支付网络上线时间。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "日本财务省：共同主席声明",
+              "url": "https://www.mof.go.jp/english/policy/international_policy/convention/others/CochairsStatement.pdf"
+            },
+            {
+              "name": "日本财务省：会议资料",
+              "url": "https://www.mof.go.jp/english/policy/international_policy/convention/others/20261126.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Kyoto-STA_Central.jpg/960px-Kyoto-STA_Central.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "日本京都站外观，城市资料图，非会议场地。MaedaAkihiko / Wikimedia Commons，CC0 1.0；https://creativecommons.org/publicdomain/zero/1.0/。"
+          },
+          "glossary": [
+            {
+              "term": "东盟与中日韩宏观经济研究办公室",
+              "type": "org",
+              "explanation": "简称AMRO，是提供区域经济监测和技术支持的机构。此次由它承办跨境数字支付研究与工作组。"
+            },
+            {
+              "term": "零售与批发支付",
+              "type": "concept",
+              "explanation": "零售支付通常指个人或企业的日常转账和付款，批发支付多指银行等机构间的大额结算。研究支付系统互联不等于已经推出可使用的产品。"
+            }
+          ]
+        },
+        {
+          "headline": "新一批国际空间站补给运抵发射台，约五吨物资待发",
+          "summary": "美国航天局11月28日通报，诺斯罗普·格鲁曼的天鹅座XL货船和猎鹰9号火箭已经抵达佛罗里达州发射台。任务拟于当地29日上午发射，为空间站送去约五吨科研、生活物资和设备，尚未升空。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "美国航天局任务通报",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/"
+            }
+          ],
+          "image": {
+            "url": "https://images-assets.nasa.gov/image/iss075e0189493/iss075e0189493~medium.jpg",
+            "credit": "2026年10月9日，机械臂抓住上一趟任务中的天鹅座XL货船，非本次飞船。NASA Johnson Space Center，公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "天鹅座XL",
+              "type": "term",
+              "explanation": "天鹅座是无人货运飞船，XL是加大载货空间的型号。它给空间站运送货物，不执行载人往返。"
+            },
+            {
+              "term": "商业补给服务",
+              "type": "concept",
+              "explanation": "美国航天局与商业运营商签约，由后者承担空间站货运。此次飞船由诺斯罗普·格鲁曼提供，发射使用太空探索技术公司的火箭。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "印尼西爪哇无证金矿进水，搜救结束仍有14人失踪",
+          "summary": "印度尼西亚西爪哇省茂物县一处无证金矿进水，当地搜救部门11月27日晚结束现场搜索，西爪哇警方最新统计为13人死亡、14人失踪。雅加达搜救部门称，渗水与地层不稳令井道有坍塌风险，当局仍会监测现场。",
+          "importance": "major",
+          "sources": [
+            {
+              "name": "搜救主管受访",
+              "url": "https://www.detik.com/jabar/berita/d-8773486/operasi-sar-pongkor-resmi-ditutup-14-penambang-masih-hilang"
+            },
+            {
+              "name": "法新社",
+              "url": "https://www.afp.com/en/indonesia-calls-search-missing-miners"
+            },
+            {
+              "name": "印尼安塔拉通讯社",
+              "url": "https://www.antaranews.com/berita/5883955/polisi-perbarui-data-korban-tambang-pongkor-14-belum-ditemukan"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Citalahab%2C_Nanggung%2C_Bogor.jpg/960px-Citalahab%2C_Nanggung%2C_Bogor.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "西爪哇茂物县Nanggung区Citalahab聚落，2024年区域资料图，非事发矿井。RXerself、Creutzen / Wikimedia Commons，CC BY-SA 4.0；https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "glossary": [
+            {
+              "term": "矿井涌水",
+              "type": "term",
+              "explanation": "河流或地下水可能从井口、裂缝等进入坑道。持续进水会妨碍人员进入，也可能加剧地层不稳。"
+            },
+            {
+              "term": "无证矿井",
+              "type": "term",
+              "explanation": "指未经主管机关许可开挖或运营的采矿点。井道位于一家公司的采矿许可范围内，也不能据此断定实际开挖和运营者。"
+            }
+          ]
+        },
+        {
+          "headline": "秘鲁皮乌拉与厄瓜多尔曼塔遭遇洪水",
+          "summary": "秘鲁和厄瓜多尔沿海暴雨引发救援、撤离和道路关闭，秘鲁民防部门记录皮乌拉26日的洪水影响9所学校，约1.75万电力用户一度因安全措施停电。厄瓜多尔27日通报，曼塔多个街区在24日河道漫溢后有217处住房受影响。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "秘鲁民防部门",
+              "url": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1181-27-11-2026-coen-indeci-0609-horas-inundacion-por-saturacion-de-suelo-para-drenaje-en-el-distrito-de-piura-piura/"
+            },
+            {
+              "name": "厄瓜多尔灾情通报",
+              "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/11/SitRep_No_111_Lluvias_29082026_al_27112026_11h20.pdf"
+            },
+            {
+              "name": "秘鲁安第纳通讯社",
+              "url": "https://andina.pe/agencia/noticia-piura-preven-evacuacion-y-entrega-viveres-a-damnificados-lluvias-extremas-1101668.aspx"
+            },
+            {
+              "name": "秘鲁沿岸厄尔尼诺监测委员会",
+              "url": "https://repositorio.imarpe.gob.pe/items/d3746777-ec3a-466e-8d2c-3e4b9a4146e8"
+            },
+            {
+              "name": "美联社：最新救援和撤离情况",
+              "url": "https://apnews.com/article/004a80e269d4f28c882f583c4c42854b"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/R%C3%ADo_Piura-2025.jpg/960px-R%C3%ADo_Piura-2025.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "皮乌拉河低水位时，2025年2月7日资料图，非本轮洪水现场。El Surquillano / Wikimedia Commons，CC0 1.0；https://creativecommons.org/publicdomain/zero/1.0/。"
+          },
+          "glossary": [
+            {
+              "term": "沿岸厄尔尼诺",
+              "type": "concept",
+              "explanation": "指秘鲁和厄瓜多尔附近东太平洋近岸海面异常偏暖。秘鲁监测机构预计北部沿海降雨偏多，这项区域展望不等于对两场洪水分别作出归因。"
+            },
+            {
+              "term": "土壤饱和",
+              "type": "concept",
+              "explanation": "土壤孔隙快被水填满时，后续雨水更难下渗。秘鲁民防部门用这一机制解释皮乌拉城区积水，曼塔通报则记录河道漫溢。"
+            }
+          ]
+        },
+        {
+          "headline": "马来西亚雪兰莪和霹雳洪水疏散人数回落",
+          "summary": "马来西亚媒体11月28日援引当地救灾部门数据称，雪兰莪州安置中心仍有798名洪水撤离人员，霹雳州降至189人。两州人数较前一日减少，安置中心仍在提供临时住所。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "马来邮报转引当地救灾部门",
+              "url": "https://www.malaymail.com/news/malaysia/2026/11/28/selangor-flood-evacuees-fall-to-798-perak-down-to-189-this-morning/245085"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/December_2021_Malaysian_floods_in_Klang.jpg/960px-December_2021_Malaysian_floods_in_Klang.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "雪兰莪州巴生2021年12月洪水的视频截图，不是本次洪水现场。AiMediaMY / Wikimedia Commons，CC BY 3.0；https://creativecommons.org/licenses/by/3.0/。"
+          },
+          "glossary": [
+            {
+              "term": "临时安置中心",
+              "type": "term",
+              "explanation": "洪灾时可启用公共建筑，为撤离者提供集中的短期住所。中心登记人数不等同于受灾总人口。"
+            },
+            {
+              "term": "分州疏散统计",
+              "type": "concept",
+              "explanation": "各州在特定时点核算仍在中心的人数，返家和开关安置点都会改变数字。比较涨跌要使用口径和统计时间相近的数据。"
+            }
+          ]
+        },
+        {
+          "headline": "美国加州曼哈顿海滩近海发生5.0级地震",
+          "summary": "美国地质调查局记录，11月28日当地上午，洛杉矶县曼哈顿海滩西南偏西约6公里海域发生5.0级地震。洛杉矶机场有航站楼掉落吊顶板的报道，美联社称暂未接获人员受伤报告。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "美国地质调查局",
+              "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/460c69c2bd9ad3c3dc5a6de449a80d25"
+            },
+            {
+              "name": "CNN现场报道",
+              "url": "https://keyt.com/news/national-world/cnn-national/2026/11/28/strong-earthquake-strikes-off-the-coast-near-los-angeles/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/The_Manhattan_Beach_Pier.jpg/960px-The_Manhattan_Beach_Pier.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "加州曼哈顿海滩码头，2014年资料图，非地震现场。Jacob Gelman / Wikimedia Commons，CC BY-SA 4.0；https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "glossary": [
+            {
+              "term": "震级",
+              "type": "term",
+              "explanation": "震级描述地震本身的规模，不同于某个地点实际感觉到的摇晃。事发初期自动值可能随台站资料增加而修订。"
+            },
+            {
+              "term": "地震烈度图",
+              "type": "term",
+              "explanation": "地震烈度图将观测和模型结合，估计不同地区的摇晃程度。同一震级，不同地点会因距离、地面条件等因素感到不同程度震动。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "短道速滑世巡赛上海站首个决赛日，中国队收获两铜",
+          "summary": "11月28日，上海选手张子夏由最外道出发，以40秒955拿到男子500米铜牌，是中国队本赛季首枚世巡赛个人项目奖牌。中国队在女子3000米接力亦获铜，韩国选手崔敏静则在女子1000米夺冠。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "国际滑联上海站赛果",
+              "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-4-shanghai/?tab=results_16265"
+            },
+            {
+              "name": "澎湃新闻",
+              "url": "https://m.thepaper.cn/newsDetail_forward_34583081"
+            },
+            {
+              "name": "北京日报",
+              "url": "https://kandian.sina.cn/article_1893892941_70e2834d020025bro.html?from=society"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Skate_shorttrack.jpg/960px-Skate_shorttrack.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "短道速滑冰鞋资料图，不是本场选手装备。Vincent Baas / Wikimedia Commons，CC BY 2.5；https://creativecommons.org/licenses/by/2.5/。"
+          },
+          "glossary": [
+            {
+              "term": "短道速滑世界巡回赛",
+              "type": "term",
+              "explanation": "国际滑联自2024至2025赛季起用世界巡回赛接替原世界杯。上海是本赛季七站中的第四站。"
+            },
+            {
+              "term": "短道速滑接力",
+              "type": "term",
+              "explanation": "队员轮流滑行，交接时前一位通常从背后推送下一位，帮助保持速度。中国女队这场第四个冲线，意大利被判犯规后升为第三。"
+            }
+          ]
+        },
+        {
+          "headline": "西班牙淘汰英国，戴维斯杯决赛再遇意大利",
+          "summary": "西班牙队11月28日在博洛尼亚的戴维斯杯半决赛以2比0淘汰英国，霍达尔与阿尔卡拉斯各赢一场单打。西班牙将在决赛再遇上届冠军意大利，重演2025年决赛对阵。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "戴维斯杯赛事官网",
+              "url": "https://www.daviscup.com/en"
+            },
+            {
+              "name": "美联社赛况",
+              "url": "https://www.washingtonpost.com/sports/tennis/2026/11/28/tennis-davis-cup-alcaraz-fery-britain-spain/98ea2ec6-eb3a-11f1-8db0-6f1e3c389e7c_story.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Carlos_Alcaraz_-_Roland-Garros_2025.jpg/960px-Carlos_Alcaraz_-_Roland-Garros_2025.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "阿尔卡拉斯在2025年法国公开赛，非本场比赛。Kuberzog / Wikimedia Commons，CC BY-SA 4.0；https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "glossary": [
+            {
+              "term": "戴维斯杯",
+              "type": "term",
+              "explanation": "它是男子国家和地区网球队的团体赛事，而不是职业巡回赛单打积分锦标赛。决赛阶段一组对阵最多打两场单打和一场双打。"
+            },
+            {
+              "term": "博洛尼亚决赛八强",
+              "type": "term",
+              "explanation": "本届最后八支队伍汇集在意大利博洛尼亚进行淘汰赛。先赢两场即可晋级，因此有时不必打完双打。"
+            }
+          ]
+        },
+        {
+          "headline": "拉塞尔拿下F1卡塔尔站杆位，梅赛德斯包揽发车头排",
+          "summary": "11月28日的F1卡塔尔大奖赛排位赛，乔治·拉塞尔以1分21秒695排名第一，队友安东内利第二，诺里斯第三。成绩决定正赛发车顺序，不是正赛成绩。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "国际汽联最终排位成绩",
+              "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_qualifying_classification.pdf"
+            },
+            {
+              "name": "F1官方赛况",
+              "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2025_Japan_GP_-_Mercedes_-_George_Russell_-_FP2.jpg/960px-2025_Japan_GP_-_Mercedes_-_George_Russell_-_FP2.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "乔治·拉塞尔在2025年日本大奖赛练习赛，非卡塔尔站。Liauzh / Wikimedia Commons，CC BY-SA 4.0；https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "glossary": [
+            {
+              "term": "杆位",
+              "type": "term",
+              "explanation": "指正赛发车阵列的第一位置。它通常由排位赛最快车手获得，但也可能受罚退等裁决影响。"
+            },
+            {
+              "term": "第三节排位赛",
+              "type": "term",
+              "explanation": "F1普通周末排位赛分三节，前两节逐步淘汰较慢车手。剩下车手在第三节争夺前十名发车位置。"
+            }
+          ]
+        },
+        {
+          "headline": "研究综述：无人机看得见鲸的体形，也有看不见的健康问题",
+          "summary": "美国伍兹霍尔海洋研究所11月26日介绍一篇发表于《科学》的综述，研究者讨论如何用无人机图像估计鲸、海豹等野生动物的体形和体况。团队同时指出，照片很难直接测出感染等生理状态，需要其他观察手段补足。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "伍兹霍尔海洋研究所",
+              "url": "https://www.whoi.edu/press-room/news-release/drone-data/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/HIHWNMS_Humpback_Whale_Underwater_%2849530678743%29.jpg/960px-HIHWNMS_Humpback_Whale_Underwater_%2849530678743%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "夏威夷水下的座头鲸，2012年资料图，不是论文使用的无人机照片。Ed Lyman / NOAA National Marine Sanctuaries / Wikimedia Commons，CC BY 2.0；https://creativecommons.org/licenses/by/2.0/。"
+          },
+          "glossary": [
+            {
+              "term": "摄影测量",
+              "type": "term",
+              "explanation": "可用已知比例的影像推算动物体长、宽度等尺寸。误差会受拍摄角度、高度和个体姿势影响。"
+            },
+            {
+              "term": "体况",
+              "type": "concept",
+              "explanation": "体况反映营养储备等可用身体特征估计的状态。形状和体积能提供部分线索，但不能直接代替对疾病或应激的诊断。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "喀麦隆电影《风之屋》获马拉喀什电影节金星奖",
+          "summary": "马拉喀什国际电影节11月28日晚颁发金星奖，喀麦隆导演奥古斯特·贝尔纳·库埃莫·扬古的《风之屋》获得主竞赛最高奖。该片此前在威尼斯赢得最佳处女作奖，是不同评审体系下的两项荣誉。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "马拉喀什电影节竞赛名单",
+              "url": "https://marrakech-festival.com/en/competition/"
+            },
+            {
+              "name": "Variety获奖报道",
+              "url": "https://malaysia.news.yahoo.com/marrakech-awards-cameroonian-drama-house-204504915.html"
+            },
+            {
+              "name": "Variety威尼斯获奖名单",
+              "url": "https://au.variety.com/2026/film/news/venice-film-festival-2026-award-winners-list-golden-lion-40222/"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Marrakesh_Jemaa_El_Fna.jpg",
+            "credit": "摩洛哥马拉喀什杰马夫纳广场，2005年城市资料图，非颁奖地。Henrique Matos / Wikimedia Commons，公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "马拉喀什金星奖",
+              "type": "award",
+              "explanation": "这是马拉喀什国际电影节主竞赛的最高奖。该竞赛重点关注导演的第一或第二部长片。"
+            },
+            {
+              "term": "威尼斯最佳处女作奖",
+              "type": "award",
+              "explanation": "这是威尼斯电影节跨单元评选的新人长片奖，以路易吉·德·劳伦蒂斯命名。它不是威尼斯主竞赛的金狮奖。"
+            }
+          ]
+        },
+        {
+          "headline": "韩国电影《世界的主人》在英国上映，曾在平遥获奖",
+          "summary": "尹佳恩执导的《世界的主人》于11月27日在英国公映，故事从一名18岁学生拒签同学们支持的请愿开始。影片曾在2025年平遥国际电影展获罗伯托·罗西里尼荣誉评审荣誉与观众票选荣誉。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "韩国电影振兴委员会",
+              "url": "https://www.koreanfilm.or.kr/eng/news/news.jsp?blbdComCd=601006&mode=VIEW&seq=6512"
+            },
+            {
+              "name": "英国电影协会",
+              "url": "https://www.bfi.org.uk/sight-and-sound/reviews/world-love-extraordinary-south-korean-coming-ager"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Seo_Su-bin%2C_Yoon_Ga-eun_and_Jang_Hye-jin_at_TIFF_2025.jpg/960px-Seo_Su-bin%2C_Yoon_Ga-eun_and_Jang_Hye-jin_at_TIFF_2025.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "徐秀彬、尹佳恩与张慧珍在2025年多伦多国际电影节，非英国首映。Campbell / Wikimedia Commons，CC BY-SA 4.0；https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "glossary": [
+            {
+              "term": "尹佳恩",
+              "type": "person",
+              "explanation": "韩国导演，作品常从孩子或青少年眼中看人与人之间的关系。其长片还包括《我们的世界》，并非这次英国上映的同一部电影。"
+            },
+            {
+              "term": "平遥国际电影展",
+              "type": "term",
+              "explanation": "山西平遥举办的电影展设有面向国际影片的竞赛。罗伯托·罗西里尼荣誉以意大利导演命名，评审荣誉与观众选择采用不同评选方式。"
+            }
+          ]
+        },
+        {
+          "headline": "伊朗导演阿里·阿斯加里新片亮相东京FILMeX主竞赛",
+          "summary": "东京FILMeX电影节在11月28日安排《A Bit of Light》竞赛场及导演问答。故事写一名德黑兰医生因救治示威中的伤者被捕，职业生涯受挫后重新面对周围人的生活。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "东京FILMeX影片档案",
+              "url": "https://filmex.jp/en/2026/program/fc/fc6.html"
+            },
+            {
+              "name": "东京FILMeX排片",
+              "url": "https://filmex.jp/en/2026/schedule.html"
+            },
+            {
+              "name": "美国电影学会电影节",
+              "url": "https://fest.afi.com/2026/world-cinema-2026/a-bit-of-light/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/TOHO_CINEMAS_CHANTER.JPG/960px-TOHO_CINEMAS_CHANTER.JPG?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "东京有乐町一带的东宝日比谷影院，2009年资料图，非本场放映场地。Sasasasawnaunda / Wikimedia Commons，公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "阿里·阿斯加里",
+              "type": "person",
+              "explanation": "伊朗导演及编剧，曾凭《消失》进入威尼斯地平线单元。新作则进入威尼斯主竞赛，之后继续巡回电影节。"
+            },
+            {
+              "term": "东京FILMeX",
+              "type": "term",
+              "explanation": "东京举办的电影节，竞赛长期关注亚洲导演及新作。它与东京国际电影节是不同活动。"
+            }
+          ]
+        },
+        {
+          "headline": "纪录片《You Can See Everything》在意大利作三天院线放映",
+          "summary": "都灵电影节将两位导演内森·菲尔德、兰斯·奥本海姆的纪录片《You Can See Everything》列入预映，意大利发行方安排11月27日至29日院线放映。影片围绕血液检测公司Theranos创办人伊丽莎白·霍姆斯展开。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "都灵电影节公告",
+              "url": "https://www.torinofilmfest.org/tt-contenuto/uploads/2026/10/04_You-Can-See-Everything-in-anteprima-al-44TFF_ENG.pdf"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Museo_del_Cinema_-_Mole_Antonelliana.jpg/960px-Museo_del_Cinema_-_Mole_Antonelliana.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2024年都灵国家电影博物馆内景，非纪录片剧照。Domeian / Wikimedia Commons，CC BY-SA 4.0；https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "glossary": [
+            {
+              "term": "兰斯·奥本海姆",
+              "type": "person",
+              "explanation": "美国纪录片导演，以实验性的非虚构叙事著称。此前长片《Some Kind of Heaven》观察佛罗里达州一座退休社区。"
+            },
+            {
+              "term": "Theranos",
+              "type": "org",
+              "explanation": "这家美国创业公司曾宣称仅需少量血液就能完成多项检测。其技术及经营说法后来被揭穿，创办人因诈骗投资者相关罪名被定罪。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "瓜达拉哈拉书展开幕，尼加拉瓜作家贝利领取文学奖",
+          "summary": "墨西哥瓜达拉哈拉国际书展于11月28日开幕，罗曼语文学奖颁给尼加拉瓜诗人兼小说家焦孔达·贝利，她是首次获奖的中美洲作家。意大利任主宾国，并把《匹诺曹的新衣》童书插画展带入书展。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "书展开幕与颁奖通报",
+              "url": "https://www.fil.com.mx/prensa/boletin.asp?id=3371&ids="
+            },
+            {
+              "name": "瓜达拉哈拉国际书展",
+              "url": "https://www.fil.com.mx/ingles/prensa/boletin.asp?id=3353&ids="
+            },
+            {
+              "name": "意大利文化处",
+              "url": "https://iicmessico.esteri.it/es/gli_eventi/calendario/italia-llega-a-guadalajara-nueve-dias-para-descubrir-imaginar-y-celebrar-la-cultura-italiana/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/FIL_Guadalajara_2024.jpg/960px-FIL_Guadalajara_2024.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2024年瓜达拉哈拉国际书展，非本届现场。Christian Cariño / Wikimedia Commons，CC BY 4.0；https://creativecommons.org/licenses/by/4.0/。"
+          },
+          "glossary": [
+            {
+              "term": "墨西哥瓜达拉哈拉国际书展",
+              "type": "term",
+              "explanation": "由瓜达拉哈拉大学主办，兼有图书版权交易和公众文学活动。总书展与意大利主宾国项目各有自己的活动日程。"
+            },
+            {
+              "term": "瓜达拉哈拉书展罗曼语文学奖",
+              "type": "award",
+              "explanation": "这一奖项面向以罗曼语族语言写作的作家，表彰其整体成就。贝利用西班牙语创作诗歌、小说和回忆录，本次颁奖不针对某一本新书。"
+            }
+          ]
+        },
+        {
+          "headline": "香港国际诗歌之夜计划推出两种中英对照诗选",
+          "summary": "主办方将香港站排在11月28日至30日，并计划将15位诗人的代表作汇入《让石头开花》。简体和繁体两种中英对照版分别由漓江出版社与《声韵》诗刊方面筹备，节目安排不等于书已上市。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "诗歌之夜主办方",
+              "url": "https://ipnhk.org/ipnhk2026-press-release/"
+            },
+            {
+              "name": "香港站节目单",
+              "url": "https://ipnhk.org/ipnhk-2026-programme-2/"
+            },
+            {
+              "name": "砂拉越诗人资料",
+              "url": "https://ipnhk.org/ipnhk2026/kulleh-grasi-ipnhk-2026/"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/CCchapel.jpg",
+            "credit": "香港中文大学崇基学院礼拜堂资料图。Tsui Sing Yan Eric / Wikimedia Commons，CC BY-SA 2.5；https://creativecommons.org/licenses/by-sa/2.5/。"
+          },
+          "glossary": [
+            {
+              "term": "保罗·策兰",
+              "type": "person",
+              "explanation": "策兰用德语写诗，《卡罗那》给此次活动的题名带来灵感。他的作品常以凝练而难以直译的语言处理时间和记忆。"
+            },
+            {
+              "term": "库勒·格拉西",
+              "type": "person",
+              "explanation": "来自马来西亚砂拉越的伊班裔诗人。其既有作品在马来语中纳入伊班语等语言，翻译不必把所有不同来源的词都抹平。"
+            }
+          ]
+        },
+        {
+          "headline": "大英图书馆举办爱尔兰作家周末，聚焦当代写作",
+          "summary": "大英图书馆将爱尔兰作家周末排在11月28日至29日，首日有一场关于当代爱尔兰文学的座谈。节目列出双语作家埃莉丝·尼杜芙娜、诗人杰西卡·特雷纳和《爱尔兰时报》图书编辑马丁·多伊尔。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "大英图书馆周末节目",
+              "url": "https://events.bl.uk/events/irish-writers-weekend"
+            },
+            {
+              "name": "座谈节目",
+              "url": "https://events.bl.uk/events/irish-writers-weekend-state-of-the-nation-irish-literature-now"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/British_Library_and_St_Pancras%2C_London.jpg/960px-British_Library_and_St_Pancras%2C_London.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "伦敦大英图书馆与圣潘克拉斯车站，2013年资料图。Mike Peel（www.mikepeel.net） / Wikimedia Commons，CC BY-SA 4.0；https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "glossary": [
+            {
+              "term": "Éilís Ní Dhuibhne",
+              "type": "person",
+              "explanation": "她以英语和爱尔兰语写作，作品涵盖小说及短篇。大英图书馆将她列为当届爱尔兰小说桂冠作家。"
+            },
+            {
+              "term": "Banshee",
+              "type": "org",
+              "explanation": "这是爱尔兰文学刊物，也是此次活动介绍的客座出版方。与大型出版公司不同，这类刊物可在一期内并列作品和不同写作声音。"
+            }
+          ]
+        },
+        {
+          "headline": "罗布·基利推出儿童奇幻《The Spirit of Adventure》纸质版",
+          "summary": "英国儿童作家罗布·基利11月28日推出系列新作的纸质版，电子版此前已上架。两个现代孩子陪一位维多利亚时代的幽灵探访中世纪祖先，剧情围绕一件遗物的寻找展开。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "作者作品页",
+              "url": "https://www.robkeeley.co.uk/the-spirit-of-adventure"
+            },
+            {
+              "name": "作者发行更新",
+              "url": "https://www.robkeeley.co.uk/news"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Birkenhead_Town_Hall.jpg/960px-Birkenhead_Town_Hall.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "英国伯肯黑德市政厅2021年资料图，非书中城堡。Phil Nash / Wikimedia Commons，CC BY-SA 4.0；https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "glossary": [
+            {
+              "term": "《Spirits》系列",
+              "type": "term",
+              "explanation": "基利在这一系列里用幽灵与时间旅行连接不同时代。新作让现代孩子、维多利亚时代角色和中世纪人物同场。"
+            },
+            {
+              "term": "英格兰约翰王",
+              "type": "person",
+              "explanation": "约翰在1199年至1216年统治英格兰，常见于有关《大宪章》的叙事。小说借用历史人物，寻访遗物的情节是虚构。"
+            }
+          ]
+        },
+        {
+          "headline": "新书《Masterpieces of Chinese Ceramics》从多种媒介看中国陶瓷",
+          "summary": "出版发行方把约书亚·龚的《Masterpieces of Chinese Ceramics》列为11月24日出版。新书从陶瓷出发，讨论器形、装饰等如何与其他艺术媒介相互影响，并把中国陶瓷放在国际流通中看。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "出版发行方书目",
+              "url": "https://www.simonandschuster.com/books/Masterpieces-of-Chinese-Ceramics/Joshua-Gong/9781917458054"
+            },
+            {
+              "name": "纽约大都会艺术博物馆藏器",
+              "url": "https://www.metmuseum.org/art/collection/search/52930"
+            }
+          ],
+          "image": {
+            "url": "https://images.metmuseum.org/CRDImages/as/web-large/43126.jpg",
+            "credit": "清乾隆景德镇孔雀蓝釉瓶，馆藏参考，非该书封面。纽约大都会艺术博物馆，Rogers Fund, 1919（19.28.4），开放馆藏 CC0；https://www.metmuseum.org/policies/image-resources。"
+          },
+          "glossary": [
+            {
+              "term": "器形",
+              "type": "term",
+              "explanation": "指器物的整体造型，包括口沿、腹部与底足等组成。材质相异的器物也能借鉴同一种轮廓，因此可成为跨媒介比较的线索。"
+            },
+            {
+              "term": "釉",
+              "type": "term",
+              "explanation": "釉是在高温下附着于器物表面的玻璃质层，可产生不同的色泽和质感。配图为清代馆藏参照，不代表书中一定收录这一件。"
+            }
+          ]
+        },
+        {
+          "headline": "历史学者乔纳森·芬内尔的新书《Collapse》从多地区叙述二战",
+          "summary": "乔纳森·芬内尔的《Collapse》于11月24日推出，计划中的三卷本从战争如何改变各地政治与社会写起，而非只按一条战线叙事。第一卷是该系列的开篇，不是三卷同日出版。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "出版方书目",
+              "url": "https://www.simonandschuster.com/books/Collapse/Jonathan-Fennell/9781668075937"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Bomb_Damage_in_London%2C_England%2C_April_1945_CH15118.jpg/960px-Bomb_Damage_in_London%2C_England%2C_April_1945_CH15118.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "1945年4月伦敦圣保罗大教堂周边空袭损毁航拍。Devon S D（英国皇家空军） / Imperial War Museums，CH 15118，公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "乔纳森·芬内尔",
+              "type": "person",
+              "explanation": "他是研究二战的历史学者，曾写过英国及英联邦军队的研究。新书改以多个战区及其社会背景为观察对象。"
+            },
+            {
+              "term": "战区",
+              "type": "term",
+              "explanation": "指军事行动所涉及的一片地理范围，边界不一定跟国界重合。比较战区有助于区分同时发生的战事，以及人力和物资如何在地区间转移。"
+            }
+          ]
+        },
+        {
+          "headline": "黛西·约翰逊《Long Wave》推出北美版，写三代人的母女关系",
+          "summary": "北美出版方11月24日推出英国作家黛西·约翰逊的《Long Wave》。小说主人公小时候独自在离岛被发现，多年后自己成为母亲，重新追问当年母亲为何离开。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "企鹅兰登书目",
+              "url": "https://www.penguinrandomhouse.com/books/624961/long-wave-by-daisy-johnson/audio/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Norfolk_Coast_Path_by_Stiffkey_Salt_Marshes_-_geograph.org.uk_-_7650750.jpg/960px-Norfolk_Coast_Path_by_Stiffkey_Salt_Marshes_-_geograph.org.uk_-_7650750.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "英格兰诺福克郡斯蒂夫基附近的海岸盐沼，2023年资料图，不是小说的指定地点。Hugh Venables / Geograph / Wikimedia Commons，CC BY-SA 2.0；https://creativecommons.org/licenses/by-sa/2.0/。"
+          },
+          "glossary": [
+            {
+              "term": "黛西·约翰逊",
+              "type": "person",
+              "explanation": "她是英国小说及短篇作家，长篇处女作《Everything Under》入围2018年布克奖决选。《Long Wave》在想象中的英国海岸展开，而非实地纪实。"
+            },
+            {
+              "term": "布克奖决选名单",
+              "type": "award",
+              "explanation": "决选名单是在初选后公布的最后一轮候选名单，不等同于已获奖。约翰逊此前入围的是另一部长篇，并非这次的新书。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "韩国演员知英（Kang Ji-young）在第39届东京国际电影节的公开红毯活动。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/39th_Tokyo_International_Film_Festival_-_Kang_Ji-young.png",
+            "credit": "知英在2026年10月东京国际电影节公开活动，视频截帧。Kotaro Manabe / BuzzFeed Japan / Wikimedia Commons，CC BY 4.0；https://creativecommons.org/licenses/by/4.0/。"
+          },
+          "source": {
+            "name": "图像档案",
+            "url": "https://commons.wikimedia.org/wiki/File:39th_Tokyo_International_Film_Festival_-_Kang_Ji-young.png"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "英国演员嘉玛·陈在柏林国际电影节《Josephine》红毯，摄于2026年2月。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gemma_Chan_at_the_2026_Berlin_International_Film_Festival-60667.jpg/960px-Gemma_Chan_at_the_2026_Berlin_International_Film_Festival-60667.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "嘉玛·陈参加2026年2月柏林电影节《Josephine》红毯。Harald Krichel / WikiPortraits / Wikimedia Commons，CC BY-SA 4.0；https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "source": {
+            "name": "图像档案",
+            "url": "https://commons.wikimedia.org/wiki/File:Gemma_Chan_at_the_2026_Berlin_International_Film_Festival-60667.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "啄羊鹦鹉（Nestor notabilis），新西兰南岛的鹦鹉；这张侧面照能看清它弯曲的喙。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kea_%28Nestor_notabilis%29_-side_-NZ-8a.jpg/960px-Kea_%28Nestor_notabilis%29_-side_-NZ-8a.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "新西兰啄羊鹦鹉，2007年资料图。Piotr Zurek / Wikimedia Commons，CC BY-SA 2.0；https://creativecommons.org/licenses/by-sa/2.0/。"
+          },
+          "source": {
+            "name": "图像档案",
+            "url": "https://commons.wikimedia.org/wiki/File:Kea_(Nestor_notabilis)_-side_-NZ-8a.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "小熊猫（Ailurus fulgens），照片里可以看到它浅色面颊与红褐色被毛。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Red_panda%28Ailurus_fulgens%29.jpg/960px-Red_panda%28Ailurus_fulgens%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "小熊猫，2024年10月资料图。Mathias Appel / Wikimedia Commons，CC0 1.0；https://creativecommons.org/publicdomain/zero/1.0/。"
+          },
+          "source": {
+            "name": "图像档案",
+            "url": "https://commons.wikimedia.org/wiki/File:Red_panda(Ailurus_fulgens).jpg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "卢布尔雅那｜卖菜的人收摊后，市场还能买鲜奶",
+        "paragraphs": [
+          "在斯洛文尼亚首都卢布尔雅那，中央市场不是一座孤零零的大楼。沿卢布尔雅尼察河走，有普列赤尼克设计的有顶柱廊；顺着柱廊走进沃德尼克广场和波加查尔广场，就是露天摊位。晴天可以在广场上慢慢挑，天气转坏也有室内市场可逛，几处摊区合在一起才是中央市场。",
+          "市场管理方说，摊商清晨就在桌子、推车和柜台上摆货。春天有新鲜菜蔬和花，夏天可以挑水果，再到阴凉处歇脚喝点东西；冬天，容易被带回家的是火腿、香肠和酸菜。市集既是吃东西的地方，也是居民买回下一顿食材的地方，摊上卖什么随季节变化。",
+          "卡尼奥拉香肠的做法传自冬季宰猪、制作肉食的习俗。如今市中心一间由旧钟表铺改成的小餐馆，把香肠当快餐卖，配一只圆面包、芥末和新鲜辣根。旧时要等到特定季节才集中做的食物，现在路过市中心就能吃到；餐馆做法是一个例子，不是家家户户的食谱。",
+          "卖菜的人收摊后，市场还有另一种买法。当地旅游机构说，普通商店关门后，中央市场的自动售货机也能卖鲜奶和鸡蛋。白天有人在柜台前挑菜，晚上家里少了牛奶或鸡蛋，也可以到同一个市场补上。一个地方用两种节奏服务邻里，比光记住柱廊和广场更能说明它为什么还在这里。"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ljubljana_Central_Market_%2854207743717%29.jpg/960px-Ljubljana_Central_Market_%2854207743717%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "卢布尔雅那中央市场蔬果摊，2024年9月。Jorge Franganillo / Wikimedia Commons，CC BY 2.0；https://creativecommons.org/licenses/by/2.0/。"
+          }
+        ]
+      }
+    }
+  ]
+}
