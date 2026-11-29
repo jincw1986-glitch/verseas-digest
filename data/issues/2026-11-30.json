@@ -1,0 +1,1094 @@
+{
+  "date": "2026-11-30",
+  "title": "2026年11月30日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "六千米深处，岩层为什么裂成方块？",
+        "interpretation": "在这组海底照片里，有两个不起眼的绿点。它们相距十厘米，是研究人员在没有现成参照物的海底放进画面的一把尺。图B拍于马里亚纳海沟挑战者深渊附近、水深6334米处，岩层表面裂成一块块，作者认为这可能是高温物质冷却收缩留下的痕迹。\n\n图A来自6148米深处，岩层边缘向外伸出一道道弧形凸起。下方图C和图D是不同潜次取回的样本，并不与上面两张照片逐一对应。现场照片留下岩层的轮廓，而实验室则可以从样本里看见被裹在岩石中的细碎颗粒和较大碎块。\n\n这些影像拍自2024年的下潜，相关研究于2026年11月23日发表。作者把这片岩层解释为深海爆炸式喷发可能留下的沉积物，但摄像机拍到的是沉积形态，不是喷发本身。喷口在哪里、喷发在什么时候发生，仍未确定。",
+        "image": {
+          "path": "images/2026-11-30/challenger-deep.jpg",
+          "credit": "Stern等，Frontiers in Earth Science（2026），图8；A、B为2024年海底照片，C、D为岩石样本；原图缩小并转为JPEG。CC BY 4.0，https://creativecommons.org/licenses/by/4.0/。"
+        },
+        "sources": [
+          {
+            "name": "《Frontiers in Earth Science》研究与图注",
+            "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.1929806/full#F8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "西班牙提前大选初步计票：人民党与呼声党合计超过众议院半数",
+          "summary": "西班牙公共电视台援引内政部数据，在11月29日大选计票约97%时，人民党获133席、呼声党获52席，两党合计185席，超过350席众议院的176席门槛。执政的工人社会党获115席，新政府仍须经过议会授权程序。",
+          "importance": "major",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Congreso_de_los_Diputados%2C_Madrid.jpg/960px-Congreso_de_los_Diputados%2C_Madrid.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "马德里西班牙众议院外景资料照。AMPERIO / Wikimedia Commons，CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "sources": [
+            {
+              "name": "西班牙公共广播电视台（内政部数据）",
+              "url": "https://resultados-elecciones.rtve.es/generales/2026/congreso/?origen=app"
+            },
+            {
+              "name": "欧安组织民主制度与人权办公室",
+              "url": "https://odihr.osce.org/sites/default/files/documents/official_documents/2026/11/SPAIN%202026%20early%20parliamantary_NAM%20report_19.11.2026.pdf"
+            },
+            {
+              "name": "西班牙众议院（首相授权程序）",
+              "url": "https://www.congreso.es/constitucion/ficheros/c78/cons_espa.pdf"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "西班牙众议院",
+              "type": "org",
+              "explanation": "西班牙议会的下院有350席，是决定首相能否就任的议院。一次投票中拿到选举席位，不等于已经组成内阁。"
+            },
+            {
+              "term": "首相授权投票",
+              "type": "concept",
+              "explanation": "候选人在首轮投票须获众议院绝对多数支持，即至少176票。首轮未通过，可在48小时后进行第二次投票，届时赞成票多于反对票即可。"
+            }
+          ]
+        },
+        {
+          "headline": "以色列同意国际稳定部队进入加沙，尚未公布进驻时间",
+          "summary": "以色列政府11月29日表示同意让国际稳定部队在加沙部署，但没有宣布何时进驻。以方仍将哈马斯解除武装和加沙非军事化列为重建的前提。",
+          "importance": "notable",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Gaza_skyline.jpg/960px-Gaza_skyline.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "加沙城市天际线资料照，非此次部署现场。Giorgio Montersino / Wikimedia Commons，CC BY-SA 2.0，https://creativecommons.org/licenses/by-sa/2.0/。"
+          },
+          "sources": [
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/3c8ad3d80773d80de6ed5968ae912c75"
+            },
+            {
+              "name": "Axios（引以方和和平委员会声明）",
+              "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "国际稳定部队",
+              "type": "org",
+              "explanation": "这是加沙停火后安排中的一支拟议多国部队。政治上的入境同意与各国实际派员、进驻及展开任务是不同步骤。"
+            },
+            {
+              "term": "和平委员会",
+              "type": "org",
+              "explanation": "这是由美国推动、负责协调加沙停火后安排的机构。它推动部队部署与地方行政安排，并不等于部队已经进入加沙。"
+            }
+          ]
+        },
+        {
+          "headline": "瑞士选民在公投中通过放宽部分军品出口限制",
+          "summary": "瑞士选民11月29日通过《战争物资法》修正案，支持放松与部分伙伴国家相关的出口限制。同一天，限制烟花的民间倡议通过，为第13个月养老金提高增值税的议案则未获通过。",
+          "importance": "notable",
+          "image": {
+            "path": "images/2026-11-30/swiss.jpg",
+            "credit": "伯尔尼联邦宫资料照。TL / Wikimedia Commons，作者授权自由使用，https://commons.wikimedia.org/wiki/File:Suisse_2005_Berne_bundeshaus.jpg。原图 https://commons.wikimedia.org/wiki/File:Suisse_2005_Berne_bundeshaus.jpg，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "瑞士联邦政府",
+              "url": "https://www.admin.ch/en/popular-vote-on-29-november-2026"
+            },
+            {
+              "name": "瑞士资讯",
+              "url": "https://www.swissinfo.ch/eng/votes/november-29-2026-votes-the-results-from-across-switzerland/92368582"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "联邦公投",
+              "type": "concept",
+              "explanation": "瑞士选民可对议会已通过的某些法律提出复决，也可通过民间倡议提议修改宪法。这次投票四项分别计票，不是对政府的一揽子信任投票。"
+            },
+            {
+              "term": "《战争物资法》",
+              "type": "term",
+              "explanation": "这部瑞士法律规定战争物资交易的许可框架。这次通过的是法律限制的修订，并不表明某一笔交易已经获批。"
+            }
+          ]
+        },
+        {
+          "headline": "俄乌双方报告新一轮袭击，至少6人死亡",
+          "summary": "11月29日，美联社汇总俄乌地方当局通报称，新一轮袭击在两国造成至少6人死亡、20多人受伤。来自双方军方的拦截数字是各自通报，不能视为独立核实的事实。",
+          "importance": "notable",
+          "image": {
+            "path": "images/2026-11-30/kyiv.jpg",
+            "credit": "基辅波迪尔与第聂伯河资料照，非袭击现场。Віктор Полянко / Wikimedia Commons，CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/。原图 https://commons.wikimedia.org/wiki/File:Kyiv_-_Podil_and_Dnipro.jpg，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "美联社（汇总两国地方当局通报）",
+              "url": "https://apnews.com/article/7402f1781700ef73454a2042c18c89ea"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "地方伤亡通报",
+              "type": "concept",
+              "explanation": "袭击后的初步伤亡数字通常来自地方政府、医院和救援部门。经搜救或身份确认，数字可能更新；同一事件的不同通报不能相加。"
+            },
+            {
+              "term": "跨境袭击",
+              "type": "concept",
+              "explanation": "这指发生在国境另一侧的袭击。在俄乌双方当天都报告受袭的情况下，要分别交代地点、伤亡和消息来源，不能把两地合成一处。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "OPEC+采纳产能评估作参考，下一阶段原油产量待定",
+          "summary": "11月29日，OPEC+部长会议同意用可持续产能评估结果作为制定2027年产量基准的参考，一些成员要求与独立评估方续谈至次年3月底。公报没有给出一季度新配额表，下一阶段应产多少拟在2027年6月6日决定，条件允许也可提前。",
+          "importance": "notable",
+          "image": {
+            "path": "images/2026-11-30/opec.jpg",
+            "credit": "维也纳欧佩克总部入口资料照。Vincent Eisfeld / nordhausen-wiki.de / Wikimedia Commons，CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/。原图 https://commons.wikimedia.org/wiki/File:Entrance_OPEC_Headquarter_Vienna.JPG，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "OPEC部长会公报",
+              "url": "https://www.opec.org/pr-detail/628-29-november-2026.html"
+            },
+            {
+              "name": "七国另行声明",
+              "url": "https://www.opec.org/pr-detail/623-29-november-2026.html"
+            },
+            {
+              "name": "中国国家发展改革委",
+              "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202611/t20261126_1409082.html"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "最大可持续产能",
+              "type": "concept",
+              "explanation": "它衡量产油国能稳定维持的生产能力，用作分配目标的参考。这个数字既不等于会议要求的产量，也不等于实际出产量。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "国家发改委根据调价窗口内的国际原油均价变化，自11月26日24时起将国内汽油、柴油标准品每吨分别下调440元、425元。这是会议前的成品油定价结果，不是会议的影响，也不能直接拿每吨成品油的变动比较每桶原油产量。"
+            }
+          ]
+        },
+        {
+          "headline": "德国11月登记失业率为6.2%，季节调整后失业人数反而增加",
+          "summary": "德国联邦劳工局11月27日公布，11月登记失业人数较上月减少1.9万至293.6万，登记失业率降至6.2%。剔除季节波动后，失业人数环比增加约9000，不能只用未调整的降幅判断就业回暖。",
+          "importance": "routine",
+          "image": {
+            "path": "images/2026-11-30/germany.jpg",
+            "credit": "德国纽伦堡中央车站外景资料照，非劳工局。Álvaro de la Paz Franco / Wikimedia Commons，CC0 1.0，https://creativecommons.org/publicdomain/zero/1.0/。原图 https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Central_de_Nuremberg_01.jpg，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "德国联邦劳工局",
+              "url": "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+            },
+            {
+              "name": "中国国家统计局",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "季节调整",
+              "type": "concept",
+              "explanation": "统计机构通过历史数据估计招聘和生产中重复出现的季节波动。调整前和调整后可以方向相反，前者是实况人数，后者更方便观察短期趋势。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国国家统计局公布10月全国城镇调查失业率为5.1%，较9月下降0.1个百分点。中国是城镇住户抽样调查，德国这条是11月行政登记，月份与覆盖范围都不同，不宜把两个数字相减作为就业差距。"
+            }
+          ]
+        },
+        {
+          "headline": "澳大利亚10月通胀升至4.9%，电费补贴退出推高同比",
+          "summary": "澳大利亚统计局11月25日公布，10月消费价格指数同比上涨4.9%，高于9月的4.3%。用电价格同比上涨25.2%，统计局指联邦电费补贴到期是主要原因之一；汽车燃料涨幅也较大。",
+          "importance": "routine",
+          "image": {
+            "path": "images/2026-11-30/australia.jpg",
+            "credit": "墨尔本维多利亚女王市场上的蔬菜资料照。Nick carson / Wikimedia Commons，CC BY-SA 3.0，https://creativecommons.org/licenses/by-sa/3.0/。原图 https://commons.wikimedia.org/wiki/File:Queen_Victoria_Market_Fresh_Vegetables.JPG，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "澳大利亚统计局",
+              "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/oct-2026"
+            },
+            {
+              "name": "中国国家统计局",
+              "url": "https://www.stats.gov.cn/xxgk/jd/sjjd2020/202611/t20261109_1965796.html"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "电费补贴基数效应",
+              "type": "concept",
+              "explanation": "上年补贴压低家庭实际支付的电费，补贴退场后与这个较低基数相比，同比涨幅会变大。这不代表电价在单月上涨了四分之一。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "同为2026年10月综合居民消费价格同比，澳大利亚为4.9%，中国为0.7%，公布值相差4.2个百分点。澳洲序列由八个首府城市加权，篮子的权重和能耗补贴变化也不同，差值不是两国绝对物价差。"
+            }
+          ]
+        },
+        {
+          "headline": "法国11月通胀初值回落，能源价格涨势放缓",
+          "summary": "法国国家统计局11月27日公布，法国11月居民消费价格同比初值从3.4%降至2.9%，石油产品价格增速放缓是原因之一。按欧盟协调口径，涨幅从3.7%回落到3.2%；终值定于12月11日公布。",
+          "importance": "routine",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Street_market_rue_Mouffetard_St_Medard_dsc00727.jpg/500px-Street_market_rue_Mouffetard_St_Medard_dsc00727.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2005年巴黎穆夫塔街市场资料照。David Monniaux / Wikimedia Commons，CC BY-SA 3.0，https://creativecommons.org/licenses/by-sa/3.0/。"
+          },
+          "sources": [
+            {
+              "name": "法国国家统计与经济研究所",
+              "url": "https://www.insee.fr/fr/statistiques/9161375"
+            },
+            {
+              "name": "中国国家统计局",
+              "url": "https://www.stats.gov.cn/xxgk/jd/sjjd2020/202611/t20261109_1965796.html"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "协调消费者物价指数",
+              "type": "term",
+              "explanation": "欧盟成员国按共同规则编制HICP，便于横向比较物价变动。它与一国自己的CPI在权重和覆盖上可能不同，不应混用。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "截至本期截稿，中国可核对的最近一期全国CPI为10月同比上涨0.7%，而法国的2.9%是11月初值。用同月对齐，则法国10月本国口径为3.4%，与中国10月公布值相差2.7个百分点；两国篮子权重不同。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "黄仁勋将出席美国参议院听证，白宫顾问回应芯片出口疑问",
+          "summary": "11月29日，白宫经济顾问哈西特在电视采访中回应有关先进芯片流向的疑问，没有证实中国取得最新型号。参议院银行委员会列黄仁勋为12月3日美东10时公开听证的证人，议题是出口管制监督，未宣布新规。",
+          "importance": "routine",
+          "image": {
+            "path": "images/2026-11-30/jensen.jpg",
+            "credit": "黄仁勋2024年资料照，非国会听证现场。Peter Dasilva / © European Union, 2026，裁切版本 / Wikimedia Commons，CC BY 4.0，https://creativecommons.org/licenses/by/4.0/。原图 https://commons.wikimedia.org/wiki/File:Jensen_Huang_%28cropped%29_%282024%29.jpg，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "美国参议院银行委员会",
+              "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+            },
+            {
+              "name": "美联社11月29日采访汇总",
+              "url": "https://apnews.com/article/770bcfe4050976939bccb297a14ebb4b"
+            },
+            {
+              "name": "英伟达提交美国证交会的公告",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "参议院监督听证",
+              "type": "concept",
+              "explanation": "委员会可以听取证人陈述、向证人提问和调取资料。开一场听证不等于国会已立法，也不等于行政部门已经改变许可。"
+            },
+            {
+              "term": "芯片出口管制",
+              "type": "term",
+              "explanation": "美国可按芯片性能、目的地及最终用途要求出口许可。对于中国买方，具体能否采购仍取决于适用规则和所涉产品，而不是电视采访中的表态。"
+            }
+          ]
+        },
+        {
+          "headline": "天鹅座XL货运飞船升空，向国际空间站运送补给",
+          "summary": "美国东部时间11月29日上午，猎鹰9号从佛罗里达州卡纳维拉尔角发射天鹅座XL飞船，携带约5吨补给与实验物资。NASA预计飞船12月1日抵达国际空间站；发射成功不等同于已经与空间站连接。",
+          "importance": "routine",
+          "image": {
+            "path": "images/2026-11-30/cygnus.jpg",
+            "credit": "NASA以往任务的天鹅座XL与空间站机械臂资料照，非本次到达。NASA Johnson Space Center / Wikimedia Commons，NASA公有领域图像。原图 https://commons.wikimedia.org/wiki/File:The_Cygnus_XL_cargo_craft_is_pictured_in_the_grips_of_the_Canadarm2_robotic_arm_%28iss073e1197220%29.jpg，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "NASA发射通报",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "天鹅座XL",
+              "type": "term",
+              "explanation": "这是诺斯罗普·格鲁曼制造的增大型无人货运飞船，负责给空间站送补给和实验设备。它由火箭送入轨道，再自行飞向空间站。"
+            },
+            {
+              "term": "空间站机械臂",
+              "type": "term",
+              "explanation": "天鹅座接近空间站后，乘员会用机械臂捕获飞船。捕获和随后将飞船接到舱口是两个步骤。"
+            }
+          ]
+        },
+        {
+          "headline": "台积电在慕尼黑介绍A14设计工具，客户可开始设计验证",
+          "summary": "台积电在11月24日的欧洲生态系统研讨会上展示A14制程设计套件及面向芯片设计的AI辅助工具。客户可以开始用这套规则做设计不等于芯片进入量产，量产仍要经过试产和良率验证。",
+          "importance": "routine",
+          "image": {
+            "path": "images/2026-11-21/wafer.jpg",
+            "credit": "硅晶圆资料图，非台积电A14产品或会场。Sangitiana Fararano / Wikimedia Commons，CC BY-SA 2.0，https://creativecommons.org/licenses/by-sa/2.0/。"
+          },
+          "sources": [
+            {
+              "name": "台积电活动记录",
+              "url": "https://pr.tsmc.com/english/events/tsmc-events"
+            },
+            {
+              "name": "Tom’s Hardware会场报道",
+              "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p"
+            },
+            {
+              "name": "Tom’s Hardware设计工具报道",
+              "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-gives-a-sneap-peak-at-ai-design-kit-agentic-ai-with-foundry-expertise"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "制程设计套件",
+              "type": "term",
+              "explanation": "缩写为PDK，是晶圆代工厂提供的设计规则、器件模型和验证资料。设计者用它判断电路能否用指定工艺制造，但套件可用并不意味着工厂已经全面量产。"
+            },
+            {
+              "term": "A14",
+              "type": "term",
+              "explanation": "台积电以A14标识其1.4纳米级工艺平台。节点名用来区分工艺世代，并不等于芯片上所有结构都为1.4纳米。"
+            }
+          ]
+        },
+        {
+          "headline": "新西兰发射基地送日本商业雷达卫星入轨",
+          "summary": "火箭实验室11月27日从新西兰玛希亚半岛发射电子号火箭，将日本公司Synspective的合成孔径雷达卫星送入轨道。这是该公司为Synspective执行的第14次发射，卫星数据用于城市建设、设施监测与灾害响应。",
+          "importance": "routine",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/M%C4%81hia_Peninsula.jpg/960px-M%C4%81hia_Peninsula.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "新西兰玛希亚半岛南岸资料照，非发射现场。Bruce Bisset (Brucieb) / Wikimedia Commons，CC BY-SA 3.0，https://creativecommons.org/licenses/by-sa/3.0/。"
+          },
+          "sources": [
+            {
+              "name": "Rocket Lab任务页",
+              "url": "https://rocketlabcorp.com/missions/launches/night-owls-never-sleep/"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "合成孔径雷达",
+              "type": "term",
+              "explanation": "卫星主动发射无线电波，再利用飞行中不同位置接到的回波合成图像。它不必等到白天，云层也不像对可见光相机那样容易挡住画面。"
+            },
+            {
+              "term": "Synspective",
+              "type": "org",
+              "explanation": "这家日本企业运营商业雷达遥感卫星。它把观测数据用于判断地表变化，例如追踪施工和灾害影响。"
+            }
+          ]
+        },
+        {
+          "headline": "微软公布面向AI辅助入侵的防御观察",
+          "summary": "微软安全团队11月29日介绍如何利用终端和身份活动记录识别AI辅助入侵。报道聚焦防御：自动化分析给出的是告警线索，仍需要安全团队核实并按权限处理。",
+          "importance": "routine",
+          "image": {
+            "path": "images/2026-11-21/microsoft.jpg",
+            "credit": "微软92号楼资料照，Coolcaesar / Wikimedia Commons，CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "sources": [
+            {
+              "name": "微软防御研究",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "终端活动记录",
+              "type": "term",
+              "explanation": "这类记录反映受管理设备上的程序与文件活动。防守方可把它和正常行为对照，避免只凭单条异常就判定一台设备失陷。"
+            },
+            {
+              "term": "身份安全监测",
+              "type": "concept",
+              "explanation": "它关注企业账户和权限异常，例如与平日不同的登录和权限变化。结合设备和时间信息，能帮助调查人员把可疑线索与正常管理操作分开。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "越南中部洪水冲坏铁路路基，南北线嘉莱段恢复通车",
+          "summary": "越南嘉莱省南北铁路一段路基因洪水被冲蚀，停运期间近2000名旅客在两站间改乘巴士，首趟列车于11月29日当地18时12分通过抢修段。邻近广义省另报，截至28日11时30分有1691户受淹，两项统计所指地区不同。",
+          "importance": "notable",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Ga_Di%C3%AAu_Tr%C3%AC_-_panoramio.jpg/960px-Ga_Di%C3%AAu_Tr%C3%AC_-_panoramio.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2010年Diêu Trì车站资料照，非洪灾现场。ChieuTimViet / Wikimedia Commons，CC BY 3.0，https://creativecommons.org/licenses/by/3.0/。"
+          },
+          "sources": [
+            {
+              "name": "嘉莱省灾情通报",
+              "url": "https://pcttgialai.gov.vn/phong-chong-thien-tai-va-tkcn/bao-cao-nhanh-truc-ban-so-138-bc-vptt-pctt-ngay-29-11-2026-13705.html"
+            },
+            {
+              "name": "《青年报》引车站站长",
+              "url": "https://thanhnien.vn/thong-duong-sat-bac-nam-qua-gia-lai-tu-toi-2911-185261129193832031.htm"
+            },
+            {
+              "name": "广义省政府",
+              "url": "https://quangngai.gov.vn/tin-tuc/quang-ngai-mua-lon-gay-ngap-lut-tai-21-xa-phuong-hon-1.600-ho-dan-bi-anh-huong.html"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "越南南北铁路",
+              "type": "org",
+              "explanation": "这是连接河内和胡志明市的铁路主干线。中断期间，旅客在Diêu Trì和Tuy Hòa两站之间换乘巴士，再登车继续行程。"
+            },
+            {
+              "term": "铁路路基冲刷",
+              "type": "concept",
+              "explanation": "急流可能带走桥台后方的填土和道砟，使枕木失去支撑。即使轨道表面仍连着，也得停运检查和加固。"
+            }
+          ]
+        },
+        {
+          "headline": "印尼中爪哇山体滑坡已发现5具遗体，仍搜寻2人",
+          "summary": "印尼国家灾害管理局11月29日通报，中爪哇省班贾尔内加拉县苏苏坎镇的滑坡搜救累计找到5名遇难者，另有2人仍在搜寻。救援队同时清理道路并向撤离居民提供支援。",
+          "importance": "notable",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Candi_Arjuna%2C_Dieng%2C_Banjarnegara.jpg/960px-Candi_Arjuna%2C_Dieng%2C_Banjarnegara.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "中爪哇班贾尔内加拉县迪恩高地资料照，非滑坡点。Hira Isvara / Wikimedia Commons，CC0 1.0，https://creativecommons.org/publicdomain/zero/1.0/。"
+          },
+          "sources": [
+            {
+              "name": "印尼国家灾害管理局",
+              "url": "https://www.bnpb.go.id/berita/update-penanganan-darurat-longsor-banjarnegara-fokus-pencarian-dua-korban-hilang-tim-gabungan-buka-akses-jalan-dan-layani-pengungsi"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "班贾尔内加拉县",
+              "type": "term",
+              "explanation": "这个县位于印度尼西亚中爪哇省。此处事故是陆地滑坡，与此前西爪哇的矿井进水不是同一件事。"
+            },
+            {
+              "term": "滑坡应急搜救",
+              "type": "concept",
+              "explanation": "搜救人员既要找被掩埋或失联的人，也要防备雨后斜坡继续失稳。恢复道路关系到救援机械能否进场，以及撤离人员能否取得物资。"
+            }
+          ]
+        },
+        {
+          "headline": "五棵原拟出境的南非古猴面包树重新种下，能否成活仍待观察",
+          "summary": "南非有关部门此前在德班港城截下5棵准备出口的受保护猴面包树；美联社11月28日报道，它们已运到北部保护区重新栽种。参与救援的生态学家估计树龄约200至300年，重新入土不代表已经成活。",
+          "importance": "routine",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/African_Baobab_%28Adansonia_digitata%29_%2853016861369%29.jpg/960px-African_Baobab_%28Adansonia_digitata%29_%2853016861369%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "南非克鲁格国家公园猴面包树资料照，非这次重栽的树。Bernard DUPONT / Wikimedia Commons，CC BY-SA 2.0，https://creativecommons.org/licenses/by-sa/2.0/。"
+          },
+          "sources": [
+            {
+              "name": "南非政府救援通报",
+              "url": "https://www.gov.za/news/media-statements/five-rescued-baobab-trees-be-replanted-limpopo-following-successful-rescue"
+            },
+            {
+              "name": "美联社重栽报道",
+              "url": "https://apnews.com/article/03354a984377ffa91e6c2bab78bd6e72"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "非洲猴面包树",
+              "type": "term",
+              "explanation": "这种树拥有粗壮的树干，可以储存水分。在重栽前已有个别树木冒出新叶，但能否长出足以养活树冠的新根仍须观察。"
+            },
+            {
+              "term": "南非受保护树种许可",
+              "type": "concept",
+              "explanation": "按南非国家森林法，采挖、搬运和出口受保护树种通常需有效许可或获得法定豁免。港口扣留和补办许可不是一回事，补提交申请不等于原先的运输已获授权。"
+            }
+          ]
+        },
+        {
+          "headline": "希腊克里特岛南部海域连续救起多批乘船人员",
+          "summary": "11月28日，希腊海岸警卫队在克里特岛南部海域连续处理多起船上人员遇险事件。希腊媒体援引海警称，当天中午前各起救援合计约903人获救，这是该时点的汇总，不是某一艘船的载客人数。",
+          "importance": "notable",
+          "image": {
+            "path": "images/2026-11-30/crete.jpg",
+            "credit": "克里特以南加夫多斯岛海岸资料照，非本次救援现场。Eneas_Ts / Wikimedia Commons，CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/。原图 https://commons.wikimedia.org/wiki/File:Gavdos%2C_Tripiti_coast.jpg，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "Kathimerini引希腊海岸警卫队",
+              "url": "https://www.ekathimerini.com/news/1322842/over-900-people-rescued-south-of-crete-on-saturday/"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "海上搜救",
+              "type": "concept",
+              "explanation": "海警和其他船只可以将遇险客船人员转移到安全船只或港口。获救人数与其后移民身份或庇护申请结果是不同统计。"
+            },
+            {
+              "term": "克里特岛",
+              "type": "term",
+              "explanation": "这是希腊南部的岛屿，位于东地中海。报道所说的南部海域，是从北非横渡地中海前往希腊的入境线路之一。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "意大利决胜双打击败西班牙，完成戴维斯杯四连冠",
+          "summary": "11月29日，意大利在博洛尼亚以2比1击败西班牙，连续第四年夺得戴维斯杯。穆塞蒂和瓦瓦索里在决胜双打以6比2、7比5战胜阿尔卡拉斯和格拉诺列尔斯。",
+          "importance": "notable",
+          "image": {
+            "path": "images/2026-11-30/tennis.jpg",
+            "credit": "2024年意大利戴维斯杯捧杯资料照，非本届决赛。Junta de Andalucía，裁切版本 / Wikimedia Commons，CC BY-SA 2.0，https://creativecommons.org/licenses/by-sa/2.0/。原图 https://commons.wikimedia.org/wiki/File:Italy_Davis_Cup_2024_%28cropped%29.jpg，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "戴维斯杯官方决赛",
+              "url": "https://www.daviscup.com/en/news/italy-v-spain-finals-recap"
+            },
+            {
+              "name": "Tennis Majors赛果",
+              "url": "https://www.tennismajors.com/others-news/davis-cup-news/breaking-news-italy-beat-spain-to-win-fourth-consecutive-davis-cup-title-868002.html"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "戴维斯杯",
+              "type": "award",
+              "explanation": "这是男子网球国家队赛事，与个人巡回赛冠军不同。一场决赛可在两场单打各胜一场后，由双打决定团体冠军。"
+            },
+            {
+              "term": "安德烈亚·瓦瓦索里",
+              "type": "person",
+              "explanation": "他是意大利网球选手，在这场决赛与穆塞蒂搭档。意大利队最后一分由他的直接得分发球拿下。"
+            }
+          ]
+        },
+        {
+          "headline": "安东内利赢得F1卡塔尔站，梅赛德斯包揽前两名",
+          "summary": "11月29日，安东内利在卢赛尔赢得F1卡塔尔大奖赛正赛，队友拉塞尔落后31.476秒居次，皮亚斯特里第三。拉塞尔赛车受损，后一次进站还需额外时间清理碎片。",
+          "importance": "routine",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Andrea_Kimi_Antonelli_2025_Italian_Grand_Prix_FP3.jpg/960px-Andrea_Kimi_Antonelli_2025_Italian_Grand_Prix_FP3.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "安东内利2025年意大利站练习赛资料照，非卡塔尔站。Eustace Bagge / Wikimedia Commons，CC BY 4.0，https://creativecommons.org/licenses/by/4.0/。"
+          },
+          "sources": [
+            {
+              "name": "国际汽联赛况",
+              "url": "https://www.fia.com/news/f1-antonelli-wins-qatar-damage-hampers-russell"
+            },
+            {
+              "name": "F1官方赛果",
+              "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "虚拟安全车",
+              "type": "term",
+              "explanation": "出现危险时，裁判可指令所有赛车按规定的最短用时限制减速，不必派实体安全车领跑。进站的相对时间损失可能随车群速度改变。"
+            },
+            {
+              "term": "提前进站",
+              "type": "concept",
+              "explanation": "车手可比对手更早换上新胎，用更快的单圈追回时间或完成超越。效果取决于新胎升温、前方交通和车队操作，不是越早越好。"
+            }
+          ]
+        },
+        {
+          "headline": "辛达罗夫率先打破和局，国际象棋世界冠军赛5局后领先",
+          "summary": "11月29日，乌兹别克斯坦棋手辛达罗夫在日内瓦附近举行的世界冠军对抗赛第五局战胜印度卫冕冠军古克什，将总比分改写为3比2。此前四局均为和棋，冠军归属尚未决定。",
+          "importance": "routine",
+          "image": {
+            "path": "images/2026-11-30/chess.jpg",
+            "credit": "辛达罗夫资料照，非本局赛事。Husniddin Ato / Wikimedia Commons，CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/。原图 https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov_chess_player.jpg，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "国际棋联第五局战报",
+              "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-5-sindarov-strikes-first-as-gukesh-blunders/"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "雅沃希尔·辛达罗夫",
+              "type": "person",
+              "explanation": "他是乌兹别克斯坦国际象棋特级大师，这届比赛以挑战者身份参赛。第五局的胜利使他首次在本次对抗赛中领先。"
+            },
+            {
+              "term": "世界冠军对抗赛",
+              "type": "award",
+              "explanation": "这是卫冕者与挑战者的多局比赛，不是单局淘汰。每局胜得1分、和得半分，因此前四盘皆和后双方各2分。"
+            }
+          ]
+        },
+        {
+          "headline": "短道速滑上海站收官，张珈宁女子1500米列第五",
+          "summary": "11月29日，短道速滑世界巡回赛上海站结束，张珈宁在女子1500米A组决赛获第五。中国队本站以两铜收官，两枚都来自前一个决赛日，下一站在北京。",
+          "importance": "routine",
+          "image": {
+            "path": "images/2026-11-30/skate.jpg",
+            "credit": "上海东方体育中心资料照，非比赛现场。钉钉 / Wikimedia Commons，CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/。原图 https://commons.wikimedia.org/wiki/File:Shanghai_Oriental_Sports_Center_13.jpg，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "国际滑联赛事页",
+              "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-4-shanghai/?tab=results_16265"
+            },
+            {
+              "name": "新京报现场报道",
+              "url": "https://www.bjnews.com.cn/detail/1795953406129360.html"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "A组决赛",
+              "type": "term",
+              "explanation": "短道个人赛的A组决赛决定奖牌归属。B组决赛通常用于排定其余名次，两个组别的成绩不能当成同一场决赛排名。"
+            },
+            {
+              "term": "短道速滑世界巡回赛",
+              "type": "org",
+              "explanation": "国际滑联以多站赛制组织这项比赛，各站可安排若干个人和接力项目。上海站是当季第四站，不是赛季总决赛。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "文森特·卡塞尔饰演石匠版卡西莫多，法语新片上线",
+          "summary": "让-弗朗索瓦·里歇执导的《The Hunchback, Soul of Paris》11月27日上线Netflix。电影借一则关于巴黎圣母院石匠的历史猜想另写故事，卡西莫多在片中是一名石匠，而不是照搬雨果小说的敲钟人。",
+          "importance": "routine",
+          "image": {
+            "path": "images/2026-11-30/hugo.jpg",
+            "credit": "霍夫鲍尔绘制的1830年巴黎圣母院及周边复原图，非影片剧照。Theodor Josef Hubert Hoffbauer / Wikimedia Commons，公有领域，https://creativecommons.org/publicdomain/mark/1.0/。原图 https://commons.wikimedia.org/wiki/File:Notre-Dame%2C_l%27%C3%89v%C3%AAch%C3%A9_et_le_clo%C3%AEtre%2C_1830.jpg，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "Netflix法国发行说明",
+              "url": "https://about.netflix.com/en/news/netflix-presents-quasimodo-the-soul-of-paris-the-myth-revisited-releasing-nov-27-2026"
+            },
+            {
+              "name": "导演创作说明",
+              "url": "https://about.netflix.com/en/news/the-hunchback-soul-of-paris-directors-note-jean-francois-richet"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "卡西莫多",
+              "type": "person",
+              "explanation": "他是维克多·雨果小说《巴黎圣母院》中的敲钟人。新版电影从这位文学人物引申出石匠故事，但创作假说不等于证实了原型。"
+            },
+            {
+              "term": "让-弗朗索瓦·里歇",
+              "type": "person",
+              "explanation": "他是这部法语电影的导演，也曾执导《头号公敌》系列。对这个题材，他选择从人物可能存在的历史背景另写故事。"
+            }
+          ]
+        },
+        {
+          "headline": "印度国际电影节颁出金孔雀奖，法葡合拍片《Aquí》获最佳影片",
+          "summary": "11月28日，印度国际电影节在果阿邦帕纳吉闭幕，蒂亚戈·格德斯执导的西班牙语片《Aquí》获主竞赛最佳影片金孔雀奖。这是法国与葡萄牙合拍片，作品的对白语言与出品国并不是一回事。",
+          "importance": "routine",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Goa._Panjim_riverfront_in_India.JPG/960px-Goa._Panjim_riverfront_in_India.JPG?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "果阿邦帕纳吉河畔资料照，非颁奖现场。Fredericknoronha / Wikimedia Commons，CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "sources": [
+            {
+              "name": "印度新闻信息局获奖公报",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343308&lang=2&reg=48"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "金孔雀奖",
+              "type": "award",
+              "explanation": "这是印度国际电影节国际主竞赛的最佳影片奖。导演及表演等单项奖另行颁发，不要把金孔雀当成最佳导演奖。"
+            },
+            {
+              "term": "蒂亚戈·格德斯",
+              "type": "person",
+              "explanation": "他是葡萄牙电影导演，执导法葡合拍的《Aquí》。片名是西班牙语，意为这里。"
+            }
+          ]
+        },
+        {
+          "headline": "伦敦为1913年法国默片《Protéa》配上现场叙述和拟音",
+          "summary": "伦敦巴比肯中心11月29日排映法国无声冒险片《Protéa》的第一部，由贾维斯·科克现场叙述，弦乐与拟音表演伴奏。这场活动属于时装与电影节的节目。",
+          "importance": "routine",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Jarvis_Cocker_%282021%29.jpg/960px-Jarvis_Cocker_%282021%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "贾维斯·科克2021年资料照。Raph_PH / Wikimedia Commons，CC BY 2.0，https://creativecommons.org/licenses/by/2.0/。"
+          },
+          "sources": [
+            {
+              "name": "巴比肯中心活动页",
+              "url": "https://www.barbican.org.uk/whats-on/2026/event/silent-film-live-music-protea-jarvis-cocker-guests"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "《Protéa》",
+              "type": "term",
+              "explanation": "这是维克托兰-伊波利特·雅塞执导的1913年法国无声冒险片。此次放映并没有为当年的影片添上原始对白，而是现场演出。"
+            },
+            {
+              "term": "拟音",
+              "type": "concept",
+              "explanation": "拟音师以动作和道具演出脚步、衣料摩擦等环境音。现场拟音须跟着银幕节奏应变，与事先剪进声轨的效果不同。"
+            }
+          ]
+        },
+        {
+          "headline": "西班牙电影《El niño》转到线上，讲述事故后的一家人",
+          "summary": "马里亚诺·巴罗索改编费尔南多·阿兰布鲁小说的《El niño》于11月27日上线Netflix，此前于13日在院线上映。作品以1980年巴斯克地区的真实事故为背景，借虚构的母亲与祖父讲述家庭如何面对丧失。",
+          "importance": "routine",
+          "image": {
+            "path": "images/2026-11-30/child.jpg",
+            "credit": "阿兰布鲁出席文学活动资料照，非电影剧照。Cristina Cifuentes / Wikimedia Commons，CC BY 2.0，https://creativecommons.org/licenses/by/2.0/。原图 https://commons.wikimedia.org/wiki/File:Premio_Francisco_Umbral_del_periodismo_%2834411784151%29.jpg，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "Netflix西班牙发行资料",
+              "url": "https://about.netflix.com/en/news/the-child-is-coming-to-netflix-on-27-november-following-its-cinema-premiere-on-13-november"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "费尔南多·阿兰布鲁",
+              "type": "person",
+              "explanation": "他是西班牙作家，小说《祖国》曾书写巴斯克社会的创伤。《El niño》也是小说，电影不是把事故调查原封不动搬上银幕。"
+            },
+            {
+              "term": "马里亚诺·巴罗索",
+              "type": "person",
+              "explanation": "他是这部电影的编剧和导演。此前他曾凭《Todas las mujeres》与合作者一起获得西班牙戈雅奖最佳改编剧本奖。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "法国高中生龚古尔奖揭晓，获奖小说重讲罗切斯特第一任妻子的故事",
+          "summary": "11月26日，12名法国高中生代表在雷恩评出第39届高中生龚古尔奖，获奖作品是莉莉娅·阿赛娜的《Je》。这部8月出版的小说从1831年的牙买加写起，把《简·爱》中罗切斯特的第一任妻子放到故事中心。",
+          "importance": "routine",
+          "image": {
+            "path": "images/2026-11-30/je.jpg",
+            "credit": "1847年《简·爱》初版书名页，非获奖新书封面。利兹大学图书馆藏本，制图作者不详 / Wikimedia Commons，公有领域，https://creativecommons.org/publicdomain/mark/1.0/。原图 https://commons.wikimedia.org/wiki/File:Jane_Eyre_title_page.jpg，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "法国教育部",
+              "url": "https://www.education.gouv.fr/le-prix-goncourt-des-lyceens-2026-est-decerne-lilia-hassaine-pour-son-roman-je-506985"
+            },
+            {
+              "name": "法国国家图书馆出版登记",
+              "url": "https://nouveautes-editeurs.bnf.fr/accueil?id_declaration=10000001365548"
+            },
+            {
+              "name": "企鹅出版社（让·里斯作品）",
+              "url": "https://www.penguin.co.uk/books/57281/wide-sargasso-sea-by-jean-rhys-edited-with-an-introduction-and-notes-by-angela-smith/9780141182858"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "高中生龚古尔奖",
+              "type": "award",
+              "explanation": "该奖由法国教育部与Fnac合办，参评书来自龚古尔学院的第一轮名单。这届学生阅读了15部候选作品，由12名代表参加最终讨论。"
+            },
+            {
+              "term": "安托瓦内特·科斯韦",
+              "type": "person",
+              "explanation": "阿赛娜笔下的女主人公对应《简·爱》中被称为伯莎·梅森的罗切斯特第一任妻子。早在1966年，让·里斯也在《藻海无边》中以安托瓦内特·科斯韦为主角重讲了她的故事。"
+            }
+          ]
+        },
+        {
+          "headline": "科莱特《The Vagabond》推出英语平装新版",
+          "summary": "企鹅经典在英国于11月26日推出科莱特小说《The Vagabond》的英语平装新版。小说借一名离婚后靠登台谋生的女性，写她如何在舞台生活、新恋情和独立之间选择。",
+          "importance": "routine",
+          "image": {
+            "path": "images/2026-11-30/colette.jpg",
+            "credit": "20世纪初的科莱特资料照，非此次再版封面。Jean Reutlinger / Wikimedia Commons，公有领域，https://creativecommons.org/publicdomain/mark/1.0/。原图 https://commons.wikimedia.org/wiki/File:Collette_vers_1900.jpg，已缩小。"
+          },
+          "sources": [
+            {
+              "name": "企鹅经典版本页",
+              "url": "https://www.penguin.co.uk/books/448619/the-vagabond/9780241574720"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "科莱特",
+              "type": "person",
+              "explanation": "这位法国作家也从事过舞台表演，并把离婚后音乐厅谋生的经验写进这部小说。这次出版是新版，不是作品首次问世。"
+            },
+            {
+              "term": "音乐厅表演",
+              "type": "term",
+              "explanation": "二十世纪初法国的音乐厅常在同一晚安排歌唱、舞蹈和短节目。小说中的巡演生活也是女主人公获得经济独立的一种方式。"
+            }
+          ]
+        },
+        {
+          "headline": "赫斯特维特在瓜达拉哈拉谈《Ghost Stories》，写失去保罗·奥斯特之后",
+          "summary": "11月28日，美国作家西丽·赫斯特维特在瓜达拉哈拉书展谈新书《Ghost Stories》。她说，伴侣保罗·奥斯特去世后，她靠阅读和写作重新安排生活，也在书中追问失去两个人共同生活的感觉。",
+          "importance": "routine",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Siri-husvedt_litteraturexchange-2019_DSC00115_2.jpg/960px-Siri-husvedt_litteraturexchange-2019_DSC00115_2.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "赫斯特维特2019年在丹麦奥胡斯文学节资料照。Hreinn Gudlaugsson / Wikimedia Commons，CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "sources": [
+            {
+              "name": "瓜达拉哈拉书展活动回顾",
+              "url": "https://fil.com.mx/prensa/boletin.asp?id=3376&ids="
+            }
+          ],
+          "glossary": [
+            {
+              "term": "西丽·赫斯特维特",
+              "type": "person",
+              "explanation": "她是美国小说家和随笔作者，写过《我爱过的所有》及《炫目世界》等作品。她在这场活动中谈的是新书所记录的私人丧亲经验。"
+            },
+            {
+              "term": "保罗·奥斯特",
+              "type": "person",
+              "explanation": "他是美国作家，作品包括《纽约三部曲》。他与赫斯特维特是文学和生活上的伴侣，2024年去世。"
+            }
+          ]
+        },
+        {
+          "headline": "巴里科在墨西哥获卡洛斯·富恩特斯纪念章",
+          "summary": "11月29日，意大利作家亚历山德罗·巴里科在瓜达拉哈拉书展开启卡洛斯·富恩特斯文学沙龙，并由富恩特斯的遗孀西尔维娅·莱穆斯授予纪念章。作家在开幕对谈中谈到文学如何处理时间和告别。",
+          "importance": "routine",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Alessandro_Baricco.jpg/500px-Alessandro_Baricco.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "巴里科2010年在卢卡活动上的资料照。Niccolò Caranti / Wikimedia Commons，CC BY-SA 3.0，https://creativecommons.org/licenses/by-sa/3.0/。"
+          },
+          "sources": [
+            {
+              "name": "瓜达拉哈拉书展节目",
+              "url": "https://www.fil.com.mx/prog/resultados.asp?a=&b=&c=&e=2026&f=20261129&ids=0&idsr=0&n=&pg=4&r=0&tipo="
+            },
+            {
+              "name": "Meganoticias现场报道",
+              "url": "https://www.meganoticias.mx/guadalajara/noticia/baricco-reivindica-la-humildad-y-el-arte-de-dejar-ir/793384"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "亚历山德罗·巴里科",
+              "type": "person",
+              "explanation": "他是意大利作家，著有《丝绸》和《海上钢琴师》的原作《一九〇〇》。他也写过讨论数字文化的随笔。"
+            },
+            {
+              "term": "卡洛斯·富恩特斯文学沙龙",
+              "type": "org",
+              "explanation": "这是瓜达拉哈拉书展以墨西哥作家卡洛斯·富恩特斯命名的文学活动。纪念章与书展开幕时颁给贝利的罗曼语文学奖不是同一项。"
+            }
+          ]
+        },
+        {
+          "headline": "尼日利亚神话启发的奇幻系列推出续作《Heir of the Shadow》",
+          "summary": "11月26日，马韦勒斯·迈克尔·安森的《Heir of the Shadow》推出英语精装版，续写《Firstborn of the Sun》的世界。主角洛蕾因暗影魔法身份暴露而流亡，抵达新王国后面临一桩危险交易。",
+          "importance": "routine",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ife_bronze.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+            "credit": "伊费铜头像资料图，说明文化背景，非小说插画。CloudyMyst / Wikimedia Commons，CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "sources": [
+            {
+              "name": "The Bookseller出版预告",
+              "url": "https://www.thebookseller.com/previews?Category=&GenreCode=323&Month=11-2026"
+            },
+            {
+              "name": "TGJones版本资料",
+              "url": "https://www.tgjonesonline.co.uk/product/marvellous-michael-anson/heir-of-the-shadow/15956888"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "约鲁巴神话",
+              "type": "term",
+              "explanation": "约鲁巴语文化的神话传统见于尼日利亚及西非邻近地区，也随人口迁移传播到海外。安森借其意象写奇幻，不是在逐篇翻译口头传说。"
+            },
+            {
+              "term": "《Firstborn of the Sun》",
+              "type": "term",
+              "explanation": "它是安森奇幻系列的首部小说，是这次出版的续篇之前的故事。读者会在续篇看到小说虚构的奥鲁王国与原有角色。"
+            }
+          ]
+        },
+        {
+          "headline": "《The Bloodfire Oath》出版，奇幻故事从一名公会学徒写起",
+          "summary": "英国出版方11月26日推出克洛伊·佩尼亚兰达的《The Bloodfire Oath》精装版。小说让出身贫困街区的女主进入垄断魔法的公会，在拜师之后重新审视这套制度。",
+          "importance": "routine",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Daret_Visitation.jpg/960px-Daret_Visitation.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "曾在画坊当学徒的雅克·达雷所作《探访》，历史背景图，非奇幻小说插图。Jacques Daret / Web Gallery of Art / Wikimedia Commons，公有领域，https://creativecommons.org/publicdomain/mark/1.0/。"
+          },
+          "sources": [
+            {
+              "name": "潘麦克米伦出版社",
+              "url": "https://www.panmacmillan.com/authors/chloe-c-penaranda/the-bloodfire-oath/9781035095810"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Tor Bramble",
+              "type": "org",
+              "explanation": "这是这部小说在英国的出版品牌。该品牌出版把爱情线与奇幻世界设定结合的作品。"
+            },
+            {
+              "term": "公会",
+              "type": "concept",
+              "explanation": "历史上的一些手工业公会管理入行和学徒训练；图中画家雅克·达雷就曾在画坊当过学徒。小说把这个制度移入控制魔法知识的虚构组织，让女主人公从学徒位置看见它的内部规则。"
+            }
+          ]
+        },
+        {
+          "headline": "伦敦Foyles书店选出年度图书《Yesteryear》",
+          "summary": "英国书店Foyles选卡萝·克莱尔·伯克的处女作《Yesteryear》为2026年度图书，结果于11月27日见报。书中，一名把传统家务拍成网络内容的创作者醒来发现自己身处1855年。",
+          "importance": "routine",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Foyles%2C107_Charing_Cross_Road_2025-07-11.jpg/960px-Foyles%2C107_Charing_Cross_Road_2025-07-11.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2025年伦敦Foyles书店外景。Andy Li / Wikimedia Commons，CC0 1.0，https://creativecommons.org/publicdomain/zero/1.0/。"
+          },
+          "sources": [
+            {
+              "name": "Foyles获奖名单",
+              "url": "https://www.foyles.co.uk/highlights/foyles-books-of-the-year"
+            },
+            {
+              "name": "The Bookseller日期报道",
+              "url": "https://www.thebookseller.com/news/yesteryear-crowned-foyles-book-of-the-year-2026"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Foyles",
+              "type": "org",
+              "explanation": "这是发源于伦敦的英国书商，旗舰店在查令十字路。这次奖项来自书店自己的年度评选，并非英国产业的销售排名。"
+            },
+            {
+              "term": "传统主妇网红",
+              "type": "concept",
+              "explanation": "英文常称tradwife，以传统家庭分工和居家生活作为网络内容主题。不应把所有在家照顾家庭的人，都归为这一网络类型。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "安雅·泰勒-乔伊走出《疯狂的麦克斯：狂暴女神》发布会，2024年戛纳。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Anya_Taylor-Joy_at_the_2024_Cannes_Film_Festival.jpg/960px-Anya_Taylor-Joy_at_the_2024_Cannes_Film_Festival.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "安雅·泰勒-乔伊，2024年戛纳电影节。Frank Sun / Wikimedia Commons，CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "source": {
+            "name": "安雅·泰勒-乔伊照片档案",
+            "url": "https://commons.wikimedia.org/wiki/File:Anya_Taylor-Joy_at_the_2024_Cannes_Film_Festival.jpg"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "亨特·莎弗出席2024年柏林国际电影节。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Hunter_Schafer-64588.jpg/960px-Hunter_Schafer-64588.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "亨特·莎弗参加公开电影活动的资料照。Harald Krichel / Wikimedia Commons，CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "source": {
+            "name": "亨特·莎弗照片档案",
+            "url": "https://commons.wikimedia.org/wiki/File:Hunter_Schafer-64588.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "坦桑尼亚恩戈罗恩戈罗保护区的灰冠鹤，深色头顶上竖着一圈金色冠羽。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Grey_crowned_crane_%28Balearica_regulorum%29%2C_Ngorongoro_Conservation_Area.jpg/330px-Grey_crowned_crane_%28Balearica_regulorum%29%2C_Ngorongoro_Conservation_Area.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "坦桑尼亚恩戈罗恩戈罗保护区灰冠鹤。Hobbyfotowiki / Wikimedia Commons，CC0 1.0，https://creativecommons.org/publicdomain/zero/1.0/。"
+          },
+          "source": {
+            "name": "灰冠鹤照片档案",
+            "url": "https://commons.wikimedia.org/wiki/File:Grey_crowned_crane_%28Balearica_regulorum%29%2C_Ngorongoro_Conservation_Area.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "这只马来穿山甲拍摄于新加坡，体表覆有一片片彼此重叠的鳞片。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Manis_javanica_14708922.jpg/960px-Manis_javanica_14708922.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "马来穿山甲实拍。John Baur / Wikimedia Commons，CC BY 4.0，https://creativecommons.org/licenses/by/4.0/。"
+          },
+          "source": {
+            "name": "马来穿山甲照片档案",
+            "url": "https://commons.wikimedia.org/wiki/File:Manis_javanica_14708922.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "韩国·济州岛海女的一天",
+        "paragraphs": [
+          "济州岛西归浦的龙头海岸，海浪在一层层火山沉积岩下冲出一条窄路。沿岩壁走，有时会遇到海女摆摊卖海产。摊子不是每天都开，得看海边当天的情况。海女不用氧气瓶，靠一口气下海采集鲍鱼、海螺和海藻。她们浮出水面换气时，常能听见像口哨一样的声音，济州人叫它「숨비소리」。",
+          "到了岛北侧的济州市都头，海女 Kim Hyung-Mi 说，她是在村里跟母亲学会潜水的。她下海采什么，要看季节；收工后，她会抽时间练习村里传下来的海女歌。不下海的日子，她也参加清理海里和岸边垃圾的活动。另一名受访海女 Young-Mi Jang 说，捞到的鲍鱼、海螺如果太小，就放回海里。",
+          "从前，海女会在石墙围成的「불턱」里换衣、烤火，顺便交流哪片海有收成。济州海女协会说，如今带热水的村落更衣室逐渐取代了这种石围。村里的渔业组织也为共同使用的海域定下规矩，哪些人能采、哪些时节能采，都不是由一位海女说了算。",
+          "2016年11月30日，联合国教科文组织把济州海女文化列入人类非物质文化遗产代表作名录。十年后的这个日子，遗留下来的石围和仍有人练习的歌，记录着这门手艺如何在村里传下去。要看它怎么延续下去，不妨留意一件更小的事：一只还没长够的海螺，会不会被放回水里。"
+        ],
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Haenyeos_at_Yongmeori_Beach_%282025-01%29_2.jpg/960px-Haenyeos_at_Yongmeori_Beach_%282025-01%29_2.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "济州龙头海岸海女资料照。Sadopaul / Wikimedia Commons，CC BY 4.0，https://creativecommons.org/licenses/by/4.0/。",
+            "caption": "2025年1月，济州岛龙头海岸的海女，资料图。"
+          }
+        ]
+      }
+    }
+  ]
+}
