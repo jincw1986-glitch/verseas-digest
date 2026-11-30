@@ -1,0 +1,1284 @@
+{
+  "date": "2026-12-01",
+  "title": "2026年12月1日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "日落前十分钟，喜马拉雅高峰还在发亮",
+        "interpretation": "这张照片是国际空间站第75远征队的一名成员在11月13日拍摄的，美国航天局在11月30日发布。镜头俯向尼泊尔与中国交界的山区，拍摄时当地距日落约十分钟，太阳离地平线只有约两度。\n\n最先吸引目光的是一道道金色山脊，背阴的谷地已经明显暗下去，画面上方还有一片蝴蝶形的深色湖面。低角度的光沿大气传播得更远，较短波长的蓝光更容易被散射，照到高峰上的光显得偏黄偏暖。\n\n这不是雪本身变了颜色，也不是整片山脉同时变暗。山谷已进入阴影，较高的山顶却仍能接到低斜的光；从轨道上一眼看过去，两种时刻仿佛在同一座山里重叠。",
+        "image": {
+          "path": "images/2026-12-01/photo.jpg",
+          "credit": "国际空间站第75远征队，2026年11月13日，影像ISS075-E-267074；NASA约翰逊航天中心地球观测团队；NASA，NASA公开影像（https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/）；缩放为简报用图"
+        },
+        "sources": [
+          {
+            "name": "NASA地球观测站图文",
+            "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/"
+          },
+          {
+            "name": "NASA航天员影像档案",
+            "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS075&roll=E&frame=267074"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "杜特尔特在海牙受审，对三项反人类罪指控不认罪",
+          "summary": "国际刑事法院11月30日开审菲律宾前总统杜特尔特案，控方指其在禁毒行动中涉嫌参与针对平民的杀戮。杜特尔特对三项指控均作无罪答辩，案件尚未判决。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "国际刑事法院",
+              "url": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/4912533fb7e183204bdc1ee62f28a49e"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:International_Criminal_Court_Headquarters%2C_Netherlands.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/International_Criminal_Court_Headquarters%2C_Netherlands.jpg/960px-International_Criminal_Court_Headquarters%2C_Netherlands.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "荷兰海牙国际刑事法院总部资料照；Hypergio，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "国际刑事法院",
+              "type": "org",
+              "explanation": "这是依据《罗马规约》成立的法院，追诉涉嫌战争罪、反人类罪等犯罪的个人。它不是裁决国家之间争端的国际法院。"
+            },
+            {
+              "term": "开庭与判决",
+              "type": "concept",
+              "explanation": "庭审开始后，法官将听取控辩双方陈述并审查证据。开庭和指控成立是两回事，被告仍享有无罪推定。"
+            }
+          ]
+        },
+        {
+          "headline": "乌克兰六个地区的能源设施遇袭，九个地区报告断电",
+          "summary": "乌克兰官员11月30日表示，俄方夜间袭击了六个地区的能源设施，部分高压变电站受损。九个地区报告停电；受袭设施所在区域和出现供电中断的范围并不相同。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.investing.com/news/world-news/russia-hits-energy-sites-in-six-ukrainian-regions-officials-say-5056038"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Kyiv_during_the_blackout_caused_by_Russian_missile_attacks%2C_November_2022.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kyiv_during_the_blackout_caused_by_Russian_missile_attacks%2C_November_2022.jpg/960px-Kyiv_during_the_blackout_caused_by_Russian_missile_attacks%2C_November_2022.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2022年11月的基辅停电资料照，非本次袭击现场；Bektour，CC BY 4.0（https://creativecommons.org/licenses/by/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "高压变电站",
+              "type": "term",
+              "explanation": "变电站接入输电干线，并按不同电压等级把电力送往下游网络。关键节点受损时，断电范围可能越过设施所在行政区。"
+            },
+            {
+              "term": "紧急限电",
+              "type": "concept",
+              "explanation": "当线路或供电能力突然下降，电网可能临时断开部分负荷以维持整体稳定。它与事前公布的轮流停电时间表不是一回事。"
+            }
+          ]
+        },
+        {
+          "headline": "国际刑警组织大会在香港开幕，讨论跨境犯罪协作",
+          "summary": "国际刑警组织第94届全体大会11月30日在香港开幕，将持续至12月3日。议程涉及如何用共享的警务工具应对不断变化的跨境犯罪，会议召开不等于议案已经通过。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "国际刑警组织",
+              "url": "https://www.interpol.int/fr/Actualites-et-evenements/Actualites/2026/INTERPOL-General-Assembly-to-strengthen-global-response-to-evolving-crime-threats"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:HK_ConventionCentre.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/HK_ConventionCentre.jpg/960px-HK_ConventionCentre.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "香港会议展览中心资料照，非本届大会现场；Lawrencekhoo，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "国际刑警组织",
+              "type": "org",
+              "explanation": "它为各成员的警务机关提供信息交换和协作渠道。它没有在各地自行逮捕嫌疑人的警队，具体执法由相关司法辖区负责。"
+            },
+            {
+              "term": "全体大会",
+              "type": "term",
+              "explanation": "这是国际刑警组织的最高决策机构，由成员代表出席。会议期间的发言、议案和正式表决结果需要区别看待。"
+            }
+          ]
+        },
+        {
+          "headline": "联合国安理会听取加沙通报，首批外国部队仍未公布进驻日期",
+          "summary": "联合国安理会11月30日听取加沙最新情况简报，以色列已同意首批国际部队进驻，相关人士提到乌干达和摩洛哥拟参与。获准进驻与实际抵达不同，尚不能据此认定部署已完成。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "联合国通报",
+              "url": "https://www.un.org/en/security-council-live-first-foreign-troops-cleared-gaza-peace-plan-hangs-balance"
+            },
+            {
+              "name": "联合国政治与建设和平事务部",
+              "url": "https://dppa.un.org/en/speeches-and-statements/remarks-by-usg-dicarlo-to-the-security-council-on-the-middle-east-as"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber%2C_straight-on_view.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/United_Nations_Headquarters_-_Security_Council_chamber%2C_straight-on_view.jpg/960px-United_Nations_Headquarters_-_Security_Council_chamber%2C_straight-on_view.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "纽约联合国安理会会议厅资料照，非此次通报现场；Jdforrester，CC BY 4.0（https://creativecommons.org/licenses/by/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "国际稳定部队",
+              "type": "org",
+              "explanation": "这是加沙停火安排中拟部署的安全力量，由参与国提供人员。它与联合国直接指挥的蓝盔维和行动不能画等号。"
+            },
+            {
+              "term": "安理会通报",
+              "type": "term",
+              "explanation": "相关官员在会上说明停火、救援和实施进度。通报并不是一次表决，也不等于通过了新的授权。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "日本央行行长称下次会议将评估利率，日元与日债收益率走高",
+          "summary": "日本央行行长植田和男11月30日在名古屋说，将在包括下次会议在内的每次会议依据物价、经济和金融状况作判断。路透社报道日元对美元和日本十年期国债收益率随后走高，12月17日至18日会议尚未作决定。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "日本央行讲话全文",
+              "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm"
+            },
+            {
+              "name": "日本央行日程与政策信息",
+              "url": "https://www.boj.or.jp/en/"
+            },
+            {
+              "name": "路透社",
+              "url": "https://ca.marketscreener.com/news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-ce7851ded880f225"
+            },
+            {
+              "name": "全国银行间同业拆借中心",
+              "url": "https://www.chinamoney.com.cn/chinese/rdgz/20261120/3453464.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Head_Office%2CChuo-city%2CTokyo%2CJapan.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Bank_of_Japan_Head_Office%2CChuo-city%2CTokyo%2CJapan.jpg/960px-Bank_of_Japan_Head_Office%2CChuo-city%2CTokyo%2CJapan.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "日本银行东京总部资料照；katorisi，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0）"
+          },
+          "glossary": [
+            {
+              "term": "政策利率",
+              "type": "concept",
+              "explanation": "央行通过调整短期政策利率影响借贷条件和资金价格。行长发表讲话会改变市场预期，但不构成利率决议。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国11月20日公布的一年期和五年期以上贷款市场报价利率分别为3.0%和3.5%。它们是银行贷款定价参考，并不与日本央行的短期政策利率同口径，因此不能直接相减得出政策松紧差。"
+            }
+          ]
+        },
+        {
+          "headline": "印度7至9月实际GDP同比增长7.9%，服务业与制造业支撑增长",
+          "summary": "印度统计和计划执行部11月30日公布，7至9月实际GDP同比增7.9%，略高于4至6月的7.8%。制造业实际增加值增长9.3%，建筑业增长9.8%，服务业增长8.8%。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "印度统计和计划执行部",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3"
+            },
+            {
+              "name": "中国国家统计局",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202610/t20261020_1965658.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:India_textile_fashion_industry_workers.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/India_textile_fashion_industry_workers.jpg/960px-India_textile_fashion_industry_workers.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2008年印度蒂鲁布尔纺织工厂资料照；Fabrics for Freedom，CC BY 2.0（https://creativecommons.org/licenses/by/2.0）"
+          },
+          "glossary": [
+            {
+              "term": "实际GDP",
+              "type": "concept",
+              "explanation": "按不变价格核算，用来剔除物价变动，观察经济产出变化。印度当期名义GDP同比增长12.5%，不能同实际增速混用。"
+            },
+            {
+              "term": "增加值",
+              "type": "concept",
+              "explanation": "行业产出扣除生产中用掉的原材料和服务等中间投入，就得到该行业新创造的价值。印度制造业实际增加值增9.3%，并不意味着它直接拉动GDP增长9.3个百分点。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "同一时期中国实际GDP同比增4.5%、制造业增加值增5.9%，比印度对应增速各低3.4个百分点。印度把7至9月列为财政年度第二季度，中国列为日历第三季度，这里比较的是同一时期的实际同比增速，不是经济体量。"
+            }
+          ]
+        },
+        {
+          "headline": "加拿大第三季度实际GDP环比增长0.5%，投资和内需支撑增长",
+          "summary": "加拿大统计局11月30日公布，第三季度实际GDP环比增长0.5%，住宅和非住宅建筑投资及家庭支出增加。出口下降0.6%，企业减少库存也拖累了当季数据。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "加拿大统计局",
+              "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm"
+            },
+            {
+              "name": "中国国家统计局",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202610/t20261020_1965658.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Toronto_Skyline_viewed_from_Centre_Island.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Toronto_Skyline_viewed_from_Centre_Island.jpg/960px-Toronto_Skyline_viewed_from_Centre_Island.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2024年从中央岛拍摄的加拿大多伦多天际线；TheWxResearcher，CC0（http://creativecommons.org/publicdomain/zero/1.0/deed.en）"
+          },
+          "glossary": [
+            {
+              "term": "支出法GDP",
+              "type": "concept",
+              "explanation": "支出法从消费、投资、政府支出和净出口等方面计算产出。进口下降在其他条件相同下会提高净出口项，但不能由此推断所有行业都改善。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国第三季度实际GDP经季节调整后环比增1.2%，相同口径的加拿大数字为0.5%，相差0.7个百分点。两者都不是把单季速度推算成全年增速，也不同于第三季度同比数据。"
+            }
+          ]
+        },
+        {
+          "headline": "美国三部门发布在华经商风险提示，未宣布新的贸易限制",
+          "summary": "美国国务院、国土安全部和贸易代表办公室11月30日向在中国经营、投资或贸易的美国企业发布联合提示。所述风险是美方对中国相关法规及拟议措施的评估，该文件本身不是一项新关税或出口管制。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "美国国务院通报原文转发",
+              "url": "https://www.pubt.io/view/095C7C8641E73C39BA46DA7471FB17EA16DDB944"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/15c8a251dd64e1de31eb6e3f72e9b8a0"
+            },
+            {
+              "name": "中国国务院令第834号",
+              "url": "https://www.mee.gov.cn/zcwj/gwywj/202604/t20260408_1148459.shtml"
+            },
+            {
+              "name": "中国司法部第835号条例解读",
+              "url": "https://www.moj.gov.cn/pub/sfbgw/zwxxgk/fdzdgknr/fdzdgknrjdhy/202604/t20260413_533761.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:United_States_Department_of_State_headquarters.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/United_States_Department_of_State_headquarters.jpg/960px-United_States_Department_of_State_headquarters.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "美国国务院华盛顿总部资料照；AgnosticPreachersKid，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0）"
+          },
+          "glossary": [
+            {
+              "term": "商业风险提示",
+              "type": "term",
+              "explanation": "相关部门用提示说明自己认定的合规风险，提醒企业留意业务安排。提示与有强制力的新规不同，两者不能混写。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "美方提示提到的中国规定包括3月公布的《国务院关于产业链供应链安全的规定》与4月公布的《中华人民共和国反外国不当域外管辖条例》。中方原文分别说明了供应链与域外管辖的监管框架，美国此次文件是风险评价，两者不是同一性质的制度。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "英伟达扩大出口合规措施，将要求部分海外云商核验芯片位置",
+          "summary": "英伟达11月30日宣布，拟要求美国以外的部分独立AI云服务商使用工具核验芯片身份和位置，并继续做发货后的检查。公司新设首席合规官等管理安排，首席合规官将向黄仁勋和董事会汇报，公司仍在物色人选。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "英伟达投资者关系",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx"
+            },
+            {
+              "name": "美国商务部工业与安全局",
+              "url": "https://www.bis.gov/si/exclusionnotesubmission"
+            },
+            {
+              "name": "路透社补充报道",
+              "url": "https://malaysia.news.yahoo.com/nvidia-deploy-tracking-tools-curb-140725127.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2023年英伟达圣克拉拉总部资料照；Coolcaesar，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "芯片身份与位置核验",
+              "type": "concept",
+              "explanation": "英伟达说，客户可用Fleet Intelligence核验设备资料，供美国监管审计使用。本次公告增加的是特定云服务商的使用要求，不代表所有英伟达芯片都已部署该工具。"
+            },
+            {
+              "term": "云算力远程访问",
+              "type": "term",
+              "explanation": "用户可以在设备所在国之外，通过网络租用服务器的计算资源。美国商务部11月发布的规则涉及部分先进设备的跨境远程使用，这与是否准许把芯片实体出口是两种监管问题。"
+            }
+          ]
+        },
+        {
+          "headline": "AWS公布Quick办公助手更新，与惠普合作并接入Kiro",
+          "summary": "亚马逊云科技在11月30日公布Quick的新功能，包括与惠普合作、接入Kiro，并推出面向不同行业的定制工具。公告涉及多项不同进度的功能，不能把合作计划等同于所有电脑已经可用。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "亚马逊公告",
+              "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:The_Venetian_Las_Vegas.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/The_Venetian_Las_Vegas.jpg/960px-The_Venetian_Las_Vegas.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "拉斯维加斯威尼斯人酒店资料照，非大会当日现场；Julian Lupyan，CC0（http://creativecommons.org/publicdomain/zero/1.0/deed.en）"
+          },
+          "glossary": [
+            {
+              "term": "AWS Quick",
+              "type": "term",
+              "explanation": "AWS将它定位为工作助手，可在同一界面里处理与工作资料有关的查询和任务。它不同于面向普通家庭使用的Alexa。"
+            },
+            {
+              "term": "Kiro",
+              "type": "term",
+              "explanation": "Kiro是AWS面向软件开发的工具，可以辅助整理需求和编写代码。此次公告谈的是它与Quick之间的工作衔接，不是推出一款新的基础模型。"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI视觉化工具Agent Builder到达停用日",
+          "summary": "OpenAI开发者文档把11月30日列为Agent Builder停用日，并给出迁移到Agents SDK或ChatGPT工作区代理的路径。停用对象是这套可视化搭建工具，不是所有OpenAI代理产品。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "OpenAI停用文档",
+              "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
+              "name": "OpenAI迁移说明",
+              "url": "https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/960px-1515_Third_Street.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "旧金山OpenAI总部资料照；Coolcaesar，CC BY 4.0（https://creativecommons.org/licenses/by/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "Agent Builder",
+              "type": "term",
+              "explanation": "这个可视化界面过去允许开发者把模型、工具和判断步骤排成一个工作流程。它是一套设计工具，不是一个单独的聊天模型。"
+            },
+            {
+              "term": "迁移路径",
+              "type": "concept",
+              "explanation": "Agents SDK面向用代码构建与运行代理的团队，工作区代理则面向ChatGPT工作区内的协作。原有流程用到的集成和控制方式未必完全对应，迁移后仍需验证。"
+            }
+          ]
+        },
+        {
+          "headline": "微软发布研讨纪要：部署AI的数量不等于工作改善",
+          "summary": "微软AI经济研究所相关负责人11月30日发布研讨纪要，提出应区分AI采用率、流程中的实际产出和谁承担转型成本。文中所列是讨论和度量建议，不是一项已经测出就业净增减的研究。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "微软AI经济研究所纪要",
+              "url": "https://blogs.microsoft.com/on-the-issues/2026/11/30/beyond-adoption-how-organizations-shape-ais-effects-on-work/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Building92microsoft.jpg/960px-Building92microsoft.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "美国雷德蒙德微软园区92号楼资料照；Coolcaesar，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "AI采用率",
+              "type": "concept",
+              "explanation": "采用率可描述多少人或组织在用工具，却不能直接说明工作质量、工时或岗位数如何变化。即使同一个岗位广泛使用AI，不同任务的结果也可能不同。"
+            },
+            {
+              "term": "工作流程度量",
+              "type": "concept",
+              "explanation": "评估工具时，可以把它放回实际工作的多个环节，观察返工、协作和产出质量。单个任务缩短了时间，不能自动推导整个组织效果相同。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "刚果（金）本轮埃博拉疫情已报告6025人死亡",
+          "summary": "美联社11月30日援引刚果（金）卫生部门数据称，自5月宣布疫情以来已报告12254例病例、至少6025人死亡。东部部分地区的医疗应对还受到武装冲突和医疗设施遇袭影响。",
+          "importance": "major",
+          "sources": [
+            {
+              "name": "美联社引刚果（金）卫生部门",
+              "url": "https://apnews.com/article/65c53256ebeb80fa1156072517622a4a"
+            },
+            {
+              "name": "世界卫生组织风险评估",
+              "url": "https://www.who.int/publications/m/item/who-rapid-risk-assessment-ebola-disease-caused-by-bundibugyo-virus--democratic-republic-of-the-congo-v5"
+            },
+            {
+              "name": "非洲疾控中心阶段报告",
+              "url": "https://africacdc.org/download/the-bundibugyo-ebola-outbreak-in-africa-six-month-situation-and-response-report/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:CD-Beni.png"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/CD-Beni.png/960px-CD-Beni.png?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "刚果（金）贝尼位置图，非实时疫情分布；Acntx，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）"
+          },
+          "glossary": [
+            {
+              "term": "北基伍省",
+              "type": "term",
+              "explanation": "北基伍位于刚果（金）东部，贝尼是当地城市之一。美联社报道，贝尼遇袭的一家卫生中心会把疑似病例转介至治疗中心，本身不收治这类病人。"
+            },
+            {
+              "term": "累计报告数",
+              "type": "concept",
+              "explanation": "病例和死亡数字是疫情宣布以来的累计通报，不是单日新增。各机构统计截点可能不同，不能把旧一周的统计与新公布的全国累计混用。"
+            }
+          ]
+        },
+        {
+          "headline": "墨西哥恰帕斯州发生6.8级地震，多地有震感",
+          "summary": "墨西哥恰帕斯州11月30日早上发生6.8级地震，墨西哥城和邻国危地马拉部分地区也有震感。当地启动安全检查，初期报告的损坏和受伤情况仍在核实。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "墨西哥国立自治大学工程研究所",
+              "url": "https://www.uis.unam.mx/PDF/UIS-IIUNAM_rep_prelim_20261130_073600_CHIS_M6_8.pdf"
+            },
+            {
+              "name": "美国地质调查局",
+              "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4/pager"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/c15263eb16ace908046101ae5d461cb0"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Col_Azteca_Arriaga_Chiapas.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Col_Azteca_Arriaga_Chiapas.jpg/960px-Col_Azteca_Arriaga_Chiapas.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "墨西哥恰帕斯州阿里亚加资料照，非地震现场；Jorgeluist89，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0）"
+          },
+          "glossary": [
+            {
+              "term": "恰帕斯州",
+              "type": "term",
+              "explanation": "它位于墨西哥南部，与危地马拉接壤。墨西哥地震机构把这次震中定位在该州阿里亚加东北一带。"
+            },
+            {
+              "term": "震级与烈度",
+              "type": "concept",
+              "explanation": "震级表达地震本身的大小，烈度描述某一个地点摇晃得有多强。即使是一次地震，各地因为距离、深度和地质条件不同，感受到的摇晃也会不同。"
+            }
+          ]
+        },
+        {
+          "headline": "保加利亚大雪打断供电和交通，部分铁路旅客滞留",
+          "summary": "保加利亚多地周末至11月30日遭遇低温和降雪，交通和供电受阻。保加利亚通讯社报道，一列约有200名乘客的列车因接触网断线，在西北部停留数小时。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "保加利亚通讯社",
+              "url": "https://www.bta.bg/en/news/bulgaria/1257071-heavy-snowfall-disrupts-power-supply-and-transport-across-bulgaria"
+            },
+            {
+              "name": "供电企业EVN",
+              "url": "https://www.evn.bg/Home/About-evn/Media/PRs/20261129.aspx"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/4bceb25f6e07c3eaea0d8629145f6867"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Sofia_winter_%28Alexander_Nevsky_Cathedral%29_-_panoramio.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sofia_winter_%28Alexander_Nevsky_Cathedral%29_-_panoramio.jpg/960px-Sofia_winter_%28Alexander_Nevsky_Cathedral%29_-_panoramio.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "保加利亚索非亚雪景资料照，非本次风雪；Nikolai Karaneschev，CC BY 3.0（https://creativecommons.org/licenses/by/3.0）"
+          },
+          "glossary": [
+            {
+              "term": "铁路接触网",
+              "type": "term",
+              "explanation": "这是铺在电气化铁路上方、给列车供电的线路。线路断裂会阻断电力牵引，积雪或道路条件也可能延长抢修时间。"
+            },
+            {
+              "term": "区域配电",
+              "type": "term",
+              "explanation": "配电企业把电力从输电网络送到社区和各户。不同供电区恢复时间不一，一个运营商的统计不能当作全国停电总数。"
+            }
+          ]
+        },
+        {
+          "headline": "威尔士两段铁路因暴雨预警计划停运一天",
+          "summary": "英国铁路资讯服务11月30日通报，因大雨预警，威尔士交通公司12月1日将停开兰迪德诺一带至布莱瑙费斯蒂尼奥格、以及斯旺西至兰德林多德两段列车。铁路方面已申请替代交通，当时没有宣布所有替代班次。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英国国家铁路资讯",
+              "url": "https://www.nationalrail.co.uk/disruptions/tf-w-weather-20261130/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Class_197_train_approaching_Cardiff_Central.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Class_197_train_approaching_Cardiff_Central.jpg/960px-Class_197_train_approaching_Cardiff_Central.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "威尔士交通公司197型列车资料照，非停运线路现场；Suntooth，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "琥珀色预警",
+              "type": "term",
+              "explanation": "英国气象局用颜色提示可能影响和发生概率，琥珀色比黄色更严峻。预警意味着部分地区需要提前准备，并不保证每处都发生洪水。"
+            },
+            {
+              "term": "铁路替代交通",
+              "type": "term",
+              "explanation": "列车停开时，运营商可以请求巴士等接驳。申请接驳不等于全部车次安排就绪，具体时段仍以运营方更新为准。"
+            }
+          ]
+        },
+        {
+          "headline": "悉尼塔龙加动物园启用野生动物教学医院",
+          "summary": "澳大利亚新南威尔士州政府11月29日通报，悉尼塔龙加动物园的新野生动物教学医院开幕，设施将用于救治本地野生动物和培训人员。它把临床治疗和教学放在同一地点，也将承担康复和研究工作。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "新南威尔士州政府",
+              "url": "https://www.nsw.gov.au/ministerial-releases/australias-most-advanced-wildlife-teaching-hospital-opens-at-taronga-zoo-sydney"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Taronga_Zoo_entrance.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Taronga_Zoo_entrance.jpg/960px-Taronga_Zoo_entrance.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "悉尼塔龙加动物园入口资料照，非新医院建筑；Maksym Kozlenko，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "塔龙加动物园",
+              "type": "org",
+              "explanation": "这座动物园位于悉尼港北岸。它参与新南威尔士州的野生动物救护，也承担动物保育和公众教育。"
+            },
+            {
+              "term": "野生动物教学医院",
+              "type": "term",
+              "explanation": "这类设施除了诊疗，还用真实病例训练兽医和护理人员。救护对象的检查、隔离以及能否放归，取决于物种和伤病状况。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "巴基斯坦首位入轨航天员乘神舟二十三号返回",
+          "summary": "北京时间11月30日5时21分，神舟二十三号返回舱在东风着陆场着陆，张志远、黎家盈和巴基斯坦航天员穆罕默德·齐尚·阿里于6时13分安全出舱。阿里搭乘神舟二十四号升空，在轨驻留5天，期间参与中巴合作实验。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "中国载人航天工程网",
+              "url": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html"
+            },
+            {
+              "name": "中国航天科技集团",
+              "url": "https://www.spacechina.com/n25/n2014789/n2414549/c4767290/content.html"
+            },
+            {
+              "name": "巴基斯坦新闻部",
+              "url": "https://pid.gov.pk/site/press_detail/35027"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Chinese_Tiangong_Space_Station.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Chinese_Tiangong_Space_Station.jpg/960px-Chinese_Tiangong_Space_Station.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "天宫空间站一期最大构型示意，非本次任务照片；Shujianyang，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "神舟二十三号与二十四号",
+              "type": "term",
+              "explanation": "神舟二十三号早在5月升空，二十四号于11月把阿里送入太空。两批任务在站上交接后，阿里随张志远和黎家盈搭乘二十三号返回。"
+            },
+            {
+              "term": "入轨飞行",
+              "type": "concept",
+              "explanation": "航天器进入环绕地球的轨道，与未进入轨道便返回的亚轨道飞行不同。阿里是巴基斯坦首位入轨航天员，也是天宫空间站首位外籍到访者。"
+            }
+          ]
+        },
+        {
+          "headline": "辛达罗夫再下一局，国际象棋世界冠军赛暂以4比2领先",
+          "summary": "国际棋联赛历显示，挑战者辛达罗夫11月30日在第六局执黑，于第25回合战胜古克什。继第五局拿下首胜后，他以4比2领先，比赛尚未结束。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "国际棋联对局结果",
+              "url": "https://worldchampionship.fide.com/games"
+            },
+            {
+              "name": "国际棋联赛事赛历",
+              "url": "https://worldchampionship.fide.com/schedule"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Javokhir_Sindarov.jpg/960px-Javokhir_Sindarov.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2024年布达佩斯国际象棋奥林匹克赛上的辛达罗夫，非本场照片；MiroJP，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "执黑",
+              "type": "term",
+              "explanation": "国际象棋由白方先行，对局记录按白方、黑方顺序列出。第六局结果记为0比1，也就是白方古克什输、黑方辛达罗夫赢。"
+            },
+            {
+              "term": "世界冠军对抗赛",
+              "type": "term",
+              "explanation": "这是卫冕冠军与挑战者之间的多局比赛，胜一局得一分，和棋双方各得半分。暂时领先并不等于已获得冠军。"
+            }
+          ]
+        },
+        {
+          "headline": "阿森纳两度落后追成2比2，哈兰德再次对枪手进球",
+          "summary": "英超11月29日比赛中，阿森纳在主场2比2战平曼城，廷贝尔接角球扳平。英超官网统计，哈兰德已连续五场英超对阵阿森纳时进球。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英超官网",
+              "url": "https://www.premierleague.com/en/news/4775157/what-we-learned-from-sundays-premier-league-matches"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/London_Emirates_Stadium_arsenal.jpg/960px-London_Emirates_Stadium_arsenal.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "英国伦敦阿森纳酋长球场资料照；Arne Müseler，CC BY-SA 3.0 de（https://creativecommons.org/licenses/by-sa/3.0/de/deed.en）"
+          },
+          "glossary": [
+            {
+              "term": "尤里恩·廷贝尔",
+              "type": "person",
+              "explanation": "廷贝尔是荷兰后卫，效力于阿森纳。本场他在远门柱接到埃泽开出的角球，用大腿将球挡进，帮助球队第二次扳平。"
+            },
+            {
+              "term": "角球",
+              "type": "term",
+              "explanation": "球由防守一方最后碰到并越过本方底线、又未形成进球时，进攻方可从角旗附近开球。阿森纳的第二个进球来自这一重新开球的机会，不是点球。"
+            }
+          ]
+        },
+        {
+          "headline": "澳大利亚批准为野生小企鹅种群接种禽流感疫苗",
+          "summary": "澳大利亚政府11月27日宣布，为部分野生小企鹅种群接种禽流感疫苗的方案获得放行。这是针对易受影响物种的预防安排，不等于所涉种群已经感染或接种完毕。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "澳大利亚农业部联合公告",
+              "url": "https://minister.agriculture.gov.au/collins/media-releases/joint-media-release-green-light-bird-flu-vaccination-wild-little-penguin-colonies"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Eudyptula_minor_Phillip_Island.JPG"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Eudyptula_minor_Phillip_Island.JPG/960px-Eudyptula_minor_Phillip_Island.JPG?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "澳大利亚菲利普岛的小企鹅资料照，非本次疫苗项目照片；Magnus Kjaergaard，CC BY 3.0（https://creativecommons.org/licenses/by/3.0）"
+          },
+          "glossary": [
+            {
+              "term": "小企鹅",
+              "type": "term",
+              "explanation": "小企鹅是体形很小的企鹅，分布于澳大利亚南部等地。项目针对野生种群，和动物园中对圈养个体的接种不是同一阶段。"
+            },
+            {
+              "term": "野生动物接种",
+              "type": "concept",
+              "explanation": "在保护重点物种时，接种可以是降低风险的工具之一。是否适用取决于种群状况与监测安排，不能把批准理解为疫病已消除。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "周彤《谎言生活》获东京FILMeX最佳影片",
+          "summary": "东京FILMeX于11月29日颁奖，由周彤执导、以哈尔滨为重要场景的处女长片《谎言生活》获最佳影片。新加坡作品《阿Girl》获得评审团特别奖。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "东京FILMeX颁奖报告",
+              "url": "https://note.com/tokyofilmex/n/ne41042032cc6"
+            },
+            {
+              "name": "官方竞赛片单",
+              "url": "https://filmex.jp/en/2026/program/fc.html"
+            },
+            {
+              "name": "金马影展中文片名",
+              "url": "https://goldenhorse.org.tw/awards/nw/?ins=53&sc=10&search_regist_year=2026&serach_type=flim"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Upper_facade_of_the_Yurakucho_Center_Building_in_Chiyoda%2C_Tokyo.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Upper_facade_of_the_Yurakucho_Center_Building_in_Chiyoda%2C_Tokyo.jpg/960px-Upper_facade_of_the_Yurakucho_Center_Building_in_Chiyoda%2C_Tokyo.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "东京有乐町中心大楼资料照，朝日大厅所在建筑；Syced，CC0（http://creativecommons.org/publicdomain/zero/1.0/deed.en）"
+          },
+          "glossary": [
+            {
+              "term": "周彤",
+              "type": "person",
+              "explanation": "周彤以Michelle Zhou的名字参与本届电影节，她在台上介绍这部作品是自己的长片处女作。她希望观众透过电影看到哈尔滨人的生活和相处方式。"
+            },
+            {
+              "term": "东京FILMeX",
+              "type": "org",
+              "explanation": "这是一项重视亚洲独立与作者电影的影展，与东京国际电影节并非同一个活动。第27届于11月20日至29日举行。"
+            }
+          ]
+        },
+        {
+          "headline": "彼得·塞勒斯执导并主演的《托帕兹先生》进入BFI线上片单",
+          "summary": "英国电影协会把1961年喜剧《托帕兹先生》列入11月30日的线上片单。彼得·塞勒斯出演一名教师，影片以他的遭遇讽刺金钱如何改变人的处世方式。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英国电影协会11月片单",
+              "url": "https://www.bfi.org.uk/news/bfi-player-november-2026-line-up"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Peter_Sellers_at_home_Allan_Warren.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Peter_Sellers_at_home_Allan_Warren.jpg/960px-Peter_Sellers_at_home_Allan_Warren.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "彼得·塞勒斯肖像资料照，非影片剧照；Allan warren，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0）"
+          },
+          "glossary": [
+            {
+              "term": "彼得·塞勒斯",
+              "type": "person",
+              "explanation": "塞勒斯是英国喜剧演员，以《粉红豹》系列等作品为人熟悉。《托帕兹先生》也是他执导的长片，由他本人出演片名角色。"
+            },
+            {
+              "term": "BFI Player",
+              "type": "term",
+              "explanation": "英国电影协会通过这个线上平台提供经典片、修复片和新片等。进入线上片单不同于新片首映，观看地区和条件以平台为准。"
+            }
+          ]
+        },
+        {
+          "headline": "西班牙电影《La Bola Negra》将于12月2日上线",
+          "summary": "Netflix列出的上线日为12月2日，此前已在部分影院上映。影片由哈维尔·卡尔沃与哈维尔·安布罗西执导，从三个不同时代的人物串起近一个世纪的西班牙故事。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Netflix官方片讯",
+              "url": "https://www.netflix.com/tudum/articles/la-bola-negra-release-date-cast-photos"
+            },
+            {
+              "name": "Netflix媒体中心",
+              "url": "https://media.netflix.com/en/only-on-netflix/82964412"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Javier_Calvo_and_Javier_Ambrossi_at_the_2026_Toronto_International_Film_Festival.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Javier_Calvo_and_Javier_Ambrossi_at_the_2026_Toronto_International_Film_Festival.jpg/960px-Javier_Calvo_and_Javier_Ambrossi_at_the_2026_Toronto_International_Film_Festival.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2026年多伦多国际电影节上的卡尔沃与安布罗西，资料照；Kacy Bao，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "国际影片申报",
+              "type": "term",
+              "explanation": "西班牙选中这部片作为本届奥斯卡国际影片奖的国家申报作品。国家申报不等于进入最终提名名单。"
+            },
+            {
+              "term": "先院线后流媒体",
+              "type": "concept",
+              "explanation": "电影可以先在部分城市影院放映，再扩大覆盖或上线。片方安排不同的发行阶段，并不表示每个国家或地区都能在同一天观看。"
+            }
+          ]
+        },
+        {
+          "headline": "伦敦BFI将放映布列松遗作《钱》，安排映前导赏",
+          "summary": "英国电影协会南岸影院将于当地12月1日放映法国导演罗贝尔·布列松的《钱》，并安排延长版映前导赏。1983年的原片改编自托尔斯泰故事，以一张假钞牵出一连串后果。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "BFI南岸放映资料",
+              "url": "https://whatson.bfi.org.uk/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=largent"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:BFI_Southbank_2025-08-21.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/BFI_Southbank_2025-08-21.jpg/960px-BFI_Southbank_2025-08-21.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "英国电影协会伦敦南岸影院资料照；Ewan Munro，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "罗贝尔·布列松",
+              "type": "person",
+              "explanation": "布列松是法国导演，《扒手》和《死囚越狱》也是他的作品。《钱》是他完成的最后一部长片。"
+            },
+            {
+              "term": "映前导赏",
+              "type": "term",
+              "explanation": "BFI安排曾任Artificial Eye总经理的罗伯特·比森介绍本片，由杰森·伍德主持。这个环节属于本次放映活动，并不是对原片的改剪。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "葡萄牙讽刺小说《心、头脑和胃》将推出英译本",
+          "summary": "加拿大出版社8th House排定12月1日推出弗朗西斯·莫尔翻译的《心、头脑和胃》（暂译）平装本，并称这是这部1862年葡萄牙小说的首个英译本。主人公在遗稿里回顾爱情、新闻业和乡居生活，编者的批注则暴露出他没察觉的荒唐。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "8th House出版社",
+              "url": "https://www.8thhousepublishing.com/press/673-8th-house-publishing-to-release-the-first-ever-english-translation-of-camilo-castelo-branco-s-heart%2C-head-and-stomach.html"
+            },
+            {
+              "name": "葡萄牙国家印刷出版社免费原文",
+              "url": "https://imprensanacional.pt/coracao-cabeca-e-estomago/"
+            },
+            {
+              "name": "澳门公共图书馆",
+              "url": "https://www.library.gov.mo/zh-hant/library-collections/special-collections/ancient-texts?ancient=book_215"
+            },
+            {
+              "name": "议事亭藏书楼《善与恶》",
+              "url": "https://www.library.gov.mo/zh-hans/library-collections/special-collections/ancient-texts?ancient=book_217"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Camilo_Castelo_Branco.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Camilo_Castelo_Branco.jpg/960px-Camilo_Castelo_Branco.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "1890年卡米洛·卡斯特罗·布朗库版画肖像，非新版封面；Francisco Pastor Muntó据Ernesto Condeixa作品刻制，公有领域（https://creativecommons.org/publicdomain/mark/1.0/）"
+          },
+          "glossary": [
+            {
+              "term": "庇山耶与澳门藏书",
+              "type": "person",
+              "explanation": "葡萄牙诗人庇山耶1894年到澳门任教，后来担任法官。澳门公共图书馆记载他收藏过卡米洛·卡斯特罗·布朗库的六部著作，其中1877年版《善与恶》现藏于议事亭藏书楼，并非此次新译的小说。"
+            },
+            {
+              "term": "遗稿体小说",
+              "type": "concept",
+              "explanation": "小说把主人公设定为已经去世，再让一名虚构编者整理、批注他的手稿。读者既能听见主人公自述，也能从编者的反讽里看出他的盲点。"
+            }
+          ]
+        },
+        {
+          "headline": "托卡尔丘克《太古和其他的时间》将推出美国英译新版",
+          "summary": "美国Riverhead出版社排定12月1日推出小说《太古和其他的时间》的英译精装、电子书与有声版，译者仍是安东尼娅·劳埃德-琼斯。波兰语原作于1996年问世，这次是既有英译的新版，并非首次译成英文。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Riverhead书目",
+              "url": "https://www.penguinrandomhouse.com/books/743098/primeval-and-other-times-by-olga-tokarczuk-translated-by-antonia-lloyd-jones/"
+            },
+            {
+              "name": "诺贝尔奖书目",
+              "url": "https://www.nobelprize.org/uploads/2019/10/bio-bibliography-literatureprize2018-2.pdf"
+            },
+            {
+              "name": "北京外国语大学",
+              "url": "https://europe.bfsu.edu.cn/info/1100/3244.htm"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Olga_Tokarczuk-9719.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Olga_Tokarczuk-9719.jpg/960px-Olga_Tokarczuk-9719.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2019年法兰克福书展的托卡尔丘克资料照，非新书封面；Harald Krichel，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "太古村",
+              "type": "term",
+              "explanation": "这是托卡尔丘克虚构的波兰村庄。小说以村庄里几代人的生活让战争和时代变动进入家庭叙事，也把传说嵌进了日常。"
+            },
+            {
+              "term": "易丽君、袁汉镕",
+              "type": "person",
+              "explanation": "两人合作把这部小说由波兰语译成中文。美国新版沿用另外一条出版脉络，即安东尼娅·劳埃德-琼斯的英译。"
+            }
+          ]
+        },
+        {
+          "headline": "克里斯蒂失踪百年之际，劳拉·汤普森新书重走当年路线",
+          "summary": "圣马丁出版社排定12月1日推出劳拉·汤普森《Eleven Days》精装。书里重访阿加莎·克里斯蒂1926年失踪后被找到的地点与经过，作者也援引与克里斯蒂女儿罗莎琳德的交谈。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "圣马丁出版社",
+              "url": "https://academic.macmillan.com/academictrade/9781250461261/elevendays/"
+            },
+            {
+              "name": "英国国家档案馆",
+              "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/police-report-disappearance-agatha-christie/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Christie_at_Hydro.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Christie_at_Hydro.jpg/960px-Christie_at_Hydro.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "1926年伦敦《每日先驱报》剪报，非新书封面；作者不详，公有领域（https://creativecommons.org/publicdomain/mark/1.0/）"
+          },
+          "glossary": [
+            {
+              "term": "劳拉·汤普森",
+              "type": "person",
+              "explanation": "汤普森此前写过克里斯蒂传记，这本书把焦点收窄到1926年12月的11天。她重走部分路线，但对失踪动机的解释仍是作者的判断。"
+            },
+            {
+              "term": "英国国家档案馆警方材料",
+              "type": "org",
+              "explanation": "档案馆保留了与当年搜寻有关的警方文件，可用来核对搜索经过。它不足以单独证实克里斯蒂本人当时的想法。"
+            }
+          ]
+        },
+        {
+          "headline": "《The Light Years》将推美国平装新版，从1937年的一个夏天写起",
+          "summary": "企鹅兰登列出伊丽莎白·简·霍华德小说《The Light Years》的美国平装新版，排定12月1日发行。故事从卡扎莱特一家1937年聚到英格兰乡间开始，子女和大人各自有不愿开口的烦恼。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "企鹅兰登出版书目",
+              "url": "https://www.penguinrandomhouse.com/books/83386/the-light-years-by-elizabeth-jane-howard/9798217459810/"
+            },
+            {
+              "name": "企鹅兰登图书馆部",
+              "url": "https://penguinrandomhouselibrary.com/book/?isbn=9798217459810"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:British_%28English%29_School_-_An_English_Country_House_-_207843_-_National_Trust.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/British_%28English%29_School_-_An_English_Country_House_-_207843_-_National_Trust.jpg/960px-British_%28English%29_School_-_An_English_Country_House_-_207843_-_National_Trust.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "英国乡间宅邸题材的旧画，非小说中的庄园或新版封面；英国画派，英国国民信托藏，公有领域（https://creativecommons.org/publicdomain/mark/1.0/）"
+          },
+          "glossary": [
+            {
+              "term": "伊丽莎白·简·霍华德",
+              "type": "person",
+              "explanation": "霍华德是英国小说家，长期创作以家庭关系为线索的作品。《The Light Years》不是她的新手稿，而是已经出版的系列开篇。"
+            },
+            {
+              "term": "卡扎莱特家族纪事",
+              "type": "term",
+              "explanation": "原系列从第二次世界大战前写起，由数部小说组成。这一册用一个家族的聚会交代人物关系，后续各册才把人生变化放进战争与战后。"
+            }
+          ]
+        },
+        {
+          "headline": "瑞贝卡·李·莫拉莱斯的处女作《Winter Song》将在美国推出",
+          "summary": "作者列出的美国发行日为12月1日，由Ecco出版；英国版排定2027年1月28日。故事把一位临近退休的警察局长和一位刚出狱的男子带进1986年冬天的明尼苏达小镇。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "作者官方网站",
+              "url": "https://rebecaleemorales.com/"
+            },
+            {
+              "name": "作者的剧情介绍",
+              "url": "https://rebecaleemorales.com/about-the-book/"
+            },
+            {
+              "name": "HarperReach出口版",
+              "url": "https://www.harperreach.com/products/winter-song-rebeca-lee-morales-9780008838447/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Southern_PC_Entrance.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Southern_PC_Entrance.jpg/960px-Southern_PC_Entrance.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "明尼苏达州派恩城的2006年雪景资料照，非小说中的镇子；Nathan Johnson，作者释入公有领域（https://commons.wikimedia.org/wiki/File:Southern_PC_Entrance.jpg）"
+          },
+          "glossary": [
+            {
+              "term": "瑞贝卡·李·莫拉莱斯",
+              "type": "person",
+              "explanation": "这部书是莫拉莱斯的第一部长篇小说。她在个人网站放出了由吉姆·梅斯基门朗读的有声书试听。"
+            },
+            {
+              "term": "美英分版",
+              "type": "term",
+              "explanation": "一本英文书可能由不同地区的品牌分别发行，英国版日期不一定与美国版相同。出版商也可能另列出口版，不能只凭一个英文书名认定各地同步上市。"
+            }
+          ]
+        },
+        {
+          "headline": "新书《The Heart Note》从失去的嗅觉写到横跨三个时代的谜团",
+          "summary": "企鹅兰登排定12月1日推出瓦妮莎·麦考斯兰的《The Heart Note》美国精装本。小说从澳大利亚一名失去嗅觉的女子写起，沿着母亲提供的线索回到法国格拉斯，再穿插十六世纪制手套人家的故事。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "企鹅兰登出版书目",
+              "url": "https://www.penguinrandomhouse.com/books/770078/the-heart-note-by-vanessa-mccausland/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_international_de_la_parfumerie.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Mus%C3%A9e_international_de_la_parfumerie.jpg/960px-Mus%C3%A9e_international_de_la_parfumerie.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "法国格拉斯国际香水博物馆资料照，非小说插图；Draupnir3，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0）"
+          },
+          "glossary": [
+            {
+              "term": "中调",
+              "type": "term",
+              "explanation": "英文heart note在香水里指前调淡去后显出的核心香气。小说把它用作书名，把香味从感官体验写成追查家庭记忆的线索。"
+            },
+            {
+              "term": "格拉斯",
+              "type": "term",
+              "explanation": "这座法国南部城市与香料种植和香水制作关系深厚。书中的不同时代在此交会，但其中人物及情节属于小说。"
+            }
+          ]
+        },
+        {
+          "headline": "路易塞利在瓜达拉哈拉谈新作：从给孩子读希腊神话写起",
+          "summary": "墨西哥作家瓦莱里娅·路易塞利11月29日在瓜达拉哈拉书展与作家雅斯米娜·巴雷拉对谈，介绍2026年的小说《Principio, medio, fin》。她说，最初的灵感之一，是在女儿失眠时给她读希腊神话。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展节目",
+              "url": "https://fil.com.mx/prog/resultados.asp?a=Luiselli&b=3&e=2026&f=0&ids=0&idsr=0&lan=1&n=Valeria&r=0"
+            },
+            {
+              "name": "墨西哥《Excélsior》现场报道",
+              "url": "https://www.excelsior.com.mx/cultura/valeria-luiselli-disecciona-valor-mitos-hendidos-principio-medio-fin"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Valeria_Luiselli%2C_escritora_mexicana.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Valeria_Luiselli%2C_escritora_mexicana.jpg/960px-Valeria_Luiselli%2C_escritora_mexicana.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2019年在墨西哥城介绍《Desierto Sonoro》的路易塞利，非本次书展照片；Ángel Soto Saldivar，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "瓦莱里娅·路易塞利",
+              "type": "person",
+              "explanation": "她是墨西哥作家，作品包括《Desierto sonoro》和《Los ingrávidos》。《Principio, medio, fin》已经在2026年出版，这次新闻是她在书展谈创作，并非该书初次发行。"
+            },
+            {
+              "term": "雅斯米娜·巴雷拉",
+              "type": "person",
+              "explanation": "她是墨西哥作家，也是这场新书对谈的主持人。她从小说缘起问起，引出了路易塞利讲给女儿听的神话故事。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "弗洛伦斯·皮尤出席2026年伦敦电影节《In The Shadows》首映，银色长裙映着紫红色的背景。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Florence_Pugh_in_2026.jpg/960px-Florence_Pugh_in_2026.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2026年伦敦电影节《In The Shadows》首映；Marlene Landu，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）"
+          },
+          "source": {
+            "name": "维基共享资源原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Florence_Pugh_in_2026.jpg"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "卡莉·史派妮出席2025年多伦多电影节《Wake Up Dead Man》首映，米白色蕾丝和金色项链衬着深色背景。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Cailee_Spaeny_TIFF_2025_2_%28cropped%29.jpg/960px-Cailee_Spaeny_TIFF_2025_2_%28cropped%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2025年多伦多电影节《Wake Up Dead Man》首映；Max Surprenant，CC BY 4.0（https://creativecommons.org/licenses/by/4.0）"
+          },
+          "source": {
+            "name": "维基共享资源原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Cailee_Spaeny_TIFF_2025_2_%28cropped%29.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "一只北极狐站在覆着苔藓的石头上。厚实的毛和圆耳在灰绿的石缝之间十分显眼。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Arctic_Fox_%2824434689591%29.jpg/960px-Arctic_Fox_%2824434689591%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "北极狐，真实动物摄影；Mathias Appel，CC0（http://creativecommons.org/publicdomain/zero/1.0/deed.en）"
+          },
+          "source": {
+            "name": "维基共享资源原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Arctic_Fox_%2824434689591%29.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "加拉帕戈斯群岛的一只蓝脚鲣鸟站在低矮的枝丛前，蓝色的蹼足比它灰褐的羽毛更抢眼。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Blue-footed-Booby.jpg/960px-Blue-footed-Booby.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "加拉帕戈斯群岛的蓝脚鲣鸟；Kingsmasher678，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）"
+          },
+          "source": {
+            "name": "维基共享资源原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Blue-footed-Booby.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "挪威特罗姆瑟",
+        "paragraphs": [
+          "在挪威北部的特罗姆瑟，十一月底进入极夜，太阳一连数周不升过地平线。但白天并不是一片漆黑：中午前后，南边的天空仍会有一段短暂的暮光。冬天的日程也不只围着天色转。十二月一到，有些家庭会用一本绘本给每个晚上作记号。",
+          "市立图书馆今年配了二十四本一套的绘本，从十二月一日读到平安夜。家长预订时可以填孩子的年龄，再选去总馆、克罗肯或特罗姆斯达伦分馆领，也可以到流动图书车取。今年的预订十一月二十四日就截止了；书包是图书馆出借的，不是商店卖的节日礼包。",
+          "借书不必都赶在柜台有人值班的时候。这三座图书馆平日和节假日都提供早七点到晚十点的自助时段。办过手续的读者在门口扫借书证、输密码就能进去，未满十五岁的孩子要由成人陪同。城里的游泳馆也有固定安排：周二清早六点一刻起，年长泳客可以去游泳，在池边和熟人打招呼。",
+          "读完最后一本绘本，离当地庆祝太阳回来的日子还有几周。那是另一项冬日习俗：一月二十一日，一些特罗姆瑟人会吃叫作 solboller 的太阳甜面包。当地旅游机构介绍，撒砂糖的传统款没有馅，裹糖霜的常包覆盆子馅。那不是圣诞倒数的一部分，而是为冬天里盼了很久的一束阳光准备的。"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Morketidettermiddag.JPG/960px-Morketidettermiddag.JPG?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2008年特罗姆瑟极夜午后资料照；Osopolar，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0）",
+            "caption": "极夜里的特罗姆瑟午后，太阳未升过地平线，天空仍有光。"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Tromso_Library.jpg/960px-Tromso_Library.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "特罗姆瑟图书馆外景资料照；Richard N Horne，CC BY 4.0（https://creativecommons.org/licenses/by/4.0）",
+            "caption": "特罗姆瑟市立图书馆外景，绘本书包也可到分馆或流动图书车领取。"
+          }
+        ]
+      }
+    }
+  ]
+}
