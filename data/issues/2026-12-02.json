@@ -1,0 +1,1199 @@
+{
+  "date": "2026-12-02",
+  "title": "2026年12月2日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "东北风暴过后，海面出现褐色与青绿色纹路",
+        "interpretation": "这张影像由美国航天局泰拉卫星上的中分辨率成像光谱仪于11月28日拍摄，显示美国北卡罗来纳州、弗吉尼亚州和马里兰州一带的海岸。地球观测站于12月1日发布它，并配上同一区域11月18日风暴前的影像。\n\n沿岸的海湾和浅水区出现褐色、绿色和蓝绿色的带状纹路，与外侧较深的深蓝水域分明。此前的对照影像里，大片近岸水域的颜色要暗得多。\n\n美国航天局指出，强风和海浪可能把海床的沉积物重新搅起。雨后涨水的河流也可能把沉积物和溶解的有机物带入海里，这些颜色不能直接当成某一种物质的读数。",
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Nor%E2%80%99easter_Churns_Atlantic_Waters_%281529644_-_28%29.jpg",
+          "credit": "NASA地球观测站／Lauren Dauphin，泰拉卫星MODIS影像，2026年11月28日，NASA公开影像；https://commons.wikimedia.org/wiki/File:Nor%E2%80%99easter_Churns_Atlantic_Waters_(1529644_-_28).jpg"
+        },
+        "sources": [
+          {
+            "name": "NASA地球观测站及风暴前后对照",
+            "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "俄军新一轮袭击乌克兰，多地至少6人死亡",
+          "summary": "美联社12月1日引述乌方官员说，俄军用无人机和导弹袭击基辅等城市，至少6人死亡、数十人受伤，英国驻乌大使的官邸也受损。乌方通报基辅有5人死亡，扎波罗热当地另报1人死亡。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/d5fbe5175ca3b5deb4baa7a6e61319d5"
+            },
+            {
+              "name": "独立转载",
+              "url": "https://www.itv.com/news/2026-12-01/uk-ambassador-residence-in-kyiv-damaged-as-russia-bombards-ukraine"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Kyiv_during_the_blackout_caused_by_Russian_missile_attacks%2C_November_2022.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kyiv_during_the_blackout_caused_by_Russian_missile_attacks%2C_November_2022.jpg/960px-Kyiv_during_the_blackout_caused_by_Russian_missile_attacks%2C_November_2022.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2022年11月的基辅停电资料照，非本次袭击现场；Bektour，CC BY 4.0（https://creativecommons.org/licenses/by/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "基辅与扎波罗热",
+              "type": "term",
+              "explanation": "两地分别有地方伤亡通报，基辅是乌克兰首都。合计数对应这轮袭击的已知统计，不是任一城市的单独数字。"
+            },
+            {
+              "term": "大使官邸",
+              "type": "term",
+              "explanation": "这是外交使节住所，不等同于使馆办公大楼。报道所指是住处受损，不能写成使馆本身遇袭。"
+            }
+          ]
+        },
+        {
+          "headline": "德国和立陶宛加紧筹备常驻德军旅，主力预计明年抵达",
+          "summary": "德国国防部长12月1日访问立陶宛查看部署准备。美联社报道，这支约5000人的部队主力预计2027年下半年抵达；此次是准备进展，不是部队已全部到达。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/a9aaff7a3496fe7ecb4f8d45e89e5713"
+            },
+            {
+              "name": "立陶宛国防部",
+              "url": "https://kam.lt/en/german-brigade-in-lithuania/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:NATO_Headquarters.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/NATO_Headquarters.jpg/960px-NATO_Headquarters.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "北约总部（资料图）；Olnnu，CC BY SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "常驻旅",
+              "type": "term",
+              "explanation": "旅是由多个单位编成的部队。这里的重点是长期驻扎而非短期演训，先遣人员与主力可分批进驻。"
+            },
+            {
+              "term": "立陶宛",
+              "type": "term",
+              "explanation": "它位于波罗的海东岸，是北约成员。该旅的部署是德国与立陶宛间长期合作的一部分。"
+            }
+          ]
+        },
+        {
+          "headline": "加沙医疗人员称再有5人死于以军火力",
+          "summary": "路透社12月1日援引当地医疗人员称，加沙当天有5人死于以军火力。关于外国部队何时到达，报道援引知情人士称最快可能是次年1月，尚非进驻公告。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/"
+            },
+            {
+              "name": "联合国安理会文件",
+              "url": "https://www.un.org/securitycouncil/content/resolutions-adopted-security-council-2026"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:ISS062-E-124837_-_View_of_Earth_-_Jerusalem_-_Kiryat_Gat_-_Gaza_Strip_-_Ashdod_-_Mediterranean_Sea_%28cropped%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/ISS062-E-124837_-_View_of_Earth_-_Jerusalem_-_Kiryat_Gat_-_Gaza_Strip_-_Ashdod_-_Mediterranean_Sea_%28cropped%29.jpg/960px-ISS062-E-124837_-_View_of_Earth_-_Jerusalem_-_Kiryat_Gat_-_Gaza_Strip_-_Ashdod_-_Mediterranean_Sea_%28cropped%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "国际空间站拍摄的加沙与邻近海岸（资料图），非本次事发现场；NASA国际空间站摄影，裁切版，公有领域；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "伤亡统计",
+              "type": "concept",
+              "explanation": "这里是当地医疗人员报告的当日人数，并非战事累计数字。不同媒体的截点可能不同，报道也可能随进一步统计更新。"
+            },
+            {
+              "term": "稳定部队",
+              "type": "term",
+              "explanation": "相关国际部队的派遣仍涉及参派方、时间和具体安排。知情人士估计不是实际抵达，更不代表接管已经发生。"
+            }
+          ]
+        },
+        {
+          "headline": "美方称土耳其同意处置S-400，土方尚未公开确认",
+          "summary": "美国总统12月1日称，土耳其同意移除从俄罗斯购买的S-400防空系统，以推进购买美国F-35战机。土方对两国防长会谈的通报提到F-35与美国制裁，未公开证实移除系统。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/middle-east/trump-says-turkey-has-agreed-get-rid-russian-missile-defense-systems-2026-12-01/"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/ef36745fe53498fc8074f89cb4e6bbb6"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/960px-United_States_Capitol_west_front_edit2.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "美国国会大厦外景（资料图），非谈判现场；Architect of the Capitol；经O.J.调整，公有领域；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "S-400与F-35",
+              "type": "term",
+              "explanation": "前者是俄制防空系统，后者是以美国为主研制的战斗机。土耳其引进前者后，参与后者项目的资格受到限制。"
+            },
+            {
+              "term": "重返项目",
+              "type": "concept",
+              "explanation": "政府表态、解除制裁和具体采购协议是不同的步骤。此次美方表态还不是土耳其恢复采购的正式文件。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "韩国11月出口同比翻倍，芯片贡献约四分之三的增量",
+          "summary": "韩国产业通商部公布，11月货物出口达1216.4亿美元，同比增长100.2%。半导体达629.8亿美元，同比增长264.9%，约占当月出口52%；按公布金额和增速计算，芯片约贡献四分之三的同比出口增量。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "韩国产业通商部",
+              "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view?mno=&pageIndex=1"
+            },
+            {
+              "name": "韩国政府镜像",
+              "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791678&pWise=mSub&pWiseSub=C3"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/960px-Busan_Container_Terminal_2006.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2006年釜山货柜码头（资料图）；Niels Johannes，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "高带宽内存",
+              "type": "term",
+              "explanation": "多层内存堆叠可提高数据传输速度。它常与AI加速芯片搭配，帮助芯片更快读取待处理的数据。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "按韩方同月货物贸易口径，对华出口306.2亿美元，同比增长154.3%，约占总额四分之一。这是韩方报出的出口额，不是中国海关公布的进口数；韩方对华分品类数据仅涵盖11月1日至25日。"
+            }
+          ]
+        },
+        {
+          "headline": "欧盟就扩大碳边境调节机制达成临时协议，拟纳入417种下游商品",
+          "summary": "欧盟理事会与欧洲议会12月1日达成临时政治协议，拟从2028年1月起把417种下游商品纳入碳边境调节机制，重点涉及含铁、钢或铝的产品。两机构仍须正式通过，完整清单有待公布。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "欧盟理事会",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/"
+            },
+            {
+              "name": "中国生态环境部",
+              "url": "https://www.mee.gov.cn/ywdt/zbft/202511/t20251119_1134197.shtml"
+            },
+            {
+              "name": "欧盟委员会境外碳价规则",
+              "url": "https://taxation-customs.ec.europa.eu/news/cbam-commission-adopts-rules-recognition-carbon-prices-paid-non-eu-countries-2026-11-16_en"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Coils_.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Coils_.jpg/960px-Coils_.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "钢卷（资料图）；IlCommenda，CC BY SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "碳边境调节机制",
+              "type": "concept",
+              "explanation": "欧盟进口申报人须按规则报告指定商品在生产环节产生的排放，并提交相应证书。证书价格与欧盟碳排放配额拍卖价格挂钩。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国全国碳市场自2025年扩展至钢铁、水泥和铝冶炼，相关配额方案针对生产企业的直接排放。欧盟机制则按进口商品核算，对在境外实际支付且符合证明要求的碳价可申请抵扣。"
+            }
+          ]
+        },
+        {
+          "headline": "欧元区11月通胀初值降至3.7%，能源涨幅放缓",
+          "summary": "欧盟统计局估计，欧元区11月调和消费者价格指数同比上涨3.7%，低于10月的4.0%。能源价格的同比涨幅从21.0%降至18.1%，服务从3.3%降至3.1%；11月完整数据计划于12月17日公布。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "欧盟统计局",
+              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+            },
+            {
+              "name": "国家统计局",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965795.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Frankfurt_EZB.Nordwest-2.20141228.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Frankfurt_EZB.Nordwest-2.20141228.jpg/960px-Frankfurt_EZB.Nordwest-2.20141228.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "法兰克福欧洲央行总部（资料图），数据由欧盟统计局发布；Epizentrum，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "调和消费者价格指数",
+              "type": "concept",
+              "explanation": "成员国按共同规则编制消费价格数据，欧盟统计局据此汇总。初值是根据当时可用的数据作出的估算，不是完整的终值。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国11月指数尚未公布。以同为10月的同比数值看，中国居民消费价格指数上涨0.7%，欧元区调和指数上涨4.0%。两者消费篮子和权重不相同，不能据此直接比较生活成本。"
+            }
+          ]
+        },
+        {
+          "headline": "日本11月制造业PMI升至53.6，产出和新订单加快",
+          "summary": "标普全球公布，日本11月制造业采购经理指数由10月的53.3升至53.6。路透社据报告称，出口需求好转支撑了产出和新订单。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "标普全球",
+              "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/e53749d6dba94c2d9fcff8d262260e03"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.marketscreener.com/news/japan-manufacturing-growth-picks-up-in-november-pmi-shows-ce7851dfd98cf621"
+            },
+            {
+              "name": "国家统计局",
+              "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Toyota-Motomachi-Plant-1.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Toyota-Motomachi-Plant-1.jpg/960px-Toyota-Motomachi-Plant-1.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "丰田元町工厂（资料图），调查并非针对该工厂；Evelyn-rose，CC0（https://creativecommons.org/publicdomain/zero/1.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "采购经理指数",
+              "type": "concept",
+              "explanation": "指数通过企业调查汇总各项经营状况相对上月的变动。50是扩张与收缩的分界线，并不是产出增长百分比。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国官方11月制造业PMI由49.3升至49.4，其中生产指数由49.8升至50.5。两地都是11月制造业调查，样本和编制机构并不相同，不宜把点位之差当作产量差距。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "黄仁勋出席美国众议院闭门问询，公开参议院听证另排在12月3日",
+          "summary": "路透社和美联社12月1日报道，英伟达首席执行官黄仁勋就公司出口合规及涉华芯片流向等问题接受众议院议员闭门问询；他在书面发言中说，自己不认为曾向相关人士提供敏感或机密信息。参议院银行委员会的公开听证另安排在12月3日。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/legal/transactional/nvidia-cfo-says-everything-is-intact-ceo-huang-denies-sharing-secrets-2026-12-01/"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/2bce623a6511e031b82aa4da7e511f7e"
+            },
+            {
+              "name": "黄仁勋书面发言",
+              "url": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026.12.01-Statement-of-Jensen-Huang.pdf"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2023年英伟达圣克拉拉总部资料照；Coolcaesar，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "闭门问询",
+              "type": "concept",
+              "explanation": "议员可以不公开听取证言，外界无法据书面陈述核实整个问答过程。之后安排的参议院银行委员会公开听证是另一场。"
+            },
+            {
+              "term": "出口合规",
+              "type": "term",
+              "explanation": "受美国管制的部分先进芯片，向某些市场销售时适用许可证等规则。问询本身没有修改这些规则，也不等于调查结论。"
+            }
+          ]
+        },
+        {
+          "headline": "亚马逊发布面向推理的Trainium3SR，更新下一代芯片指标",
+          "summary": "亚马逊在12月1日的re:Invent大会公布Trainium3SR，面向云服务中的生成式AI推理。公司还介绍了Trainium4的进展，并公布更多通用处理器实例。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "亚马逊产品公告",
+              "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Amazon_Spheres.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Amazon_Spheres.jpg/960px-Amazon_Spheres.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "亚马逊西雅图园区（资料图），非新芯片或发布现场；Buiobuione，CC BY SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "AI推理",
+              "type": "concept",
+              "explanation": "模型完成训练后，对新输入作答的过程叫推理。生成速度受模型、设备与运行设置等条件影响，不能把单项演示外推到全部任务。"
+            },
+            {
+              "term": "Trainium",
+              "type": "term",
+              "explanation": "这是亚马逊云服务的加速芯片系列。新型号与仍在推进的下一代型号并非同一产品。"
+            }
+          ]
+        },
+        {
+          "headline": "AWS在Bedrock推出开放权重模型Ergo 1.0",
+          "summary": "亚马逊云服务12月1日宣布，Ergo 1.0在Bedrock可用。AWS将它定位于编程辅助和专业工作，并提供模型卡供用户核对用途与限制。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "AWS发布说明",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/"
+            },
+            {
+              "name": "亚马逊产品页",
+              "url": "https://www.aboutamazon.com/amazon-ergo"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:The_Venetian_Las_Vegas.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/The_Venetian_Las_Vegas.jpg/960px-The_Venetian_Las_Vegas.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "拉斯维加斯威尼斯人酒店资料照，非大会当日现场；Julian Lupyan，CC0（http://creativecommons.org/publicdomain/zero/1.0/deed.en）"
+          },
+          "glossary": [
+            {
+              "term": "开放权重",
+              "type": "concept",
+              "explanation": "权重是训练得到的模型参数。可获取权重不等于训练数据、完整训练代码或所有使用权利也一并开放。"
+            },
+            {
+              "term": "Bedrock",
+              "type": "term",
+              "explanation": "这是AWS提供模型访问的云平台。用户在其上调用模型，不等同于自己部署一套相同服务。"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI与AWS扩展企业合作，向合资格客户提供云服务额度",
+          "summary": "OpenAI于12月1日公布与AWS扩大合作。公告称将向符合条件的关键服务行业客户提供合计最高2500万美元的AWS使用额度，每家合资格客户可获5万美元用于符合条件的服务，额度于2027年3月31日到期。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "OpenAI公告",
+              "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/960px-1515_Third_Street.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "旧金山OpenAI总部资料照；Coolcaesar，CC BY 4.0（https://creativecommons.org/licenses/by/4.0）"
+          },
+          "glossary": [
+            {
+              "term": "使用额度",
+              "type": "concept",
+              "explanation": "这里指可抵扣指定云服务费用的额度，不是发给企业的现金。额度有用途、资格和有效期限制。"
+            },
+            {
+              "term": "关键服务行业",
+              "type": "term",
+              "explanation": "这是公告面向的行业范围，不是所有AWS客户都可申领。是否符合条件及服务范围以官方细则为准。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "南加州暴雨致多处道路中断，消防员从河中救出5人",
+          "summary": "美联社12月1日援引洛杉矶县消防部门说，救援人员从圣克拉拉河里的土丘上救出5人和一条狗。文图拉县另有一处住宅遭泥石流冲击，一人失踪；部分道路因洪水或滚石封闭。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美联社引当地消防部门",
+              "url": "https://apnews.com/article/2c208c75568c69a15bdf73b9cf826a78"
+            },
+            {
+              "name": "美国气象预报中心",
+              "url": "https://www.wpc.ncep.noaa.gov/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Los_Angeles_skyline_2.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Los_Angeles_skyline_2.jpg/960px-Los_Angeles_skyline_2.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "美国洛杉矶天际线（资料图），非本轮暴雨现场；Johnnydeezwax，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "突发洪水",
+              "type": "concept",
+              "explanation": "密集降雨可令原本浅的河道短时间水位上升。道路上已经出现急流时，不能把仍能看见路面当作水浅的证明。"
+            },
+            {
+              "term": "火后裸地",
+              "type": "term",
+              "explanation": "山火烧去枯枝和植被后，暴雨更容易把土石带下斜坡。报道中部分疏散区域处于2025年山火留下的烧灼地附近。"
+            }
+          ]
+        },
+        {
+          "headline": "世卫组织确认圭亚那将两种疾病的母婴传播控制到公共卫生标准以下",
+          "summary": "世界卫生组织12月1日宣布，圭亚那达到消除艾滋病病毒和梅毒母婴传播这一公共卫生问题的国际标准。圭亚那政府此前收到世卫组织11月16日发出的确认信；这项认可不等于两种疾病在当地绝迹。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "世卫组织",
+              "url": "https://www.who.int/singapore/news/detail-global/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis"
+            },
+            {
+              "name": "泛美卫生组织",
+              "url": "https://www.paho.org/en/news/1-12-2026-paho-congratulates-guyana-eliminating-mother-child-transmission-hiv-and-syphilis"
+            },
+            {
+              "name": "圭亚那政府",
+              "url": "https://dpi.gov.gy/press-release-guyana-makes-history-who-validates-elimination-of-mother-to-child-transmission-of-hiv-and-syphilis/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Georgetown%2C_Guyana.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Georgetown%2C_Guyana.jpg/960px-Georgetown%2C_Guyana.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "圭亚那首都乔治敦（资料图）；Ambika，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "母婴传播",
+              "type": "term",
+              "explanation": "部分感染可在孕期或分娩过程中由母亲传给婴儿，艾滋病病毒还可经过哺乳传播。该认证针对这条传播途径，不是全体人群的感染消失。"
+            },
+            {
+              "term": "公共卫生消除",
+              "type": "concept",
+              "explanation": "认证考察传播率以及筛查与照护等指标是否达标。达标后仍需持续监测，也不代表未来不会出现病例。"
+            }
+          ]
+        },
+        {
+          "headline": "东京成田开通直飞阿拉木图航线，每周两班",
+          "summary": "阿斯塔纳航空首班飞机于当地11月30日从阿拉木图起飞，12月1日从成田出发首班回程。成田出发为周二和周五，反向为周一和周四；成田机场估计，较过去常见的经东亚转机行程可节省约3小时。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "成田机场",
+              "url": "https://www.narita-airport.jp/ja/topics/20261130_KC/"
+            },
+            {
+              "name": "哈萨克斯坦民航主管部门",
+              "url": "https://caa.gov.kz/en/blog/post/kazakhstan-launches-direct-flights-japan"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Air_Astana_A321LR_taxing_at_Almaty.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Air_Astana_A321LR_taxing_at_Almaty.jpg/960px-Air_Astana_A321LR_taxing_at_Almaty.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "阿斯塔纳航空A321LR在阿拉木图机场滑行（资料图）；Chiltern Turbo，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "阿拉木图",
+              "type": "term",
+              "explanation": "这是哈萨克斯坦最大城市，不是首都阿斯塔纳。从成田出发，这是目前通往中亚的第二条直飞航线。"
+            },
+            {
+              "term": "A321LR",
+              "type": "term",
+              "explanation": "这是空客A321neo系列的较远航程型号。哈萨克斯坦民航主管部门确认本航线使用这一机型。"
+            }
+          ]
+        },
+        {
+          "headline": "世卫组织东南亚区域呼吁扩大艾滋病病毒检测与治疗服务",
+          "summary": "世卫组织东南亚区域办事处12月1日估计，2025年该区域有360万名艾滋病病毒感染者，约280万人接受抗逆转录病毒治疗。该机构呼吁扩大检测和治疗服务，强调若干国家的新感染者中年轻人占比较高。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "世界卫生组织东南亚区域办事处",
+              "url": "https://www.who.int/southeastasia/news/detail/01-12-2026-who-calls-for-wider-access-to-hiv-prevention--testing-and-treatment-in-south-east-asia-region"
+            },
+            {
+              "name": "世界艾滋病日",
+              "url": "https://www.who.int/campaigns/world-aids-day/2026"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:WHO_Headquarter_in_Geneva.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/WHO_Headquarter_in_Geneva.jpg/960px-WHO_Headquarter_in_Geneva.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "世界卫生组织日内瓦总部（资料图）；TMorata，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "抗逆转录病毒治疗",
+              "type": "term",
+              "explanation": "药物可抑制病毒复制。报告中的治疗人数与感染人数都是区域估算，不能直接当成逐个确诊登记的合计。"
+            },
+            {
+              "term": "世卫组织东南亚区域",
+              "type": "org",
+              "explanation": "这是世卫组织的行政区域，并非东盟。它包括印度、孟加拉国等国家，解读数字时不能用日常地理名称替代其统计范围。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "NASA计划12月1日结束泰拉卫星的地球科学观测",
+          "summary": "NASA排定美国当地12月1日结束泰拉卫星采集新科学数据，距发射已近27年。卫星完全关机另排在2027年1月，既有数据仍免费公开，部分产品也可能在停止观测后完成处理。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "NASA科学网",
+              "url": "https://science.nasa.gov/blogs/science-news/2026/11/17/nasas-terra-mission-to-end/"
+            },
+            {
+              "name": "NASA数据中心",
+              "url": "https://landweb.modaps.eosdis.nasa.gov/displayissue?id=1546"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Lake_Superior_by_Terra-MODIS.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lake_Superior_by_Terra-MODIS.jpg/960px-Lake_Superior_by_Terra-MODIS.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2022年泰拉卫星MODIS拍摄苏必利尔湖（资料图）；NASA/Terra-MODIS，公有领域；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "中分辨率成像光谱仪",
+              "type": "term",
+              "explanation": "简称MODIS，测量多种波段的地球辐射，用来观察植被、积雪、烟尘等。它是泰拉搭载的五种科学仪器之一。"
+            },
+            {
+              "term": "档案数据",
+              "type": "concept",
+              "explanation": "停止观测后，研究者仍可查询以往取得的数据。部分产品在原始观测之后才完成处理，不能用产品发布日期判断卫星是否仍在采集。"
+            }
+          ]
+        },
+        {
+          "headline": "天鹅座XL货运飞船安装到国际空间站，带去约5吨补给",
+          "summary": "NASA确认，北京时间12月1日15时54分，空间站机械臂捕获天鹅座XL货运飞船；18时37分飞船安装到团结号舱朝向地球的端口。飞船带来约5吨补给和实验材料。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "NASA空间站通报",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/"
+            },
+            {
+              "name": "NASA发射资料",
+              "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:The_Cygnus_XL_cargo_spacecraft_is_held_in_the_grip_of_the_Canadarm2_robotic_arm_%28iss075e0190241%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/The_Cygnus_XL_cargo_spacecraft_is_held_in_the_grip_of_the_Canadarm2_robotic_arm_%28iss075e0190241%29.jpg/960px-The_Cygnus_XL_cargo_spacecraft_is_held_in_the_grip_of_the_Canadarm2_robotic_arm_%28iss075e0190241%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2026年10月9日的天鹅座XL及机械臂（资料图），不是本次安装；NASA约翰逊航天中心，公有领域；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "加拿大机械臂2",
+              "type": "term",
+              "explanation": "这是国际空间站的一套大型机械臂。航天员先用它抓住飞船，再把飞船移到安装端口。"
+            },
+            {
+              "term": "团结号舱",
+              "type": "term",
+              "explanation": "团结号是国际空间站连接不同舱段的节点舱。此次货运飞船装在其朝向地球的一侧。"
+            }
+          ]
+        },
+        {
+          "headline": "凯尔特人125比101击败独行侠，塔图姆得到22分10次助攻",
+          "summary": "当地11月30日，波士顿凯尔特人在达拉斯以125比101取胜。杰森·塔图姆贡献22分和10次助攻，贝勒·谢尔曼得到赛季个人新高19分。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "NBA技术统计与赛况",
+              "url": "https://www.nba.com/game/bos-vs-dal-0022600316"
+            },
+            {
+              "name": "达拉斯独行侠官方技术统计",
+              "url": "https://www.nba.com/mavs/game/0022600316-celtics-vs-mavericks-dallas-tx-11-30-2026"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Jayson_Tatum_%2851687926198%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Jayson_Tatum_%2851687926198%29.jpg/960px-Jayson_Tatum_%2851687926198%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "杰森·塔图姆过往比赛（资料图），非本场比赛；Erik Drost，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "两双",
+              "type": "term",
+              "explanation": "球员在单场两项常用技术统计中各达到两位数。塔图姆本场达到的是得分与助攻，而不包括篮板。"
+            },
+            {
+              "term": "助攻",
+              "type": "term",
+              "explanation": "助攻指传球直接帮助队友得分的记录。它与得分分开统计，可以体现持球者创造投篮机会的作用。"
+            }
+          ]
+        },
+        {
+          "headline": "美职棒劳资协议接近到期，薪资上限仍是谈判焦点",
+          "summary": "美国职业棒球大联盟称，现行劳资协议将于美国东部时间12月1日23时59分到期，即北京时间12月2日12时59分。资方把薪资上限和下限放进提案，尚未宣布达成新协议。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "美国职业棒球大联盟",
+              "url": "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/5fd6e937eb4f3a67c0ccdb19b0fca3bf"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Baseball_%28crop%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Baseball_%28crop%29.jpg/960px-Baseball_%28crop%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "棒球资料图；Tage Olsin，CC BY SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "集体劳资协议",
+              "type": "term",
+              "explanation": "联盟资方和球员工会以集体协议确定多项用工规则。球队工资限额和最低薪资是不同的谈判内容。"
+            },
+            {
+              "term": "停工",
+              "type": "concept",
+              "explanation": "资方停工会限制球员和俱乐部开展交易或签约等活动。若发生在休赛期，并不等于常规赛已经取消。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "哥谭奖最佳影片颁给《The Invite》，最佳纪录片由《粉红月亮下的狐狸》获得",
+          "summary": "当地11月30日，美国哥谭奖把最佳影片颁给奥利维娅·王尔德导演的《The Invite》。最佳纪录长片《粉红月亮下的狐狸》（暂译）由迈赫达德·奥斯库伊和索拉娅·阿赫拉吉共同执导，结合阿赫拉吉五年内用手机拍下的影像与绘画。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "哥谭奖主办方",
+              "url": "https://thegotham.org/press/winners-36th-edition-of-the-gothams/"
+            },
+            {
+              "name": "阿姆斯特丹国际纪录片电影节",
+              "url": "https://www.idfa.nl/en/film/cd7d0a3e-c357-4322-a15d-da8f674ba28c/a-fox-under-a-pink-moon/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:MakeDox_17_-_Day_6%2C_Mehrdad_Oskouei_02.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/MakeDox_17_-_Day_6%2C_Mehrdad_Oskouei_02.jpg",
+            "credit": "导演迈赫达德·奥斯库伊（资料照），非本次典礼；Orce Wiki，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "索拉娅·阿赫拉吉",
+              "type": "person",
+              "explanation": "她是参与创作的阿富汗艺术家，也是影片的联合导演。片中的自拍素材带入了她作为记录者的视角。"
+            },
+            {
+              "term": "哥谭奖",
+              "type": "org",
+              "explanation": "奖项由美国哥谭电影与媒体学院主办，关注独立电影。该片此前获2025年阿姆斯特丹国际纪录片电影节国际竞赛最佳影片。"
+            }
+          ]
+        },
+        {
+          "headline": "彼得·布鲁克版《摩诃婆罗多》将进入英国电影协会线上片单",
+          "summary": "英国电影协会把彼得·布鲁克1989年版《摩诃婆罗多》排在12月4日上线。这部片把印度史诗搬到银幕；协会12月片单同时列有毕赣《狂野时代》，计划12月7日上线。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英国电影协会",
+              "url": "https://www.bfi.org.uk/news/bfi-player-december-2026-line-up"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Ganesa_writing_the_Mahabharat.jpeg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Ganesa_writing_the_Mahabharat.jpeg",
+            "credit": "绘画资料，不是片中画面；17世纪印度梅瓦尔画家，公有领域"
+          },
+          "glossary": [
+            {
+              "term": "摩诃婆罗多",
+              "type": "term",
+              "explanation": "这是印度古代以梵语传下的长篇史诗。它围绕同一王族不同支系的冲突展开，也包含哲学与宗教叙事。"
+            },
+            {
+              "term": "BFI Player",
+              "type": "org",
+              "explanation": "这是英国电影协会的线上放映平台。片单日期指该平台的观看安排，并不代表影片首次公映。"
+            }
+          ]
+        },
+        {
+          "headline": "《坏猴子》第二季12月2日开播，改用原创案件",
+          "summary": "Apple TV把《坏猴子》第二季首集排在12月2日上线。文斯·沃恩继续饰演安德鲁·扬西；这季设定他目击一桩谋杀案，与司法会计人员合作调查；全季10集，计划每周更新一集。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Apple TV剧集页",
+              "url": "https://www.apple.com/tv-pr/originals/bad-monkey/"
+            },
+            {
+              "name": "Apple TV新闻稿",
+              "url": "https://www.apple.com/tv-pr/news/2026/08/apple-tvs-acclaimed-comedy-bad-monkey-starring-and-executive-produced-by-vince-vaughn-returns-for-season-two-on-wednesday-december-2-2026/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Vince_Vaughn.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Vince_Vaughn.jpg",
+            "credit": "沃恩资料照；James Caws，CC BY SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）"
+          },
+          "glossary": [
+            {
+              "term": "卡尔·希亚森",
+              "type": "person",
+              "explanation": "他是第一季所依据的同名小说作者。第二季保留主角，但电视台称案件是新写的故事。"
+            },
+            {
+              "term": "司法会计",
+              "type": "term",
+              "explanation": "它利用财务资料和账目分析协助调查。这里是剧中搭档的专业背景，不是普通会计岗位的同义词。"
+            }
+          ]
+        },
+        {
+          "headline": "耐力运动纪录片《挑战斯宾塞·马修斯》安排12月4日上线",
+          "summary": "Disney+英国新闻页列出纪录片《挑战斯宾塞·马修斯》（暂译）的预告和12月4日上线日期。影片跟拍马修斯尝试在三周内、跨七大洲完成七次全距离铁人三项。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Disney+英国公告",
+              "url": "https://press.disney.co.uk/news/disney%2B-release-official-trailer-for-new-hulu-original-film-breaking-spencer-matthews-premiering-4-december"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Ironman_Cyclists.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ironman_Cyclists.jpg",
+            "credit": "铁人三项自行车段（资料图），非纪录片；Richard Smith，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "全距离铁人三项",
+              "type": "term",
+              "explanation": "比赛把游泳、自行车和跑步依次串起来。全距离说的是三个赛段的标准总长度，不是比赛级别或参赛资格。"
+            },
+            {
+              "term": "跟拍纪录片",
+              "type": "concept",
+              "explanation": "这种纪录片围绕当事人实际经历展开。预告中的目标是挑战内容，不能单凭预告把目标写成已经完成。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "童书出版社Ekaré获瓜达拉哈拉书展出版表彰",
+          "summary": "瓜达拉哈拉国际书展11月30日把出版表彰颁给1978年在加拉加斯创办的童书出版社Ekaré。出版社得名于佩蒙语，出版过佩蒙人的萤火虫故事，也把奥里诺科河三角洲瓦劳人的日月起源故事做成绘本。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉大学",
+              "url": "https://www.udg.mx/noticia/reconocen-legado-de-ekare-en-homenaje-al-merito-editorial-en-fil-2026"
+            },
+            {
+              "name": "Ekaré出版社",
+              "url": "https://www.ekare.com/quienes-somos/"
+            },
+            {
+              "name": "瓦劳故事绘本",
+              "url": "https://www.ekare.com/producto/el-dueno-de-la-luz/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Expo_Guadalajara.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Expo_Guadalajara.jpg",
+            "credit": "瓜达拉哈拉会展中心（资料图）；Raveonpragha，公有领域"
+          },
+          "glossary": [
+            {
+              "term": "佩蒙语",
+              "type": "term",
+              "explanation": "佩蒙人生活在委内瑞拉南部等地。Ekaré的名字取自佩蒙语中指故事或叙述的词。"
+            },
+            {
+              "term": "瓦劳人的日月故事",
+              "type": "term",
+              "explanation": "瓦劳人世居奥里诺科河三角洲等地区。出版社的《光的主人》把关于光和天体起源的故事改编成绘本，不是本届书展新出的书。"
+            }
+          ]
+        },
+        {
+          "headline": "马克·吐温新传记从他的书信和言论重新审视其形象",
+          "summary": "圣马丁出版社于12月1日推出马克·道齐亚克的《萤火虫与闪电》（暂译）。作者从吐温自己的文字和言论出发，重新讨论常见的传记说法，以及如何在今天阅读和讲授他的作品。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "麦克米伦出版社",
+              "url": "https://us.macmillan.com/books/9781250394255/thelightningbugandthelightning/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mark_Twain_by_AF_Bradley.jpg",
+            "credit": "马克·吐温档案肖像，非新书封面；A. F. Bradley，公有领域"
+          },
+          "glossary": [
+            {
+              "term": "马克·吐温",
+              "type": "person",
+              "explanation": "这是美国作家塞缪尔·克莱门斯使用的笔名。他的小说包括《汤姆·索亚历险记》和《哈克贝利·费恩历险记》。"
+            },
+            {
+              "term": "书名来由",
+              "type": "term",
+              "explanation": "吐温曾用萤火虫与闪电的差别，比喻近似措辞和精确措辞的距离。传记作者借这句话点出回到原始措辞的读法。"
+            }
+          ]
+        },
+        {
+          "headline": "《谋杀重返格拉维尼亚》为托斯卡纳推理系列收尾",
+          "summary": "Soho Crime于12月1日推出卡米拉·特林基耶里的《谋杀重返格拉维尼亚》（暂译）。在系列末卷，意大利村庄的肉店老板死亡，搬到村中的前纽约警员尼科重新调查邻里的旧怨。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "出版社产品资料",
+              "url": "https://www.penguinrandomhouse.com/books/838011/murder-comes-to-gravigna-by-camilla-trinchieri/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Pienza_-_view_of_the_Tuscan_landscape_from_the_walls_-_panoramio.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Pienza_-_view_of_the_Tuscan_landscape_from_the_walls_-_panoramio.jpg/960px-Pienza_-_view_of_the_Tuscan_landscape_from_the_walls_-_panoramio.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "托斯卡纳皮恩扎（资料图），不是小说里的村庄；jeffwarder，CC BY SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "托斯卡纳推理系列",
+              "type": "term",
+              "explanation": "故事围绕迁居意大利的前警察尼科·多伊尔展开。村民的日常往来与饮食场景也是系列的一部分。"
+            },
+            {
+              "term": "格拉维尼亚",
+              "type": "term",
+              "explanation": "这是书中尼科居住的村庄。封面以外的托斯卡纳风景不能当成小说现场。"
+            }
+          ]
+        },
+        {
+          "headline": "《你我之间有条河》在菲律宾和得州之间追索一家人的往事",
+          "summary": "亨利·霍尔特出版社于12月1日推出金伯莉·加尔萨的家庭小说《你我之间有条河》（暂译）。姐妹俩追查母亲长年隐瞒的经历，故事回到20世纪60年代的菲律宾民都洛岛，并移向美国得州。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "麦克米伦出版社",
+              "url": "https://us.macmillan.com/books/9781250819888/betweenyouariver/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:GalvestonTXFromTheISS.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/GalvestonTXFromTheISS.jpg/960px-GalvestonTXFromTheISS.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "从国际空间站拍摄的得州加尔维斯顿（资料图），非小说插图；NASA，公有领域；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "金伯莉·加尔萨",
+              "type": "person",
+              "explanation": "她曾写作《最后的卡兰卡瓦人》。新书沿母亲和女儿两代人的选择，把家庭故事放在菲律宾与美国之间。"
+            },
+            {
+              "term": "民都洛岛",
+              "type": "term",
+              "explanation": "这里是小说母亲线的起点，位于菲律宾吕宋岛以南。母亲年轻时面临家族希望她赴美行医并寄钱回乡的期待。"
+            }
+          ]
+        },
+        {
+          "headline": "向阳修订《写字年代》，从手稿回看台湾文坛",
+          "summary": "九歌出版社排定12月1日推出向阳《写字年代》新版。新版增补序言并修订正文，从作家手稿切入，回看20世纪80年代的写作面貌。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "九歌出版社",
+              "url": "https://www.chiuko.com.tw/product/%E5%AF%AB%E5%AD%97%E5%B9%B4%E4%BB%A3%E2%94%80%E2%94%80%E8%87%BA%E7%81%A3%E4%BD%9C%E5%AE%B6%E6%89%8B%E7%A8%BF%E6%95%85%E4%BA%8B%EF%BC%88%E5%85%A8%E6%96%B0%E7%89%88%EF%BC%89%E9%99%90%E9%87%8F%E8%A6%AA/"
+            },
+            {
+              "name": "台湾文学馆典藏",
+              "url": "https://collections.culture.tw/nmtl_collectionsweb/GalData.aspx?GID=M1MQM4M6MLMD"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Taiwan_Literature.JPG"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/National_Museum_of_Taiwan_Literature.JPG/960px-National_Museum_of_Taiwan_Literature.JPG?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "台南台湾文学馆（资料图），不是新书封面；阿文，CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "向阳",
+              "type": "person",
+              "explanation": "他是台湾诗人、作家，也是这本书的作者。书里把手稿当作作家如何写作的线索，不只是收录定稿。"
+            },
+            {
+              "term": "手稿档案",
+              "type": "concept",
+              "explanation": "手稿可以留下未出版时的字迹和写作痕迹。数字馆藏与出版社书目是两套来源，某份馆藏可读不等于新版复制了它。"
+            }
+          ]
+        },
+        {
+          "headline": "《蓝色时刻》写在南极度过的夏季与冬天",
+          "summary": "西蒙与舒斯特旗下Washington Square Press于12月1日推出斯蒂芬妮·克日沃诺斯的《蓝色时刻》（暂译）。这部回忆录回看她在南极度过的夏季及一次越冬，记录驻站者如何工作、相处，以及经历日照的大幅变化。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "西蒙与舒斯特出版社",
+              "url": "https://www.simonandschuster.com/books/The-Blue-Hours/Stephanie-Krzywonos/9781668064344"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Antarctica_McMurdo_Station.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Antarctica_McMurdo_Station.jpg",
+            "credit": "南极麦克默多站（资料图）；Eli Duke，CC BY SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "南极越冬",
+              "type": "term",
+              "explanation": "南极冬天日照大幅缩短，人员和物资调度比夏季更困难。越冬回忆通常涉及工作之外的集体生活。"
+            },
+            {
+              "term": "蓝色时刻",
+              "type": "term",
+              "explanation": "这一名称通常指天亮前或日落后呈蓝调的暮光。书名借用这个可见的时刻，也提示作者对南极光线的观察。"
+            }
+          ]
+        },
+        {
+          "headline": "《蓝图》用访谈回顾Jay-Z与伙伴创办唱片公司的经过",
+          "summary": "西蒙与舒斯特12月1日推出音乐记者索米娅·克里希纳穆尔蒂的《蓝图》（暂译）。她通过访谈梳理Jay-Z、达蒙·达什和卡里姆·伯克创办Roc-A-Fella并经营艺人与唱片的过程。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "西蒙与舒斯特",
+              "url": "https://www.simonandschuster.com/books/The-Blueprint/Sowmya-Krishnamurthy/9781668066027"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Jay-Z.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Jay-Z.jpg/960px-Jay-Z.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "2006年Jay-Z（资料照），非新书封面；i am guilty，CC BY SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "Roc-A-Fella唱片",
+              "type": "org",
+              "explanation": "它是三位创办者建立的美国嘻哈厂牌。书把注意力放在厂牌如何经营和成长，而不只是介绍单张专辑。"
+            },
+            {
+              "term": "索米娅·克里希纳穆尔蒂",
+              "type": "person",
+              "explanation": "她是关注音乐与流行文化的记者。她此前也写过嘻哈与高级时装相互影响的历史。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "奥利维娅·王尔德在第79届洛迦诺电影节走上红毯。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Olivia_Wilde_on_the_red_carpet_at_the_79th_Locarno_Film_Festival_2026_12.jpg/960px-Olivia_Wilde_on_the_red_carpet_at_the_79th_Locarno_Film_Festival_2026_12.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "Kalai Ramu，2026年，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；缩小展示"
+          },
+          "source": {
+            "name": "原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Olivia_Wilde_on_the_red_carpet_at_the_79th_Locarno_Film_Festival_2026_12.jpg"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "佩内洛普·克鲁兹出席2026年威尼斯国际电影节。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Penelope_Cruz_at_83rd_Venice_International_Film_Festival-13.jpg",
+            "credit": "Luca Fazzolari（LucaFazPhoto），CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "source": {
+            "name": "原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Penelope_Cruz_at_83rd_Venice_International_Film_Festival-13.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "一只欧亚猞猁。耳尖上的黑色簇毛使它和普通家猫很容易区分。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Eurasian_Lynx.jpg/960px-Eurasian_Lynx.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "Karolína，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）；缩小展示"
+          },
+          "source": {
+            "name": "原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Eurasian_Lynx.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "鲸头鹳的喙宽而厚，前端有向下勾的尖。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Shoebill_%288558955089%29.jpg/960px-Shoebill_%288558955089%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "Michael Gwyther-Jones，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）；缩小展示"
+          },
+          "source": {
+            "name": "原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Shoebill_(8558955089).jpg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "哥伦比亚波哥大",
+        "paragraphs": [
+          "星期天早上七点，哥伦比亚首都波哥大的一些路段会把空间留给自行车、跑步的人和滑轮。这里的周日骑行叫 Ciclovía，通常在周日和公共假日持续到下午两点。线路连起来有约一百四十一公里。并不是每个骑车的人都要走完全程，市民可以从住处附近的一段接上路线。",
+          "路上有时会见到带市徽的红帐篷，那是登记在册的修车师傅摆摊的地方。车轮漏气或链条有问题，可以请师傅看看，价钱由师傅自己定。和这些修车摊不同，市体育部门办的自行车学校不收费。没学会骑车的人也可以从平衡、起步和刹车练起。",
+          "市政府介绍拉佩尔塞韦兰西亚市场时提到，周日骑过车的人也是午餐客。当地常见的阿希亚科鸡汤用鸡肉、玉米、三种土豆和叫作 guascas 的香草煮成。土豆不是都煮成同一种口感，有的会化进汤里，有的则仍能吃到整块。这个市场不是专为骑车的人开的，却把路上的周末活动接到了吃饭这件日常小事上。",
+          "十二月还有一套不同的街坊安排。今年市里从居民申报的街区中选出十八段街道，鼓励邻居一起清理街面，用旧材料做装饰。第一场到访定在十二月二日的苏巴区。这是特定月份的节庆活动，不是每周日骑行的一部分。"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ciclovia-bogota.jpg/960px-Ciclovia-bogota.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "caption": "波哥大周日骑行的资料照。部分道路在活动时段留给骑自行车和步行的人。",
+            "credit": "MacAllenBrothers，2005年资料照，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）；https://commons.wikimedia.org/wiki/File:Ciclovia-bogota.jpg；缩小展示"
+          }
+        ]
+      }
+    }
+  ]
+}
