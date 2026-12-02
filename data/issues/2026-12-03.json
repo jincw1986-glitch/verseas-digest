@@ -1,0 +1,1266 @@
+{
+  "date": "2026-12-03",
+  "title": "2026年12月3日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "同一幅卫星图里，日本南阿尔卑斯的秋色还没退，山顶已积雪",
+        "interpretation": "美国航天局地球观测站12月2日公布这张卫星图。陆地卫星9号于11月23日、两次风暴之间拍下日本本州中部，画面中的日本南阿尔卑斯山脉位于东京以西约150公里。\n\n雪盖住较高的山脊，坡脚的树林还呈金黄或红褐色。画面右边有一块轮廓近圆的白色区域，那是富士山的积雪山顶，和画面中间南北延展的雪线并不相连。\n\n同一片山地并不是同时转入冬天。日本的秋叶通常先在高处变色，再逐渐向低处推进；这次来自日本海方向的潮湿冷空气又被山地抬升，提前把雪送到了高处。于是，白色的山顶和依旧有秋色的林坡出现在同一个画面里。",
+        "image": {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_lrg.jpg?fit=clip&h=1050&w=1450",
+          "credit": "美国航天局地球观测站／Lauren Dauphin，使用美国地质调查局Landsat 9数据，2026年11月23日；NASA公开影像，缩小展示"
+        },
+        "sources": [
+          {
+            "name": "NASA地球观测站",
+            "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "俄军再次袭击乌克兰，德国驻基辅使馆和国家歌剧院受损",
+          "summary": "路透社12月2日报道，俄军对乌克兰多地发动新一轮袭击，造成至少19人死亡，基辅的德国使馆和乌克兰国家歌剧院受损。德国外交部长表示，德国将继续支持乌克兰。",
+          "importance": "major",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/5f9fcd99992f6305a0a738c6a37637cc"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Kyiv_-_National_opera.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Kyiv_-_National_opera.jpg",
+            "credit": "基辅乌克兰国家歌剧院旧照，非本次袭击现场；Віктор Полянко，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "乌克兰国家歌剧院",
+              "type": "term",
+              "explanation": "歌剧院位于基辅历史城区，正式名称带有乌克兰诗人塔拉斯·舍甫琴科的名字。它是这次受损的文化建筑，并非外交设施。"
+            },
+            {
+              "term": "使馆与大使官邸",
+              "type": "term",
+              "explanation": "使馆是外交代表机构的办公场所，大使官邸是外交使节住所。这次报道所指的是德国使馆，不是另一起报道中的英国大使官邸。"
+            }
+          ]
+        },
+        {
+          "headline": "暴雨淹没加沙数千顶帐篷，部分医院病区进水",
+          "summary": "路透社12月2日援引目击者和当地官员报道，冬季暴雨淹没加沙数千顶供流离失所者居住的帐篷，部分医院病区也进水。当地民防部门说，两千多栋早已受损的楼房在冬季风暴等情况下有倒塌风险，这不是已经倒塌的数量。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/"
+            },
+            {
+              "name": "卡塔尔通讯社采访加沙民防部门",
+              "url": "https://qna.org.qa/en/news/news-details?date=2%2F12%2F2026&id=rain-floods-gaza-displacement-tents-damages-buildings"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Flooded_tents_of_displaced_Palestinians_due_to_heavy_rain_in_Deir_el-Balah,_Gaza_Strip.jpg"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "临时安置帐篷",
+              "type": "term",
+              "explanation": "这些帐篷供因冲突离家的家庭居住，不等同于有永久排水设施的住房。路透社报道，有居民用沙袋加固旧帐篷，但雨水仍进入了大量帐篷。"
+            },
+            {
+              "term": "加沙民防部门",
+              "type": "term",
+              "explanation": "该部门承担现场救援，也向媒体通报受损建筑的风险。其数字是可能倒塌的受损楼房估计，不是本次暴雨的倒塌统计。"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flooded_tents_of_displaced_Palestinians_due_to_heavy_rain_in_Deir_el-Balah%2C_Gaza_Strip.jpg/960px-Flooded_tents_of_displaced_Palestinians_due_to_heavy_rain_in_Deir_el-Balah%2C_Gaza_Strip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "2025年1月加沙代尔拜莱赫帐篷进水资料照，非本次暴雨现场；Ashraf Amra／联合国近东救济工程处，CC BY-SA 3.0 IGO（https://creativecommons.org/licenses/by-sa/3.0/igo/）；缩小展示"
+          }
+        },
+        {
+          "headline": "欧盟为也门安排2027年9300万欧元人道援助",
+          "summary": "欧盟委员会12月2日宣布为也门安排2027年9300万欧元人道援助，将通过合作机构提供粮食、营养、医疗和清洁用水等服务。联合国及援助机构在布鲁塞尔会议前表示，也门2026年所需的21.6亿美元人道援助资金到位还不到四分之一。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "欧盟委员会人道援助部门",
+              "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-allocates-eur93-million-humanitarian-aid-yemen-2027-2026-12-02_en?prefLang=et"
+            },
+            {
+              "name": "联合国驻也门机构联合声明",
+              "url": "https://yemen.un.org/en/326913-joint-statement-humanitarian-organizations"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Old_City_of_Sana%27a-111110.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Old_City_of_Sana%27a-111110.jpg",
+            "credit": "也门萨那古城资料照，不是本次援助现场；Maria Gropa／UNESCO，CC BY-SA 3.0 IGO（https://creativecommons.org/licenses/by-sa/3.0/igo/）"
+          },
+          "glossary": [
+            {
+              "term": "人道援助合作机构",
+              "type": "term",
+              "explanation": "欧盟委员会通过联合国机构、国际组织和非政府组织把援助送达居民。预算已经宣布，不等于物资已经交到受助家庭手中。"
+            },
+            {
+              "term": "也门人道需求和响应计划",
+              "type": "term",
+              "explanation": "这是联合国和合作伙伴按年度评估救援需求、协调各机构行动的计划。21.6亿美元是2026年所需经费，与欧盟宣布的2027年单项援助不是同一口径。"
+            }
+          ]
+        },
+        {
+          "headline": "拉脱维亚拟加强对俄边检，现有口岸暂不关闭",
+          "summary": "拉脱维亚总统府12月2日说，国家安全委员会同意加强拉俄边境管控，但现有口岸目前继续通行。内政部将拟订具体措施提交内阁，如风险升高，政府仍可能进一步限制。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "拉脱维亚总统府",
+              "url": "https://www.president.lv/en/article/meeting-national-security-council-convened-president-latvia-11"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/latvia-boost-russia-border-security-wont-stop-travel-2026-12-02/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Riga_Castle%2C_Old_Town%2C_Latvia.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Riga_Castle%2C_Old_Town%2C_Latvia.jpg",
+            "credit": "里加城堡资料照，国家安全委员会在此开会；Keneckert，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "拉脱维亚国家安全委员会",
+              "type": "term",
+              "explanation": "委员会由总统主持，听取负责部门对安全风险的判断。此次同意加强管控，边检细则仍须由内政部等部门拟订并提交内阁。"
+            },
+            {
+              "term": "拉俄陆路口岸",
+              "type": "term",
+              "explanation": "这里是拉脱维亚与俄罗斯之间人员出入境的检查点，也是申根区的外部边界之一。拉方说的是现有口岸暂时保持运作，并非取消已有的入境限制。"
+            }
+          ]
+        },
+        {
+          "headline": "欧盟数字旅行应用达成临时协议，过境仍需带实体护照",
+          "summary": "欧盟理事会与欧洲议会代表12月1日就免费数字旅行应用达成临时协议，申根区内外的旅客未来可自愿提交数字证件以供边检预先核验。方案仍须正式通过，届时包括中国旅客在内的非欧盟旅客仍须携带实体护照，也不因此免除适用的签证要求。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "欧盟理事会",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/eu-agrees-on-digital-travel-system-to-make-travel-easier-and-enhance-security-at-borders/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Kontrollstelle.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Kontrollstelle.jpg",
+            "credit": "2008年德国法兰克福机场联邦警察检查点资料照，并非应用界面；Kamerakinder，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）"
+          },
+          "glossary": [
+            {
+              "term": "数字旅行凭证",
+              "type": "term",
+              "explanation": "它是护照等旅行证件中数据的数字版本，可用于事前提交给边检部门。旅客可以不使用数字凭证，跨越申根外部边界仍需携带实体护照。"
+            },
+            {
+              "term": "出入境系统（EES）",
+              "type": "term",
+              "explanation": "欧盟的EES电子记录适用的短期入境旅客何时进出申根区，取代相应的护照盖章手续。数字旅行应用计划与EES对接，让旅客在出发前预填部分资料。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "澳大利亚三季度实际GDP环比增长0.3%",
+          "summary": "澳大利亚统计局12月2日公布，三季度实际GDP经季调后环比增长0.3%、同比增长1.9%。数据中心和能源基建推动私人企业投资环比增长6.6%，但数据处理设备进口增加，净出口拖累GDP环比增速0.9个百分点。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "澳大利亚统计局",
+              "url": "https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter"
+            },
+            {
+              "name": "中国国家统计局：三季度GDP初步核算",
+              "url": "https://www.stats.gov.cn/english/PressRelease/202610/t20261021_1965671.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Skyline_of_Sydney_CBD,_2023.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Skyline_of_Sydney_CBD%2C_2023.jpg/960px-Skyline_of_Sydney_CBD%2C_2023.jpg",
+            "credit": "澳大利亚悉尼中央商务区，2023年资料图；Chris Olszewski（Kgbo），CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "净出口对GDP的贡献",
+              "type": "concept",
+              "explanation": "出口计入本国生产，进口则从支出合计中扣除，以免把国外生产也算进来。因此进口设备增加，可能与企业投资走强同时出现，却拖低当季净出口的贡献。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "同为2026年7至9月的实际GDP同比，中国增长4.5%，澳大利亚增长1.9%。这两个同比增速均剔除价格变动，但各自的核算与季节调整方式不完全相同。"
+            }
+          ]
+        },
+        {
+          "headline": "美国11月ADP私营就业增加7.6万个岗位",
+          "summary": "ADP于12月2日报告，美国11月私营部门就业岗位增加7.6万个，10月增量则从8.6万个下修到6.7万个。11月受追踪员工的基本工资同比增长3.3%，报告与官方非农就业数据是两套统计。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "ADP研究：11月全国就业报告",
+              "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November"
+            },
+            {
+              "name": "中国国家统计局：10月国民经济",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_4.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_4.jpg/960px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_4.jpg",
+            "credit": "美国劳工部大楼，2017年资料图，非ADP所在地；US Department of Labor，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "ADP私营就业报告",
+              "type": "concept",
+              "explanation": "报告以ADP处理的薪酬记录为基础，由ADP与斯坦福数字经济实验室合作发布。美国劳工统计局的非农就业数据使用不同的调查体系，涵盖的总就业也包括政府部门。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国未公布与ADP同口径的11月私营部门薪酬名册净增岗位数。国家统计局公布10月全国城镇调查失业率为5.1%，它反映劳动力中的失业比例，不是新增岗位数量，不能直接相比。"
+            }
+          ]
+        },
+        {
+          "headline": "欧元区10月失业率升至6.6%",
+          "summary": "欧盟统计局12月2日公布，10月欧元区经季节调整的失业率从9月的6.5%升至6.6%，欧盟整体失业率持平于6.2%。同期欧元区25岁以下劳动力失业率从15.6%升至15.7%。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "欧盟统计局：10月失业率",
+              "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-02122026-ap"
+            },
+            {
+              "name": "中国国家统计局：10月国民经济",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Berlaymont_EU_Building-Brussels.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Berlaymont_EU_Building-Brussels.jpg/500px-Berlaymont_EU_Building-Brussels.jpg",
+            "credit": "布鲁塞尔欧盟委员会大楼，2018年资料图；Acediscovery，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "青年失业率",
+              "type": "concept",
+              "explanation": "分母是该年龄段已经就业或正在求职的劳动力，而不是所有青年。没有工作且未参与求职的在校生，并不能仅因没有工作就算作失业。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国10月全国城镇调查失业率为5.1%，较9月下降0.1个百分点。两地可对照同月变化方向，但中国统计的是城镇劳动力，欧元区数据经季调且覆盖范围不同，不能直接比较水平。"
+            }
+          ]
+        },
+        {
+          "headline": "韩国11月总体通胀降至2.7%，核心通胀升至2.9%",
+          "summary": "韩国财政经济部12月2日公布，11月居民消费价格同比上涨2.7%，低于10月的2.8%，农畜水产品价格同比下降2.4%。剔除食品和能源的核心通胀由2.8%升至2.9%，两个指标走势不同。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "韩国财政经济部：11月居民消费价格",
+              "url": "https://english.mofe.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=6543"
+            },
+            {
+              "name": "中国国家统计局：10月居民消费价格",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965795.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Namdaemun_market_in_Seoul_I.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Namdaemun_market_in_Seoul_I.jpg/960px-Namdaemun_market_in_Seoul_I.jpg",
+            "credit": "韩国首尔南大门市场，2014年资料图；Smiley.toerist，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "核心通胀",
+              "type": "concept",
+              "explanation": "它把易受天气或能源价格波动影响的食品和能源剔除，用来观察较广泛的价格趋势。它不是居民实际生活成本，仍需与涵盖完整消费篮子的总体指数一起看。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国11月CPI尚未公布，以同为10月的总体CPI同比看，中国上涨0.7%，韩国上涨2.8%。两国消费篮子的商品构成与权重不同，不能把增速差直接理解为生活费用差。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "欧洲七国与欧盟委员会启动非营利人工智能研究计划",
+          "summary": "欧洲未来人工智能倡议于12月2日在巴黎启动，由七国与欧盟委员会推进，拟集中公共算力和私人投资，建设开放的非营利研究实验室。法国总统府说，第一阶段预计动员逾10亿欧元，其中创始私营伙伴承诺在未来五年投入8亿欧元。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "法国总统府：EFAI启动公告",
+              "url": "https://www.elysee.fr/emmanuel-macron/2026/12/02/leurope-lance-efai-une-initiative-public-prive-historique-pour-faire-progresser-la-recherche-europeenne-en-ia-souveraine"
+            },
+            {
+              "name": "路透社：同场峰会行业项目",
+              "url": "https://www.reuters.com/business/aerospace-defense/european-leaders-back-industrial-ai-projects-paris-tech-summit-2026-12-02/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/ASML_headquarters_Veldhoven.jpg/960px-ASML_headquarters_Veldhoven.jpg",
+            "credit": "2008年荷兰费尔德霍芬ASML总部资料照，并非巴黎峰会现场；ASML高管参加了同场峰会。A ansems，公共领域。"
+          },
+          "glossary": [
+            {
+              "term": "欧洲未来人工智能倡议（EFAI）",
+              "type": "term",
+              "explanation": "法国、德国、芬兰、意大利、卢森堡、荷兰、波兰与欧盟委员会共同推动。正式启动的是合作计划，不等于实验室已经建成。"
+            },
+            {
+              "term": "GPU小时",
+              "type": "term",
+              "explanation": "一块图形处理器运行一小时，通常计为一个GPU小时。参与国计划五年内每年向项目开放一亿GPU小时的公共算力，这与现金投资是不同的资源。"
+            }
+          ]
+        },
+        {
+          "headline": "亚马逊云开始出租搭载英伟达Rubin芯片的服务器",
+          "summary": "亚马逊云在美国当地12月1日宣布，搭载英伟达Rubin芯片的两类云服务器正式开放租用。72块芯片互连的大型系统首发于北弗吉尼亚，8块芯片的实例首发于俄勒冈，客户可用预留算力时段的方式申请。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "亚马逊云：正式可用公告",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
+            },
+            {
+              "name": "亚马逊云：实例规格",
+              "url": "https://aws.amazon.com/ec2/instance-types/p7/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Amazon_AWS_us-west-2_morrow_east_AZ_01.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Amazon_AWS_us-west-2_morrow_east_AZ_01.jpg/960px-Amazon_AWS_us-west-2_morrow_east_AZ_01.jpg",
+            "credit": "2023年AWS美国西部俄勒冈莫罗县数据中心资料照，非新设备实拍；Tedder，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "云实例",
+              "type": "term",
+              "explanation": "用户租用远端计算资源，不必自己购置和运维服务器。两种新实例首发区域不同，不等于已同步面向全球可用。"
+            },
+            {
+              "term": "NVLink",
+              "type": "term",
+              "explanation": "英伟达用于图形处理器等部件高速交换数据的互连技术。这次大型配置把72块芯片放入同一个高速互连系统。"
+            }
+          ]
+        },
+        {
+          "headline": "安卓17更新：可从锁屏调助听器，附近设备可收听语音广播",
+          "summary": "谷歌开始向受支持手机和平板推出安卓17的12月更新，加入锁屏助听器控制和更细的屏幕配色调整。用手机麦克风向附近兼容设备广播语音的功能仍在预览，并非所有设备都能使用。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "谷歌：Android 17十二月更新",
+              "url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Arri%C3%A8re_du_Google_Pixel_10_Pro_pierre_de_lune_de_256_Go.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Arri%C3%A8re_du_Google_Pixel_10_Pro_pierre_de_lune_de_256_Go.jpg/960px-Arri%C3%A8re_du_Google_Pixel_10_Pro_pierre_de_lune_de_256_Go.jpg",
+            "credit": "谷歌Pixel 10 Pro手机背面资料照，不是本次更新的界面。Fabe56，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "Auracast",
+              "type": "term",
+              "explanation": "这是一种基于蓝牙的音频广播技术，可以让多台兼容设备订阅同一声音。安卓更新预览的是用手机或有线耳机麦克风发起广播。"
+            },
+            {
+              "term": "锁屏助听器控制",
+              "type": "term",
+              "explanation": "使用兼容助听器的用户可直接从手机锁屏进入控制选项。谷歌还提供通过Gemini免手动操作的方式，不能把它理解为所有助听器都能接入。"
+            }
+          ]
+        },
+        {
+          "headline": "LG预告将在CES首次展示双足版家用人形机器人",
+          "summary": "LG电子12月1日在首尔宣布，将于美国太平洋时间2027年1月5日在拉斯维加斯发布会上首次展示其人形机器人CLOiD的双足版本。相关展示还将在1月6日至9日的CES展位开放，预告未给出该版本的上市日期。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "LG官方发布会预告",
+              "url": "https://www.lgcorp.com/media/release/30854"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:CES_2022_LG%EC%A0%84%EC%9E%90_%EB%B6%80%EC%8A%A4_%EC%82%AC%EC%A7%84_%2851800464266%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/CES_2022_LG%EC%A0%84%EC%9E%90_%EB%B6%80%EC%8A%A4_%EC%82%AC%EC%A7%84_%2851800464266%29.jpg/960px-CES_2022_LG%EC%A0%84%EC%9E%90_%EB%B6%80%EC%8A%A4_%EC%82%AC%EC%A7%84_%2851800464266%29.jpg",
+            "credit": "LG电子在2022年拉斯维加斯CES的展位资料照，并非2027年展位或本次机器人实拍。LG电子，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "双足CLOiD",
+              "type": "term",
+              "explanation": "CLOiD是LG用于家庭场景的人形机器人项目。双足指这次预告的外形和运动方式，不代表已证实它能代替用户完成特定家务。"
+            },
+            {
+              "term": "CES",
+              "type": "term",
+              "explanation": "这是每年在拉斯维加斯举办的消费科技展，厂商常在展前召开发布会。台上展示与商业量产并不相同，这次LG预告的是首次公开展示双足形态。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "纳米比亚获世卫确认消除沙眼这一公共卫生问题",
+          "summary": "世界卫生组织12月2日确认，纳米比亚已达到消除沙眼这一公共卫生问题的标准，成为世卫非洲区域第12个达标国家。当地把筛查和转诊纳入常规眼科服务，获确认后还将继续监测，特别留意边境地区。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "世界卫生组织",
+              "url": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Clear_sky_in_Windhoek.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Clear_sky_in_Windhoek.jpg/960px-Clear_sky_in_Windhoek.jpg",
+            "credit": "纳米比亚首都温得和克2023年资料照，非筛查现场；Nhinda，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "沙眼",
+              "type": "term",
+              "explanation": "沙眼是一种眼部感染，反复感染可能造成眼睑瘢痕，甚至损伤视力。纳米比亚把出现相关倒睫等并发症的人转介到现有医疗系统。"
+            },
+            {
+              "term": "消除作为公共卫生问题",
+              "type": "term",
+              "explanation": "这是世卫依据调查与服务体系作出的达标认定，不等于从此不存在个案。纳米比亚仍会通过常规体系监测、发现并处理病例。"
+            }
+          ]
+        },
+        {
+          "headline": "巴塞罗那近郊一场住宅火灾造成4人死亡，当地哀悼两天",
+          "summary": "西班牙圣博伊市政府12月2日通报，该市坎普斯布兰克斯街区一户住宅发生火灾，4人死亡、多人受伤，市政府宣布正式哀悼两天。火势已受控制，加泰罗尼亚自治区警察正在调查起火原因。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "圣博伊市政府通报",
+              "url": "https://www.santboi.cat/dolincendi"
+            },
+            {
+              "name": "圣博伊市政府哀悼公告",
+              "url": "https://www.santboi.cat/minut-de-silenci-les-victimes-de-lincendi-camps-blancs-0"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Ajuntament_de_Sant_Boi_P1490822.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Ajuntament_de_Sant_Boi_P1490822.jpg/960px-Ajuntament_de_Sant_Boi_P1490822.jpg",
+            "credit": "圣博伊市政厅2014年资料照，非火灾现场；Pere prlpz，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）"
+          },
+          "glossary": [
+            {
+              "term": "圣博伊",
+              "type": "term",
+              "explanation": "圣博伊全称圣博伊德略夫雷加特，是巴塞罗那近郊的一座城市。起火的是坎普斯布兰克斯街区一户住宅，并非巴塞罗那市中心。"
+            },
+            {
+              "term": "加泰罗尼亚自治区警察",
+              "type": "term",
+              "explanation": "西班牙加泰罗尼亚自治区的警察机关也称Mossos d'Esquadra。本案由该机关调查起火原因，市政府通报不等同于最终调查结论。"
+            }
+          ]
+        },
+        {
+          "headline": "加州橙县通过表决，约翰·韦恩机场将恢复旧名",
+          "summary": "美国加利福尼亚州橙县监事会12月1日以3票对2票通过议案，将约翰·韦恩机场改回橙县机场。县方议案表示旧名能直接反映地理位置，并要求县行政官和机场负责人落实更名及通知联邦政府。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "橙县监事会议案",
+              "url": "https://ocagendaext.oc.gov/ExtDocViewer/27d9e205-e4da-4b59-bd4c-017512db1eef"
+            },
+            {
+              "name": "CAIR洛杉矶办公室表决声明",
+              "url": "https://www.cair.com/press_releases/cair-la-welcomes-oc-board-of-supervisors-vote-to-rename-john-wayne-airport/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:John_Wayne_Airport_2026_by_Don_Ramey_Logan.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/John_Wayne_Airport_2026_by_Don_Ramey_Logan.jpg/1280px-John_Wayne_Airport_2026_by_Don_Ramey_Logan.jpg",
+            "credit": "约翰·韦恩机场2026年4月资料照；Don Ramey Logan，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "橙县机场",
+              "type": "term",
+              "explanation": "1939年起这座机场使用橙县机场之名，1979年改以演员约翰·韦恩命名。这次表决通过的是恢复旧名，而不是另建机场。"
+            },
+            {
+              "term": "SNA",
+              "type": "term",
+              "explanation": "SNA是机场自1939年使用的识别代码，取自附近的圣安娜市。县议案同时回顾了代码与名称的历史，改回县名不是代码已变更的证据。"
+            }
+          ]
+        },
+        {
+          "headline": "坦桑尼亚音乐Singeli在厦门列入联合国教科文组织非遗名录",
+          "summary": "联合国教科文组织12月2日宣布，坦桑尼亚的辛格利音乐在中国厦门举行的会议上列入人类非物质文化遗产代表作名录，是该国首个入选这份名录的项目。演唱者、乐手、舞者和制作人共同参与传承，活跃于社区实践和公开演出。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "联合国教科文组织入选公告",
+              "url": "https://www.unesco.org/en/articles/tanzania-makes-history-singeli-music-inscribed-unescos-representative-list-intangible-cultural"
+            },
+            {
+              "name": "项目官方档案与短片",
+              "url": "https://ich.unesco.org/en/RL/singeli-music-of-tanzania-02424"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Dar_es_Salaam_aerial.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dar_es_Salaam_aerial.jpg/1280px-Dar_es_Salaam_aerial.jpg",
+            "credit": "坦桑尼亚达累斯萨拉姆2010年资料照，非演出现场；Roland，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "辛格利音乐",
+              "type": "term",
+              "explanation": "这是坦桑尼亚的一种高能量音乐，鼓、木琴和摇响器等传统乐器与后来的电子打击乐元素并存。歌手、舞者等通过社区实践、师徒学习和演出传承。"
+            },
+            {
+              "term": "人类非物质文化遗产代表作名录",
+              "type": "term",
+              "explanation": "这份名录重在让活态文化及其传承者得到关注，不是给单一作品评奖。入列后仍需社区参与记录、研究与传授。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "盖亚发布第四批数据，汇集28亿个天体目标的观测",
+          "summary": "欧洲航天局12月2日发布盖亚第四批数据，汇集66个月约1.5万亿次观测，涉及约28亿个天体目标，其中近20亿颗银河系恒星有位置、运动或亮度等资料。新数据还使盖亚识别的休眠恒星级黑洞由3个增至26个。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "欧洲航天局正式发布",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+            },
+            {
+              "name": "盖亚公开档案",
+              "url": "https://gea.esac.esa.int/archive/"
+            },
+            {
+              "name": "欧洲航天局图源与授权",
+              "url": "https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4"
+            }
+          ],
+          "image": {
+            "url": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__fit_large/gaia-dr4-rgb-cartesian-2000x1000.6ca46ae2.webp",
+            "credit": "盖亚第四批数据制作的银河系全天彩图；暗带是前景气体和尘埃遮挡星光所致，右下两个亮斑为大、小麦哲伦云。ESA/Gaia/DPAC，CC BY-SA 3.0 IGO（https://creativecommons.org/licenses/by-sa/3.0/igo/）"
+          },
+          "glossary": [
+            {
+              "term": "观测次数与天体数",
+              "type": "term",
+              "explanation": "盖亚反复扫描同一片天空，所以同一颗星可对应多次观测。约28亿是全部观测涉及的不同目标数，近20亿是新闻稿另外描述的银河系恒星资料规模。"
+            },
+            {
+              "term": "休眠恒星级黑洞",
+              "type": "term",
+              "explanation": "这类黑洞不从周围明显吸积物质，难以用吸积发出的强辐射直接找到。盖亚反复测量伴星的位置，可从伴星的周期性摆动推断那里有看不见的重天体。"
+            }
+          ]
+        },
+        {
+          "headline": "MLB劳资协议到期未续，自由球员签约与交易冻结",
+          "summary": "美国职业棒球大联盟资方于12月2日美东时间凌晨启动停摆，大联盟自由球员签约、涉及40人名单球员的交易和相关名单变更暂停。联盟提出工资上下限，球员工会反对硬性上限；截至发稿，停摆尚未导致2027年常规赛取消。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "MLB主席公开信",
+              "url": "https://www.mlb.com/news/featured/commissioner-letter-to-fans-december-2026"
+            },
+            {
+              "name": "大联盟交易说明",
+              "url": "https://www.mlb.com/redsox/news/why-is-there-a-lockout-in-mlb-2026-27"
+            },
+            {
+              "name": "球员工会声明",
+              "url": "https://www.mlbplayers.com/press-releases/mlb-players-stand-united-amid-owners-decision-to-shut-down-baseball"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Fenway1.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Fenway1.jpg",
+            "credit": "2008年波士顿芬威球场资料照，非停摆当天；Greenstrat，作者置入公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "资方停摆",
+              "type": "term",
+              "explanation": "停摆由俱乐部资方发起，不等同于球员主动罢工。现在立即受影响的是休赛期名单与合同操作，而不是一宣布停摆就自动取消常规赛。"
+            },
+            {
+              "term": "工资上限和下限",
+              "type": "term",
+              "explanation": "上限限制各队大联盟球员总薪资支出，下限要求至少达到一定支出。联盟称方案可缩小球队之间的支出差距，工会则认为硬上限会压低球员收入。"
+            }
+          ]
+        },
+        {
+          "headline": "木卫二快船将飞掠地球，九台科学仪器将同步取数",
+          "summary": "美国喷气推进实验室预计，木卫二快船将在北京时间12月4日04:14左右从非洲以西近旁飞过，借地球引力调整飞往木星的轨道。团队计划在这次飞掠中开启全部九台科学仪器，利用已有地球观测校准设备，并预计航天器于2030年4月进入木星轨道。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "喷气推进实验室飞掠说明",
+              "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
+            },
+            {
+              "name": "NASA互动模拟与任务信息",
+              "url": "https://science.nasa.gov/mission/europa-clipper/earth-flyby/"
+            },
+            {
+              "name": "NASA防护舱盖与配图",
+              "url": "https://science.nasa.gov/mission/europa-clipper/europa-clipper-vault-plate/"
+            },
+            {
+              "name": "NASA媒体使用指引",
+              "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+            }
+          ],
+          "image": {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2024/05/europa-clipper-vault-plate-lifted.jpg?fit=clip&h=959&w=768",
+            "credit": "2024年装配资料照：技术员托起三角形防护舱盖，外侧以波形和手语图案表现「水」；NASA/JPL-Caltech。"
+          },
+          "glossary": [
+            {
+              "term": "引力助推",
+              "type": "term",
+              "explanation": "飞船从行星近旁经过时，行星引力会改变其飞行方向和速度。利用这次改变，任务可用较少推进剂进入通往下一目的地的轨道。"
+            },
+            {
+              "term": "木卫二快船",
+              "type": "term",
+              "explanation": "任务主要研究木卫二的冰壳、表面成分和可能存在的冰下海洋。探测器抵达后会绕木星而非木卫二运行，再多次近距离飞过木卫二。"
+            }
+          ]
+        },
+        {
+          "headline": "国际象棋世界冠军赛第七局战和，辛达罗夫仍领先两分",
+          "summary": "12月2日，国际象棋世界冠军赛第七局在日内瓦举行，乌兹别克斯坦挑战者辛达罗夫执白与印度卫冕冠军古克什战和，总分4.5比2.5。双方下一局定于当地时间12月3日，古克什执白。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "国际棋联赛果与第八局赛程",
+              "url": "https://worldchampionship.fide.com/game8"
+            },
+            {
+              "name": "国际棋联赛制与参赛者",
+              "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-schedule-format-and-prize-fund-confirmed/"
+            },
+            {
+              "name": "卫报第七局报道",
+              "url": "https://www.theguardian.com/sport/2026/dec/02/world-chess-championship-2026-game-7-gukesh-sindarov"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Gukesh_in_2024_(cropped).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Gukesh_in_2024_%28cropped%29.jpg/960px-Gukesh_in_2024_%28cropped%29.jpg",
+            "credit": "古克什参加2024年塔塔钢铁国际象棋比赛时的资料照，非本场画面；Frans Peeters，裁切版，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "慢棋冠军赛积分",
+              "type": "term",
+              "explanation": "每局获胜得一分、和棋双方各得半分。这场对抗最多进行十四局慢棋，先到七分半者获胜，若七比七则进入加赛。"
+            },
+            {
+              "term": "古克什",
+              "type": "term",
+              "explanation": "这名印度棋手于2024年在新加坡击败中国棋手丁立人，成为男子国际象棋世界冠军。本届比赛他以卫冕者身份对阵从候选人赛脱颖而出的辛达罗夫。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "《挽救计划》获美国国家评论协会三项奖",
+          "summary": "美国国家评论协会当地时间12月2日公布年度奖项，科幻片《挽救计划》获最佳影片，菲尔·洛德与克里斯托弗·米勒获最佳导演，德鲁·戈达德获最佳改编剧本。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Vulture获奖名单",
+              "url": "https://www.vulture.com/article/national-board-of-review-2026-full-winners-list.html"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/c28c4bb2a32fea8f9d20bf123c4428dd"
+            },
+            {
+              "name": "国家评论协会发布安排",
+              "url": "https://nationalboardofreview.org/2026/10/the-national-board-of-review-to-announce-2026-honorees-on-wednesday-december-2-2026/"
+            },
+            {
+              "name": "NASA制作交流资料",
+              "url": "https://www.nasa.gov/image-article/inside-project-hail-mary/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Christopher_Miller_and_Phil_Lord_by_Gage_Skidmore.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Christopher_Miller_and_Phil_Lord_by_Gage_Skidmore.jpg/960px-Christopher_Miller_and_Phil_Lord_by_Gage_Skidmore.jpg",
+            "credit": "两位导演在2025年圣迭戈动漫展发言，非本次获奖现场；Gage Skidmore，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）"
+          },
+          "glossary": [
+            {
+              "term": "美国国家评论协会",
+              "type": "term",
+              "explanation": "该组织1909年创立，长期为电影颁发年度奖项。它不是颁发奥斯卡奖的美国电影艺术与科学学院。"
+            },
+            {
+              "term": "改编剧本",
+              "type": "term",
+              "explanation": "影片来自安迪·威尔的同名小说。德鲁·戈达德把书中一位科学教师在飞船上醒来并逐步了解任务的故事改写成电影。"
+            }
+          ]
+        },
+        {
+          "headline": "纽约影评人协会选出年度最佳影片《你能看见一切》",
+          "summary": "纽约影评人协会当地时间12月1日将最佳影片颁给内森·菲尔德与兰斯·奥本海姆共同执导的《你能看见一切》（暂译）。韩国影片《可能的爱情》（暂译）拿下最佳剧本，主演全度妍获最佳女演员。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "纽约影评人协会获奖名单",
+              "url": "https://www.nyfcc.com/awards/"
+            },
+            {
+              "name": "A24影片资料",
+              "url": "https://a24films.com/films/you-can-see-everything"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nathan_Fielder.jpg",
+            "credit": "共同导演内森·菲尔德2017年在温哥华的资料照；Northwest，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "《你能看见一切》",
+              "type": "term",
+              "explanation": "纪录片从血液检测公司创办人伊丽莎白·霍姆斯入狱前邀请摄制组拍摄讲起。发行方说这项拍摄后来发展成一段历时三年的纪录。"
+            },
+            {
+              "term": "纽约影评人协会",
+              "type": "term",
+              "explanation": "这个协会的奖项由纽约媒体的专业影评人投票决定。它区分最佳影片与最佳非虚构影片，本届后者由另一部纪录片获奖。"
+            }
+          ]
+        },
+        {
+          "headline": "戛纳获奖影片《黑球》在美国和加拿大上线",
+          "summary": "西班牙剧情片《黑球》（暂译）12月2日登陆美国和加拿大的Netflix，故事以三名男子在不同时代的生活为线索。两位导演在今年戛纳并列获得最佳导演奖。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Netflix片单与上线地区",
+              "url": "https://www.netflix.com/tudum/articles/la-bola-negra-release-date-cast-photos"
+            },
+            {
+              "name": "戛纳电影节官方片页",
+              "url": "https://www.festival-cannes.com/en/f/la-bola-negra/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Javier_Ambrossi_and_Javier_Calvo_at_the_2026_Cannes_Film_Festival_holding_award_01.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Javier_Ambrossi_and_Javier_Calvo_at_the_2026_Cannes_Film_Festival_holding_award_01.jpg/960px-Javier_Ambrossi_and_Javier_Calvo_at_the_2026_Cannes_Film_Festival_holding_award_01.jpg",
+            "credit": "哈维尔·安布罗西与哈维尔·卡尔沃在2026年戛纳电影节获奖资料照；Kevin Payravi，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "洛斯·哈维斯",
+              "type": "term",
+              "explanation": "这是哈维尔·卡尔沃与哈维尔·安布罗西组成的导演搭档的昵称。两人都是本片导演和编剧。"
+            },
+            {
+              "term": "流媒体发行窗口",
+              "type": "term",
+              "explanation": "本片先于10月在纽约和洛杉矶启动院线放映，11月再增加银幕。12月2日的流媒体档期只确认了美国和加拿大，不能理解成全球同日上线。"
+            }
+          ]
+        },
+        {
+          "headline": "意大利版《好老板》上线，把故事搬到方向盘工厂",
+          "summary": "意大利六集剧《好老板》（暂译）12月2日在Netflix上线。卢卡·津加雷蒂饰演一名方向盘厂老板，他习惯替员工和家人解决问题，却开始失去对工厂和家庭生活的掌控。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Netflix官方剧集公告",
+              "url": "https://about.netflix.com/en/news/the-official-trailer-of-the-good-boss-the-new-series-starring-luca-zingaretti-on-netflix-on-december-2nd"
+            },
+            {
+              "name": "Netflix当日片单",
+              "url": "https://www.netflix.com/tudum/articles/new-on-netflix"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Luca_Zingaretti_2010.JPG"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Luca_Zingaretti_2010.JPG",
+            "credit": "主演卢卡·津加雷蒂2010年资料照；Filippo Caranti拍摄、RanZag裁切，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）"
+          },
+          "glossary": [
+            {
+              "term": "西班牙原版《好老板》",
+              "type": "term",
+              "explanation": "意大利剧改编自费尔南多·莱昂·德·阿拉诺亚执导的西班牙电影《好老板》。原片导演还为意大利版创作了剧集构想。"
+            },
+            {
+              "term": "意大利汽车谷",
+              "type": "term",
+              "explanation": "剧中的工厂位于艾米利亚-罗马涅地区的汽车产业带。剧组获得当地影视委员会支持，把原版关于老板与员工的故事放进意大利汽车制造业环境。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "森下典子出新散文集，从新年镜饼写到家常饭",
+          "summary": "文艺春秋12月2日出版森下典子的饮食散文集《令人怀念的食物》（暂译），收录十九篇配有作者手绘插图的文章。她回忆母亲把过年供过的镜饼做成烤米饼，也写到与家人、朋友一起吃过的饭。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "文艺春秋发布稿",
+              "url": "https://prtimes.jp/main/html/rd/p/000001185.000043732.html"
+            },
+            {
+              "name": "配图和授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Kagami-mochi.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Kagami-mochi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "credit": "日本新年镜饼资料照，并非书中插画；Flickr.com user \"tanakawho\"，CC BY 2.0（https://creativecommons.org/licenses/by/2.0）"
+          },
+          "glossary": [
+            {
+              "term": "森下典子",
+              "type": "term",
+              "explanation": "她是日本散文作家，也是《日日是好日》的作者。新书是她饮食散文系列的第三本，距前一本约九年。"
+            },
+            {
+              "term": "镜饼",
+              "type": "term",
+              "explanation": "日本新年时摆放的圆形年糕，常见形式是两块大小不同的圆饼叠起来。书中写的是作者母亲在节后把镜饼做成烤米饼的家庭记忆。"
+            }
+          ]
+        },
+        {
+          "headline": "角田光代等五位作家在同一家银座啤酒馆写短篇",
+          "summary": "文艺春秋12月2日推出短篇集《一次又一次干杯》（暂译），五篇故事都以东京银座七丁目同一家啤酒馆为舞台。恩田陆、角田光代和川上弘美的篇目已在杂志刊登，高濑隼子与羽田圭介的两篇为新作。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "文艺春秋",
+              "url": "https://books.bunshun.jp/ud/book/num/9784167925949"
+            },
+            {
+              "name": "出版合作方发布稿",
+              "url": "https://prtimes.jp/a/?c=12361&f=d12361-3330-32d0fde1b0b465b162d74077621133da.pdf&r=3330#page=1"
+            },
+            {
+              "name": "配图和授权",
+              "url": "https://commons.wikimedia.org/wiki/File:230303_Ginza_Lion_Ginza_7_chome_store_inside.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/230303_Ginza_Lion_Ginza_7_chome_store_inside.jpg/960px-230303_Ginza_Lion_Ginza_7_chome_store_inside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "银座七丁目啤酒馆室内，2023年资料照；名古屋太郎，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "角田光代",
+              "type": "term",
+              "explanation": "她是《第八日的蝉》的作者，曾获直木奖。本集同名故事写一家三代在女儿二十岁生日时的相聚。"
+            },
+            {
+              "term": "《オール讀物》",
+              "type": "term",
+              "explanation": "这是文艺春秋出版的小说杂志。新书有三篇曾在杂志刊登，另外两篇是为结集新写。"
+            }
+          ]
+        },
+        {
+          "headline": "蒂莎妮·多希凭《白鹭，战时》获笔会希尼诗歌奖",
+          "summary": "英国笔会等主办方12月1日在利兹公布，蒂莎妮·多希凭诗集《白鹭，战时》（暂译）获奖。评委提到，诗集借鸟、亲人和个人记忆触及战争与生态损失。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英国笔会",
+              "url": "https://www.englishpen.org/posts/news/tishani-doshi-wins-pen-heaney-prize-2026/"
+            },
+            {
+              "name": "血斧出版社",
+              "url": "https://www.bloodaxebooks.com/ecs/product/egrets-while-war-1396"
+            },
+            {
+              "name": "配图和授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Tishani_Doshi_profile_1.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Tishani_Doshi_profile_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "credit": "蒂莎妮·多希与萨尔曼·鲁西迪，2010年资料照，非此次颁奖现场；Navdeep Dhillon，CC BY 2.0（https://creativecommons.org/licenses/by/2.0）"
+          },
+          "glossary": [
+            {
+              "term": "蒂莎妮·多希",
+              "type": "term",
+              "explanation": "多希是印度诗人、小说家，也是舞者。这本作品是她的第五部诗集，由英国血斧出版社出版。"
+            },
+            {
+              "term": "笔会希尼诗歌奖",
+              "type": "term",
+              "explanation": "该奖以爱尔兰诗人谢默斯·希尼命名，由英国笔会与爱尔兰笔会等合作举办。奖项关注诗歌如何回应自由表达及当代公共生活。"
+            }
+          ]
+        },
+        {
+          "headline": "科尔姆·托宾在新作《桥》中回到比利牛斯山谷",
+          "summary": "美国出版社斯克里布纳12月1日发行科尔姆·托宾的中篇小说《桥》（暂译）。一座新桥将打破山谷的隔绝，住在母亲老宅里的米克尔和父亲不得不面对家庭与乡村的变化。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "斯克里布纳出版社",
+              "url": "https://www.simonandschuster.com/books/The-Bridge/Colm-Toibin/9781668264041"
+            },
+            {
+              "name": "出版社有声书资料",
+              "url": "https://www.simonandschuster.com/books/The-Bridge/Colm-Toibin/9781668197240"
+            },
+            {
+              "name": "配图和授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Colm_T%C3%B3ib%C3%ADn_at_Ed_Book_Fest_26_06.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Colm_T%C3%B3ib%C3%ADn_at_Ed_Book_Fest_26_06.jpg/960px-Colm_T%C3%B3ib%C3%ADn_at_Ed_Book_Fest_26_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "科尔姆·托宾在2026年爱丁堡国际图书节，资料照；JaceMerlyn，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "科尔姆·托宾",
+              "type": "term",
+              "explanation": "爱尔兰小说家，作品包括《布鲁克林》和《大师》。他还亲自朗读《桥》的英文有声版。"
+            },
+            {
+              "term": "比利牛斯山",
+              "type": "term",
+              "explanation": "这条山脉横亘在伊比利亚半岛与欧洲大陆之间，跨法国和西班牙，安道尔也在其中。小说以边境山区的交通变化推动情节。"
+            }
+          ]
+        },
+        {
+          "headline": "马切拉里在墨西哥谈如何把家庭日记画成《木瓜沙拉》",
+          "summary": "瓜达拉哈拉国际书展12月1日报道，意大利泰裔漫画家伊莉莎·马切拉里在现场谈到《木瓜沙拉》（暂译）的创作。她以青木瓜、辣椒和青柠等配料给章节命名，书末附上食谱。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展",
+              "url": "https://fil.com.mx/prensa/boletin.asp?id=3415&ids="
+            },
+            {
+              "name": "作者访谈与插图",
+              "url": "https://www.roots-routes.org/papaya-salad-di-elisa-macellari/"
+            },
+            {
+              "name": "意大利出版社",
+              "url": "https://baopublishing.it/prodotti/papaya-salad/"
+            },
+            {
+              "name": "配图和授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Som_Tam_green_papaya_salad,_Bangkok,_Thailand.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Som_Tam_green_papaya_salad%2C_Bangkok%2C_Thailand.jpg/960px-Som_Tam_green_papaya_salad%2C_Bangkok%2C_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "泰国曼谷的青木瓜沙拉资料照，并非书中插图；Vyacheslav Argenberg，CC BY 4.0（https://creativecommons.org/licenses/by/4.0）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "伊莉莎·马切拉里",
+              "type": "term",
+              "explanation": "她是意大利泰裔插画家及漫画作者。她在采访中说，这部作品借用了泰国亲人的日记和自己的童年回忆。"
+            },
+            {
+              "term": "图像小说",
+              "type": "term",
+              "explanation": "这类作品以连续画面和文字讲述完整故事，也可以处理真实人物和家庭记忆。意大利版《木瓜沙拉》于2018年出版，此次新闻是作者在书展分享创作。"
+            }
+          ]
+        },
+        {
+          "headline": "萨切里在瓜达拉哈拉从沙漠说起博尔赫斯的迷宫",
+          "summary": "瓜达拉哈拉国际书展12月1日以博尔赫斯逝世四十周年为主题举办作家对谈。爱德华多·萨切里和罗梅奥·特略对比有围墙的通道与没有路标的沙漠，最后朗读博尔赫斯的作品。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展",
+              "url": "https://www.fil.com.mx/prensa/boletin.asp?id=3420&ids="
+            },
+            {
+              "name": "博尔赫斯中心",
+              "url": "https://researchsites.pitt.edu/borgescenter/finders-guide-k"
+            },
+            {
+              "name": "翻译研究书目",
+              "url": "https://escholarship.org/content/qt99v278zm/qt99v278zm.pdf#page=106"
+            },
+            {
+              "name": "书展节目单",
+              "url": "https://www.fil.com.mx/prog/resultados.asp?a=&b=&c=&e=2026&f=20261201&ids=0&idsr=0&n=&pg=11&r=0&tipo="
+            },
+            {
+              "name": "配图和授权",
+              "url": "https://commons.wikimedia.org/wiki/File:03132012Eduardo_sacheri30.JPG"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/03132012Eduardo_sacheri30.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "credit": "爱德华多·萨切里在墨西哥介绍另一部作品，2012年资料照；Talento Tec，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0）"
+          },
+          "glossary": [
+            {
+              "term": "博尔赫斯",
+              "type": "term",
+              "explanation": "他是阿根廷作家，常以迷宫、书与镜子写虚构世界。1937年他还在阿根廷周刊《家庭》评论过弗朗茨·库恩的《红楼梦》德译本。"
+            },
+            {
+              "term": "爱德华多·萨切里",
+              "type": "term",
+              "explanation": "这位阿根廷作家的小说被改编为电影《谜一样的双眼》。他参与电影编剧，该片于2010年获奥斯卡最佳外语片。"
+            }
+          ]
+        },
+        {
+          "headline": "《我们的故事》获爱尔兰本土出版图书奖",
+          "summary": "《我们的故事：爱尔兰独立与1926年人口普查》（暂译）12月1日在都柏林获得爱尔兰图书奖的本土出版图书类别奖。书中有一章专写克莱尔郡米尔敦马尔贝小镇在1926年4月的日常。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "爱尔兰公共广播电视台",
+              "url": "https://www.rte.ie/culture/2026/1130/1601197-winners-announced-of-an-post-irish-book-awards-2026/"
+            },
+            {
+              "name": "图书目录",
+              "url": "https://www.irishacademicpress.ie/product/the-story-of-us-independent-ireland-and-the-1926-census/"
+            },
+            {
+              "name": "爱尔兰国家档案馆检索",
+              "url": "https://nationalarchives.ie/collections/search-the-1926-census/"
+            },
+            {
+              "name": "配图和授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Main_Street_Milltown_Malbay.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Main_Street_Milltown_Malbay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "credit": "爱尔兰克莱尔郡米尔敦马尔贝主街资料照，并非1926年照片；French, Robert, 1841-1917 photographer (main), Lawrence, William (William Mervyn) , 1840-1932 (contributor)，Public domain（公共领域，见原图记录）"
+          },
+          "glossary": [
+            {
+              "term": "1926年人口普查",
+              "type": "term",
+              "explanation": "这批普查原始表格于2026年4月18日由爱尔兰国家档案馆公开。读者可以在档案馆网站按街道或乡镇地名检索。"
+            },
+            {
+              "term": "爱尔兰本土出版图书奖",
+              "type": "term",
+              "explanation": "这是爱尔兰图书奖的一个类别，不是跨类别年度总奖。总奖将于12月10日另行公布。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "全度妍2026年10月出席伦敦电影节《可能的爱情》（暂译）首映礼。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Jeon_Do-yeon_at_BFI_LFF_2026_01.jpg/960px-Jeon_Do-yeon_at_BFI_LFF_2026_01.jpg",
+            "credit": "Marlene Landu，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；缩小展示"
+          },
+          "source": {
+            "name": "原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Jeon_Do-yeon_at_BFI_LFF_2026_01.jpg"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "伊莎贝拉·罗西里尼在2026年洛迦诺电影节走上红毯。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Isabella_Rossellini_on_the_Red_Carpet_at_the_2026.Locarno_Film_Festival_09.jpg/960px-Isabella_Rossellini_on_the_Red_Carpet_at_the_2026.Locarno_Film_Festival_09.jpg",
+            "credit": "Quejaytee，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；缩小展示"
+          },
+          "source": {
+            "name": "原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Isabella_Rossellini_on_the_Red_Carpet_at_the_2026.Locarno_Film_Festival_09.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "爱沙尼亚塔林动物园的一只兔狲。它的耳朵小而圆，位置偏低。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Manul_%28Otocolobus_manul%29.jpg/960px-Manul_%28Otocolobus_manul%29.jpg",
+            "credit": "Lysette Kadakas，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；缩小展示"
+          },
+          "source": {
+            "name": "原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Manul_%28Otocolobus_manul%29.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "一只雄性红腹锦鸡，头顶黄色冠羽，下腹呈鲜红色。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/ChrysolophusPictus.jpg/960px-ChrysolophusPictus.jpg",
+            "credit": "smartneddy，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）；缩小展示"
+          },
+          "source": {
+            "name": "原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:ChrysolophusPictus.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "危地马拉安提瓜·圣胡安德尔奥比斯波",
+        "paragraphs": [
+          "在危地马拉安提瓜的圣胡安德尔奥比斯波村，六月十四日的守护圣人节，中央小广场会变成分享炖菜的地方，本地女厨师会在这里端出各家传下来的佩皮安炖菜。危地马拉文化和体育部记录，今年的活动是第六届。广场上的节庆一年一度，这锅炖菜却不只在那一天出现。",
+          "要做一锅佩皮安，先得做浓酱。危地马拉的玛雅烹调传统把这一类酱叫作 recado，配料不只一种。做佩皮安可以用番茄、南瓜籽和当地的干辣椒，有的食材先放到平烤盘上烤香，再用研磨石磨碎，最后慢慢煮。部分酱汁用玉米面团增稠，后来也出现了面包或烤焦磨碎的玉米饼等不同做法。",
+          "烧好的佩皮安可以配米饭、玉米薄饼或小玉米粽，在家庭餐桌上分着吃。危地马拉文化和体育部也记载，在卡克奇克尔传统里，婚礼、生日乃至守灵或葬礼都能见到这道炖菜。同一种菜用在不同聚会上，吃的不只是某个节日规定上桌的一味。",
+          "危地马拉文化和体育部的申报资料说，这些功夫靠口头讲授、观察和反复做来传下去。长辈怎么烤食材、怎么磨、怎么煮，是学的人能在厨房里看见的。十二月一日，危地马拉的玛雅传统酱汁制作知识与实践在厦门列入联合国教科文组织人类非物质文化遗产代表作名录，获认可的是这些活着的做法和传承，不只是一道炖菜。"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Pepi%C3%A1n_Guatemala.jpg/960px-Pepi%C3%A1n_Guatemala.jpg",
+            "caption": "锅里的佩皮安炖菜还在火上，已经煮好待盛。摄于危地马拉苏姆潘戈，是做法资料图，不是圣胡安村节庆现场。",
+            "credit": "Josué Goge，2011年，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）；https://commons.wikimedia.org/wiki/File:Pepi%C3%A1n_Guatemala.jpg；缩小展示"
+          }
+        ]
+      }
+    }
+  ]
+}
