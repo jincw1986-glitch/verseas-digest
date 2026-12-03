@@ -1,0 +1,1254 @@
+{
+  "date": "2026-12-04",
+  "title": "2026年12月4日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "从太空看美国大平原：农田像棋盘，河边树林却蜿蜒曲折",
+        "interpretation": "NASA地球观测站12月3日公布这张卫星图。陆地卫星9号在10月5日拍下美国内布拉斯加州比阿特丽斯附近的田野：大部分道路和耕地整齐地沿着方格展开，沿河的树林却跟着水道转弯。\n\n这些格子不是卫星图上的辅助线。美国大平原部分地区曾按每边约一英里（约1.6公里）的网格测量土地，后来许多道路沿分界铺设，十九世纪《宅地法》下的分地把格局留在了地表。这项制度扩大了部分群体获得土地的机会，也驱逐了原住民。\n\n图上标出的宅地国家历史公园保留了早期一块呈T形的地块。那里原来同时有草原、河畔树林和小溪，部分农地如今已恢复为高草草原；公园附近的现代农田则以玉米和大豆为主。",
+        "image": {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_lrg.jpg?fit=clip&h=1000&w=1450",
+          "credit": "NASA地球观测站／Michala Garrison，使用美国地质调查局Landsat 9数据，2026年10月5日；NASA公开影像，缩小展示。"
+        },
+        "sources": [
+          {
+            "name": "NASA地球观测站",
+            "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "基辅一座购物中心遇袭，德国就使馆受损召见俄大使",
+          "summary": "基辅市政府12月3日确认，奥博隆区一座购物中心遇袭，已有4人死亡。德国同日就此前驻基辅使馆受损召见俄罗斯大使，属于另一事件的外交后续。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "基辅市政府",
+              "url": "https://dnipr.kyivcity.gov.ua/news/vorozha-ataka-na-stolytsiu-3-hrudnia"
+            },
+            {
+              "name": "路透社（德国召见俄大使）",
+              "url": "https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:St.Sophia_Cathedral,_Kyiv,_Ukraine.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/St.Sophia_Cathedral%2C_Kyiv%2C_Ukraine.jpg",
+            "credit": "基辅圣索菲亚大教堂城市资料照，非涉事建筑或现场；Ivan Sedlovskyi，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "奥博隆区",
+              "type": "term",
+              "explanation": "奥博隆是基辅的一个行政区。基辅市政府把本次购物中心的伤亡单独列在该区，不是对上一轮全市袭击伤亡的更新。"
+            },
+            {
+              "term": "召见大使",
+              "type": "concept",
+              "explanation": "外交部门要求外国驻本国大使前来听取正式交涉，常用于表达抗议。这不等于驱逐大使，也不意味着两国断交。"
+            }
+          ]
+        },
+        {
+          "headline": "英国海事机构确认一艘液化天然气船在霍尔木兹海峡遇袭",
+          "summary": "英国海事贸易行动办公室在12月2日的通报中确认，一艘液化天然气运输船在驶离霍尔木兹海峡途中遇袭。通报没有确认责任方，也不能据此认定海峡停止全部商业通航。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "英国海事贸易行动办公室（第229号通报）",
+              "url": "https://www.ukmto.org/recent-incidents?gsid=3b7b1e0a-963e-4c5f-9bca-6cf8aa7dd1b4"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Strait_of_Hormuz_%28MODIS_2020-12-04%29.jpg",
+            "credit": "霍尔木兹海峡资料卫星图，2020年12月2日拍摄；NASA戈达德航天中心／MODIS Land Rapid Response Team，美国公有领域"
+          },
+          "glossary": [
+            {
+              "term": "英国海事贸易行动办公室",
+              "type": "term",
+              "explanation": "这个机构接收商船的海上安全报告，并将核实到的信息发布给航运业。确认有船遭袭，与确认谁应对事件负责，是不同层次的结论。"
+            },
+            {
+              "term": "液化天然气",
+              "type": "term",
+              "explanation": "天然气冷却到约零下162摄氏度后变为液体，体积大幅缩小，便于海运。液化天然气船运的不是原油，事故可能影响的船舶、货物和买家也不同。"
+            }
+          ]
+        },
+        {
+          "headline": "欧盟成员国就2027年分担庇护压力达成政治协议",
+          "summary": "欧盟理事会12月3日宣布，成员国已就2027年庇护支援机制达成政治协议，塞浦路斯、希腊、意大利和西班牙原则上可获得支持。参考规模为转移安置3万人或等值6亿欧元，不是最终迁移或付款数，正式决定尚待通过。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "欧盟理事会",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/pact-on-migration-and-asylum-council-agrees-on-solidarity-contributions-for-2027/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Europa_building-.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Europa_building-.jpg",
+            "credit": "布鲁塞尔欧盟理事会所在地资料照，非本次会议现场；Yair-haklai，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "欧盟移民与庇护公约",
+              "type": "term",
+              "explanation": "这套共同规则于2026年6月开始适用，规定如何受理庇护申请、确定责任国以及分担压力。它并不意味着每个成员国接收同样数量的申请人。"
+            },
+            {
+              "term": "年度团结支持机制",
+              "type": "concept",
+              "explanation": "成员国可以通过接收其他成员国的庇护申请人、提供资金，或派员和提供实物来分担责任。贡献参考份额与人口和经济规模有关，具体承诺及减免会改变最后的组成。"
+            }
+          ]
+        },
+        {
+          "headline": "联合国警告苏丹等三国饥荒风险上升，援助资金缺口达28亿美元",
+          "summary": "联合国秘书长12月2日说，苏丹、南苏丹和索马里的饥饿及营养不良情况持续恶化，三国人道援助计划仍缺28亿美元。他呼吁捐助方尽快补足资金，并保障救援人员安全通行。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "联合国发言人简报",
+              "url": "https://www.un.org/sg/fr/node/401528"
+            },
+            {
+              "name": "联合国新闻",
+              "url": "https://www.un.org/en/horn-africa-%E2%80%98famine-never-inevitable%E2%80%99-guterres-calls-immediate-action-save-lives"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:USAID_Emergency_Shipment_Arrives_in_South_Sudan_(12327111384).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/USAID_Emergency_Shipment_Arrives_in_South_Sudan_%2812327111384%29.jpg",
+            "credit": "南苏丹接收应急物资的历史资料照，非本次救援；USAID in Africa，美国公有领域"
+          },
+          "glossary": [
+            {
+              "term": "饥荒风险",
+              "type": "concept",
+              "explanation": "粮食安全评估会综合家庭缺粮、急性营养不良和死亡率来判断一个地区是否达到饥荒门槛。预警说的是情况可能恶化，不能理解为三国全国都已被认定为饥荒。"
+            },
+            {
+              "term": "人道援助资金缺口",
+              "type": "concept",
+              "explanation": "这是救援机构估计所需资金与已筹资金的差，不等于已承诺或将自动到位的援助。款项之外，救援还需要能安全进入需要援助的地区。"
+            }
+          ]
+        },
+        {
+          "headline": "欧安组织在瑞士开会，预算已恢复但轮值主席仍待敲定",
+          "summary": "欧安组织12月3日在瑞士卢加诺召开部长理事会。轮值主席国瑞士说，组织已就2026和2027年度统一预算达成共识，结束五年僵局，但后续轮值主席国仍有待商定。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "欧洲安全与合作组织",
+              "url": "https://www.osce.org/chairpersonship/670176"
+            },
+            {
+              "name": "瑞士联邦外交部",
+              "url": "https://www.eda.admin.ch/en/swiss-chairpersonship-osce-2026"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Lugano_-_Palazzo_dei_Congressi.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Lugano_-_Palazzo_dei_Congressi.jpg",
+            "credit": "瑞士卢加诺会议中心资料照，2009年；Francesco PIRANEO G.，CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）"
+          },
+          "glossary": [
+            {
+              "term": "欧洲安全与合作组织",
+              "type": "term",
+              "explanation": "欧安组织有57个参与国，包括美国、乌克兰和俄罗斯。它为各国提供安全对话平台，也通过实地工作和观察任务支持冲突预防，并非军事同盟。"
+            },
+            {
+              "term": "统一预算与轮值主席国",
+              "type": "term",
+              "explanation": "统一预算让不同部门和任务有共同的年度经费框架。轮值主席国负责协调工作、主持会议，谈定预算并不同时确定由哪个国家接任主席。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "欧元区10月工业出厂价格同比上涨13.1%，能源领涨",
+          "importance": "notable",
+          "summary": "欧盟统计局12月3日公布，欧元区10月工业生产者价格同比上涨13.1%，环比上涨1.7%，低于9月的2.6%。能源出厂价格环比上升4.6%，剔除能源后，整体上涨0.3%。",
+          "sources": [
+            {
+              "name": "欧盟统计局（10月工业生产者价格）",
+              "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/4-03122026-ap"
+            },
+            {
+              "name": "国家统计局（10月工业生产者出厂价格）",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965794.html"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:ThyssenKrupp_Steel.JPG"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/ThyssenKrupp_Steel.JPG/960px-ThyssenKrupp_Steel.JPG",
+            "credit": "资料图：德国杜伊斯堡钢厂高炉，Dortmund2008 摄，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/），按比例缩小。"
+          },
+          "glossary": [
+            {
+              "term": "工业生产者价格指数（PPI）",
+              "type": "term",
+              "explanation": "PPI跟踪工业品离开工厂时的售价，不是商店结账时的物价。欧元区这条指标只统计销往本地市场的工业品，不包括进口。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国同为10月的工业生产者出厂价格同比上涨5.7%、环比上涨0.7%，欧元区分别是13.1%和1.7%。两者可对照同月的出厂价格方向，行业权重和具体统计范围不同，不能把差距归于某一个行业。"
+            }
+          ]
+        },
+        {
+          "headline": "美国感恩节当周初请失业金降至18.1万",
+          "importance": "routine",
+          "summary": "美国劳工部12月3日公布，截至11月28日的一周，季节调整后的初请失业金人数降至18.1万，比修正后的前一周减少1万，为1969年5月以来最低。四周移动平均为19.4万，感恩节可能令单周读数波动。",
+          "sources": [
+            {
+              "name": "美国劳工部（失业保险周报）",
+              "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf"
+            },
+            {
+              "name": "路透社（历史低点与季节因素）",
+              "url": "https://www.marketscreener.com/news/us-weekly-jobless-claims-decline-further-ce7851dddc88f027"
+            },
+            {
+              "name": "国家统计局（10月就业）",
+              "url": "https://www.stats.gov.cn/sj/sjjd/202611/t20261116_1965869.html"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:DOL_Exterior_(30086642434).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/DOL_Exterior_%2830086642434%29.jpg/960px-DOL_Exterior_%2830086642434%29.jpg",
+            "credit": "资料图：美国劳工部总部，美国劳工部 Shawn T Moore 摄，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/），按比例缩小。"
+          },
+          "glossary": [
+            {
+              "term": "初次申请失业保险",
+              "type": "term",
+              "explanation": "它统计当周新提出的失业保险申请，并不等于当周被裁员的总人数。已申请后继续领取失业金的人另行统计；招聘放慢也不一定让初请人数马上上升。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "未找到中国口径可比的全国每周季调初次申领数字。中国国家统计局公布的10月全国城镇调查失业率为5.1%，这是住户抽样调查所得的月度比率，不是待遇申领人数。"
+            }
+          ]
+        },
+        {
+          "headline": "日本11月服务业扩张放缓，中国民间调查回升",
+          "importance": "routine",
+          "summary": "12月3日公布的标普全球日本11月服务业PMI终值由51.7降至50.9，为半年最低，企业仍在增加员工。中国同月的RatingDog民间服务业PMI则由50.8升至51.4，但受访企业用工下降。",
+          "sources": [
+            {
+              "name": "路透社（日本标普全球服务业调查）",
+              "url": "https://www.reuters.com/markets/asia/japans-services-expansion-slows-six-month-low-november-pmi-shows-2026-12-03/"
+            },
+            {
+              "name": "路透社（中国RatingDog服务业调查）",
+              "url": "https://www.reuters.com/business/finance/chinas-services-activity-growth-quickens-employment-falls-private-pmi-shows-2026-12-03/"
+            },
+            {
+              "name": "国家统计局（中国11月官方PMI）",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:Street_at_Ginza_Tokyo.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Street_at_Ginza_Tokyo.jpg",
+            "credit": "资料图：东京银座步行街，Mniz 摄，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "服务业PMI",
+              "type": "term",
+              "explanation": "PMI用企业问卷判断经营活动相对上月变好还是变差，50是扩张与收缩的分界。50.9并非营业额增加0.9%，也不能仅凭业务指数说就业同步增长。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "两份民间调查衡量同一个月的服务业活动方向，可对照变化，但企业样本及权重并非完全相同。中国官方11月服务业商务活动指数由50.0降至49.7，是另一套调查，不能与民间数字拼成一条时间序列。"
+            }
+          ]
+        },
+        {
+          "headline": "美国折扣连锁Dollar General季度同店销售增长3.1%",
+          "importance": "routine",
+          "summary": "Dollar General于12月3日披露，截至10月30日的13周净销售额同比增长4.5%至111亿美元，同店销售增长3.1%。公司称可比门店的交易笔数上升1.4%，每笔平均金额上升1.6%。",
+          "sources": [
+            {
+              "name": "Dollar General季度公告（Business Wire分发）",
+              "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-3-dollar-general-corporation-reports-third-quarter-2026-results"
+            },
+            {
+              "name": "美国证交会（公司8-K申报）",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_8k.htm"
+            },
+            {
+              "name": "国家统计局（零售业态统计）",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965839.html"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:Dollar_General_store_in_Durham,_California.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dollar_General_store_in_Durham%2C_California.jpg/960px-Dollar_General_store_in_Durham%2C_California.jpg",
+            "credit": "资料图：美国加州达勒姆Dollar General门店，Frank Schulenburg 摄，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/），按比例缩小。"
+          },
+          "glossary": [
+            {
+              "term": "同店销售",
+              "type": "term",
+              "explanation": "这一指标只跟踪前后两段期间可直接比较的门店，避免把开新店带来的收入一并当成老店增长。它还能结合交易笔数和每笔金额，区分销售增长来自更多结账还是每单花得更多。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "未找到按同一财季、同一可比门店定义统计的国内折扣连锁行业数据。作为业态背景，国家统计局公布的1至10月限额以上零售企业中，便利店零售额同比增长5.1%、超市增长3.5%，这些是行业累计零售额，不能与美国这家企业的同店增速直接比较。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "黄仁勋在参议院公开作证，委员会要求英伟达保留相关记录",
+          "summary": "英伟达首席执行官黄仁勋12月3日在美国参议院公开作证，表示公司将继续调查经第三国转售芯片的疑问并配合问询。委员会主席随后发函，要求英伟达保留涉及新加坡客户MegaSpeed等公司的文件和通信，并于12月10日前书面确认；这不是违规裁决，也没有修改出口规则。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美国参议院银行委员会：公开听证及视频",
+              "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+            },
+            {
+              "name": "参议院银行委员会主席：保存记录函",
+              "url": "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf"
+            },
+            {
+              "name": "美国参议院银行委员会：黄仁勋书面证词",
+              "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+            },
+            {
+              "name": "美联社：听证会报道",
+              "url": "https://apnews.com/article/17c2269d42045d58402e51f85057f3de"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Hart_Senate_Office_Building_Hearing_Room.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hart_Senate_Office_Building_Hearing_Room.jpg/960px-Hart_Senate_Office_Building_Hearing_Room.jpg",
+            "credit": "哈特参议院办公楼听证室资料图，并非12月3日听证现场。Architect of the Capitol，美国公共领域。"
+          },
+          "glossary": [
+            {
+              "term": "出口管制",
+              "type": "term",
+              "explanation": "美国对部分先进计算芯片的出口及再出口设有许可要求，适用情况取决于产品、目的地和最终用户等因素。售给第三国公司不意味着之后可以无条件转售。"
+            },
+            {
+              "term": "国会监督听证",
+              "type": "term",
+              "explanation": "参议院委员会可以公开质询证人并留下记录，本次黄仁勋是名单所列证人。这与12月1日众议院闭门简报不同；听证本身不改变许可规则，也不作司法裁决。"
+            }
+          ]
+        },
+        {
+          "headline": "欧盟初步认定Meta未充分防范Facebook和Instagram上的诈骗广告",
+          "summary": "欧盟委员会12月3日公布初步调查结果，认为Meta没有充分评估并降低两家平台的诈骗广告风险；监管方说，数百万条欺诈广告在欧盟获得了数十亿次展示。这是初步认定，Meta可查阅材料并答辩，欧盟尚未在本案作最终决定。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "欧盟委员会：初步调查公告",
+              "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+            },
+            {
+              "name": "欧盟委员会：案件详情",
+              "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/960px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+            "credit": "美国加州门洛帕克Meta总部资料图，LPS.1 摄，CC0 1.0。"
+          },
+          "glossary": [
+            {
+              "term": "欧盟《数字服务法》",
+              "type": "term",
+              "explanation": "该法规要求超大型平台评估服务可能带来的系统性风险，并采取相称措施减轻风险。此案关注Meta防范诈骗广告的制度和执行，不只是逐条判断某个广告。"
+            },
+            {
+              "term": "广告展示次数",
+              "type": "term",
+              "explanation": "同一用户可以多次看到同一广告，每次都可能计为一次展示。欧盟委员会所称的数十亿是展示次数，不是独立用户人数或已受骗的人数。"
+            }
+          ]
+        },
+        {
+          "headline": "八家科技公司联署支持加快更换抗量子密码标准",
+          "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文于美国当地12月2日联署，支持美国政府呼吁各机构尽快迁移到美国国家标准与技术研究院发布的抗量子密码标准。联合声明称各公司正在协助机构推进，但没有公布各公司的具体进度或完成期限。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "八家公司联合声明（OpenAI刊载）",
+              "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+            },
+            {
+              "name": "美国国家标准与技术研究院：抗量子密码项目",
+              "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:BuildingsonOldCampus_022.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/BuildingsonOldCampus_022.jpg/960px-BuildingsonOldCampus_022.jpg",
+            "credit": "美国国家标准局旧园区档案照；National Institute of Standards and Technology Digital Collections, Gaithersburg, MD 20899，美国公共领域。"
+          },
+          "glossary": [
+            {
+              "term": "抗量子密码",
+              "type": "term",
+              "explanation": "这类算法在普通计算机上运行，目的是保护数据交换和数字签名，降低未来量子计算对现有公钥密码的威胁。它不是量子通信，也不意味着现有网络已普遍遭到破解。"
+            },
+            {
+              "term": "密码迁移",
+              "type": "term",
+              "explanation": "网站、设备和机构往往同时依赖不同的加密协议、证书和软件版本。采用新标准不仅要更新自身系统，还要让通信双方能够兼容，所以声明发布不等于迁移完成。"
+            }
+          ]
+        },
+        {
+          "headline": "Snowflake扩大微软云合作，将原10亿美元承诺提高至数十亿美元",
+          "summary": "Snowflake于美国当地12月2日宣布，将在约五年内对微软Azure作出数十亿美元的基础设施支出承诺，超过原来的五年10亿美元，但未公开新金额的精确数字。合作还包括把Snowflake的人工智能服务接入微软Foundry，具体功能并非都已开放。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "Snowflake：合作公告",
+              "url": "https://www.snowflake.com/en/news/press-releases/snowflake-expands-microsoft-collaboration/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Microsoft_sign_closeup.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Microsoft_sign_closeup.jpg/960px-Microsoft_sign_closeup.jpg",
+            "credit": "微软雷德蒙德园区入口标牌资料图，Derrick Coetzee 摄，公共领域。"
+          },
+          "glossary": [
+            {
+              "term": "Azure基础设施承诺",
+              "type": "term",
+              "explanation": "Azure是微软的云计算服务，企业可按约定租用服务器、存储和网络。这笔金额是多年采购承诺，不是微软对Snowflake的股权投资，也不是已经支付的金额。"
+            },
+            {
+              "term": "Microsoft Foundry",
+              "type": "term",
+              "explanation": "这是企业用于部署和管理人工智能模型与应用的平台。拟议整合可让企业在同一套工具中连接Snowflake的数据和人工智能功能，但各项功能应以实际开放安排为准。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "尼泊尔宣布8月洪灾中3915名失踪者死亡",
+          "summary": "尼泊尔国家减灾机构12月3日说，8月中尼边境山区洪灾中的3915名失踪者已被依法宣告死亡，其中3292人为尼泊尔人、623人来自19个国家。死亡证明将使家属能够按程序申请赔偿和保险，并办理继承；这是对既有洪灾失踪案件的处理，并非新一轮洪灾。",
+          "importance": "major",
+          "sources": [
+            {
+              "name": "尼泊尔国家减灾机构·名单核定公告",
+              "url": "https://ndrrma.gov.np/np/news/248"
+            },
+            {
+              "name": "美联社·向当局核实的报道",
+              "url": "https://apnews.com/article/nepal-flood-death-toll-43b461cf02617078af31f7058a455a00"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/business/environment/nepal-declares-dead-thousands-missing-since-august-floods-2026-12-03/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Trishuli_River_Dhading.JPG"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Trishuli_River_Dhading.JPG/960px-Trishuli_River_Dhading.JPG",
+            "credit": "尼泊尔达丁段特里舒利河2010年资料照，不是本次洪灾现场；Keshav Dahal，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/），缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "失踪者的死亡证明",
+              "type": "concept",
+              "explanation": "救援结束后，未寻获遗体不等于家属自动取得死亡证明。尼泊尔为这场灾难调整了法律程序，使家属可持证明办理救济、保险及财产继承。"
+            },
+            {
+              "term": "国家减灾管理局",
+              "type": "concept",
+              "explanation": "尼泊尔的国家减灾管理局负责协调全国灾害风险管理及应对。此次失踪名单涉及多地和外国公民，机构汇整尼泊尔各地及外国使团核定的资料。"
+            }
+          ]
+        },
+        {
+          "headline": "瑙鲁通过新公共卫生法，更新沿用百年的制度",
+          "summary": "世界卫生组织12月3日披露，太平洋岛国瑙鲁的议会已于11月30日通过新《公共卫生法》，替代最初于1925年制定的旧法。新法明确从社区风险到全国紧急情况如何逐级响应，也更新传染病管理、健康数据和跨部门协作的规定。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "世界卫生组织西太平洋区域办事处",
+              "url": "https://www.who.int/japan/news/detail/03-12-2026-naoero-parliament-replaces-century-old-public-health-law-strengthening-health-security"
+            },
+            {
+              "name": "世界卫生组织·国际卫生条例",
+              "url": "https://www.who.int/health-topics/international-health-regulations"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Parliament_(15220477037).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Parliament_(15220477037).jpg/960px-Parliament_(15220477037).jpg",
+            "credit": "瑙鲁亚伦议会大楼2012年资料照，非表决现场；Sean Kelleher，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/），缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "国际卫生条例",
+              "type": "concept",
+              "explanation": "这是协调各国预防、监测和应对跨境公共卫生风险的国际规则。瑙鲁的新法为在国内执行这些职责提供了更新后的法律框架。"
+            },
+            {
+              "term": "同一健康",
+              "type": "concept",
+              "explanation": "这种协作方法把人的健康同动物健康、环境联系起来看。瑙鲁新法允许相关部门一起处理跨领域健康风险，而不只靠卫生部门响应。"
+            }
+          ]
+        },
+        {
+          "headline": "瓦伦西亚与雷根斯堡获得欧盟两项城市创新奖",
+          "summary": "欧盟委员会12月3日在法国格勒诺布尔公布2027年欧洲城市创新奖：西班牙瓦伦西亚获欧洲创新之都及100万欧元奖金，德国雷根斯堡获新兴创新城市及50万欧元奖金。评审看重瓦伦西亚让城市空间承接试点、支持社区能源项目，以及雷根斯堡让居民、企业和学界共同参与的做法。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "欧洲创新理事会·获奖公告",
+              "url": "https://eic.ec.europa.eu/news/valencia-and-regensburg-win-european-capital-innovation-awards-2027-2026-12-03_en"
+            },
+            {
+              "name": "欧洲创新理事会·城市案例",
+              "url": "https://eic.ec.europa.eu/eic-prizes/european-capital-innovation-awards/european-capital-innovation-awards-icapital-2027-winners_en"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:L04_261_Valencia,_Fuente_del_Turia.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/L04_261_Valencia,_Fuente_del_Turia.jpg/960px-L04_261_Valencia,_Fuente_del_Turia.jpg",
+            "credit": "西班牙瓦伦西亚图里亚喷泉2024年资料照，非颁奖现场；Falk2（Falk Arnhold），CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/），缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "欧洲城市创新奖",
+              "type": "concept",
+              "explanation": "这是欧盟研究与创新计划框架下的奖项，关注城市如何组织居民、企业和公共部门解决本地问题。创新之都与新兴创新城市分开评选，不是同一组名次。"
+            },
+            {
+              "term": "城市试验空间",
+              "type": "concept",
+              "explanation": "瓦伦西亚获评的做法之一，是在真实城市环境中测试新服务或处理公共问题的新方案。它让城市能在小范围查看效果，再决定是否扩大应用。"
+            }
+          ]
+        },
+        {
+          "headline": "世卫发布可按需求查询的自我照护转盘",
+          "summary": "世界卫生组织12月2日发布自我照护转盘，把既有指南做成可以按健康主题检索的图形工具。用户转动内圈找到相关条目和详细建议；世卫把它定位为帮助理解选项的材料，不是替代就医。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "世界卫生组织·发布说明",
+              "url": "https://www.who.int/tokelau/news/detail-global/02-12-2026-who-releases-self-care-wheel-to-bring-evidence-based-health-guidance-closer-to-people"
+            },
+            {
+              "name": "世界卫生组织·转盘说明及出版页",
+              "url": "https://www.who.int/publications/b/82484"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:WHO_headquarters.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/WHO_headquarters.jpg/960px-WHO_headquarters.jpg",
+            "credit": "世界卫生组织日内瓦总部2007年资料照，不是发布现场；© Yann Forget / Wikimedia Commons，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/），缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "自我照护",
+              "type": "concept",
+              "explanation": "世卫用这个概念指个人、家庭和社区为维护健康所采取的行动，既可以有医务人员支持，也可以不依赖医务人员直接参与。这与脱离医疗体系自行诊断不同。"
+            },
+            {
+              "term": "世卫自我照护指南",
+              "type": "concept",
+              "explanation": "工具所用建议来自世卫2022年修订的自我照护指南。转盘把较长的指南按需要重新组织，方便读者定位相关建议及使用条件。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "世界气象组织：这轮厄尔尼诺为1950年以来最强",
+          "summary": "世界气象组织12月3日说，赤道太平洋关键监测区10月海表温度比常年高3.3℃，本轮厄尔尼诺已是1950年以来最强，预计持续至2027年3月的概率接近100%。组织指出，相关旱涝已损害多地基础设施和供应链，联合国机构已在非洲及中南美洲部分地区启动提前应对计划。",
+          "importance": "major",
+          "sources": [
+            {
+              "name": "世界气象组织发布会原文",
+              "url": "https://wmo.int/secretariat/celeste-saulo/statement-el-nino-forecasts-impacts-and-preparedness"
+            },
+            {
+              "name": "世界气象组织最新通报",
+              "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
+            },
+            {
+              "name": "NASA影像来源",
+              "url": "https://science.nasa.gov/earth/nasa-satellites-observe-historic-2026-el-nino/"
+            }
+          ],
+          "image": {
+            "url": "https://assets.science.nasa.gov/content/dam/science/esd/articles/2026/elnino_2026_ssta_avw_ssha_1010.02200.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+            "credit": "NASA公开资料图：对比2025和2026年同期的三项太平洋观测，不是12月3日最新预报图。"
+          },
+          "glossary": [
+            {
+              "term": "尼诺3.4区",
+              "type": "term",
+              "explanation": "这是横跨赤道中东太平洋的一块固定海域，气象机构用它的海表温度距平来跟踪厄尔尼诺。10月的3.3℃是该区相对常年的差值，不是全球平均温度升高了3.3℃。"
+            },
+            {
+              "term": "季节展望",
+              "type": "concept",
+              "explanation": "季节展望判断未来数月总体更可能偏暖、偏冷、偏湿还是偏干。它不能告诉人们哪一天会有洪水，也不能取代当地短期预警。"
+            }
+          ]
+        },
+        {
+          "headline": "木卫二快船已飞掠地球，借力飞向木星",
+          "summary": "据美联社报道，NASA的木卫二快船于北京时间12月4日飞过距地表约3200公里处，九台科学仪器均已开启演练，但具体观测结果尚未公布。快船计划绕木星多次飞掠木卫二；中国在征集载荷方案的天问四号则计划环绕并着陆木卫四。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "美联社飞掠后报道",
+              "url": "https://apnews.com/article/nasa-europa-clipper-flyby-jupiter-33476f10ab30449e6bba85449be33cf1"
+            },
+            {
+              "name": "NASA喷气推进实验室",
+              "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
+            },
+            {
+              "name": "中国国家航天局天问四号载荷通知",
+              "url": "https://www.cnsa.gov.cn/n6758823/n6758839/c10808380/content.html"
+            },
+            {
+              "name": "NASA舱盖资料",
+              "url": "https://science.nasa.gov/mission/europa-clipper/europa-clipper-vault-plate/"
+            }
+          ],
+          "image": {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2024/05/europa-clipper-vault-plate-lifted.jpg?fit=clip&h=959&w=768",
+            "credit": "NASA/JPL-Caltech，2024年装配资料照，技术员托起木卫二快船防护舱盖。非本次飞掠影像。"
+          },
+          "glossary": [
+            {
+              "term": "引力助推",
+              "type": "term",
+              "explanation": "飞船经过行星附近时，行星引力会使飞船转向。以太阳为参照，这一过程还能改变飞船速度，让它少用推进剂就能进入所需轨道。"
+            },
+            {
+              "term": "紫外观测演练",
+              "type": "concept",
+              "explanation": "NASA原计划用快船和月球勘测轨道器上的两台紫外仪器，从不同位置观测地球外围的稀薄氢气。这样可以演练未来在木星附近的类似观测；开启仪器不等于已获得可分析的数据。"
+            }
+          ]
+        },
+        {
+          "headline": "小行星贝努样本发现含磷有机物，研究指向非生命过程",
+          "summary": "《自然》12月3日发布消息称，研究团队在NASA带回的贝努样本中发现磷酸酯。样本分析与实验表明，这类有机物可能在贝努母体上由水与矿物作用形成，不需要生命参与，也不能据此说贝努曾有生命。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "《自然》论文",
+              "url": "https://www.nature.com/articles/s41586-026-11329-2"
+            },
+            {
+              "name": "《自然》12月3日消息",
+              "url": "https://www.natureasia.com/en/info/press-releases/detail/9493"
+            },
+            {
+              "name": "NASA配图",
+              "url": "https://science.nasa.gov/resource/bennu-mosaic/"
+            }
+          ],
+          "image": {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/b/bennu_dec10.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+            "credit": "NASA/Goddard/亚利桑那大学，2018年奥西里斯-雷克斯探测器拍摄的12张图像拼成的贝努全貌，不是样本显微照片。"
+          },
+          "glossary": [
+            {
+              "term": "磷酸酯",
+              "type": "term",
+              "explanation": "这是磷酸与有机基团结合形成的一类化合物，活细胞中的多种分子也含有这一类化学键。研究关注的是这类化学结构是否能在无生命条件下出现。"
+            },
+            {
+              "term": "贝努母体",
+              "type": "concept",
+              "explanation": "贝努由较大天体破碎后的物质聚集而成，较早的母体环境可在矿物中留下化学痕迹。奥西里斯-雷克斯在贝努表面取样，于2023年把样本带回地球。"
+            }
+          ]
+        },
+        {
+          "headline": "国际象棋世界冠军赛第八局战平，辛达罗夫总分5比3领先",
+          "summary": "12月3日，印度卫冕冠军古克什在瑞士执白与乌兹别克斯坦挑战者辛达罗夫战平。双方以对称的英国式开局起步，辛达罗夫在中心化解了白方的压力，并在八局后保有两分优势。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "国际棋联赛程与赛制",
+              "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-schedule-format-and-prize-fund-confirmed/"
+            },
+            {
+              "name": "《卫报》第八局赛后报道",
+              "url": "https://www.theguardian.com/sport/2026/dec/03/world-chess-championship-2026-game-8-gukesh-sindarov-draw"
+            },
+            {
+              "name": "照片授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_(1).jpg"
+            },
+            {
+              "name": "Lichess第八局直播棋谱",
+              "url": "https://lichess.org/api/broadcast/round/K9grUNXr.pgn"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg",
+            "credit": "辛达罗夫2026年参加国际象棋奥林匹克团体赛时的资料照，并非第八局现场；TheBoburshokh，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "英国式开局",
+              "type": "term",
+              "explanation": "白方第一步把c线兵推进两格，称为英国式开局。黑方也用对应的c线兵推进两格，就形成对称变化，但后续走法很快可以打破这一对称。"
+            },
+            {
+              "term": "冠军赛积分",
+              "type": "concept",
+              "explanation": "慢棋胜一局得一分，和棋双方各得半分。比赛最多下14局，先到7.5分即夺冠；若14局后打成7比7，则加赛。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "坏痞兔第五次登顶Spotify全球年度艺人榜",
+          "summary": "Spotify于12月2日公布2026年度榜单：波多黎各歌手坏痞兔在平台上的年度播放量超过195亿次，第五次成为全球播放量最高的艺人。全球歌曲榜首则是Djo的《End of Beginning》。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Spotify年度全球榜单",
+              "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/"
+            },
+            {
+              "name": "Spotify艺人专题",
+              "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-bad-bunny-global-top-artist/"
+            },
+            {
+              "name": "原图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg/960px-Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg",
+            "credit": "坏痞兔2019年资料照；Glenn Francis，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；原图已裁切，缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "Spotify Wrapped",
+              "type": "term",
+              "explanation": "Spotify每年发布站内收听回顾，同时公布全球排行榜。这些数字只反映该平台的播放，不等于全球各平台的合计，也不等于独立听众人数。"
+            },
+            {
+              "term": "艺人榜与歌曲榜",
+              "type": "term",
+              "explanation": "艺人榜衡量一个艺人在平台上的整体播放表现；歌曲榜按单曲排列。所以整体播放量最高的艺人和最常播放的单曲可以出自不同人。"
+            }
+          ]
+        },
+        {
+          "headline": "新版《傲慢与偏见》上线，奥斯汀原著改编成六集",
+          "summary": "Netflix于12月3日上线新版《傲慢与偏见》。艾玛·科林饰演伊丽莎白·班纳特，杰克·劳登饰演达西先生，奥利维娅·科尔曼饰演班纳特太太。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Netflix上线与剧集资料",
+              "url": "https://www.netflix.com/tudum/articles/pride-and-prejudice-cast-photos-release-date-news?inapp=trueOs"
+            },
+            {
+              "name": "Netflix演员表",
+              "url": "https://www.netflix.com/tudum/articles/dolly-alderton-pride-and-prejudice-cast?inapp=true-65"
+            },
+            {
+              "name": "原图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Olivia_Colman_%282014%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Olivia_Colman_%282014%29.jpg",
+            "credit": "奥利维娅·科尔曼2014年资料照；Ibsan73，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "简·奥斯汀的原著",
+              "type": "term",
+              "explanation": "小说于1813年出版，以班纳特一家及其婚恋生活为线索。女主角伊丽莎白和达西起初彼此误读，各自对对方的判断随后受到挑战。"
+            },
+            {
+              "term": "多莉·奥尔德顿",
+              "type": "term",
+              "explanation": "这位作家和编剧负责本次六集改编，导演是尤洛斯·林。六集版是全新的电视改编，并非旧版重映。"
+            }
+          ]
+        },
+        {
+          "headline": "美国独立精神奖公布提名，梁朝伟参演作品获新设奖",
+          "summary": "主办方当地时间12月2日公布2027年独立精神奖提名，《Your Mother Your Mother Your Mother》以七项领跑。梁朝伟参演的《寂静的朋友》（Silent Friend）获首届罗伯特·雷德福环境视野奖。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Film Independent提名及获奖公告",
+              "url": "https://www.filmindependent.org/press-releases/film-independent-announces-nominees-for-the-2027-spirit-awards/"
+            },
+            {
+              "name": "威尼斯电影节影片资料",
+              "url": "https://www.labiennale.org/en/cinema/2025/venezia-82-competition/silent-friend"
+            },
+            {
+              "name": "上海国际电影节影片及国内发行资料",
+              "url": "https://www.siff.com/content?aid=101260424102425817306537230864389636"
+            },
+            {
+              "name": "原图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Tony_Leung_at_Shanghai_International_Film_Festival_2026_01.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Tony_Leung_at_Shanghai_International_Film_Festival_2026_01.jpg",
+            "credit": "梁朝伟2026年上海国际电影节资料照，非本次颁奖现场；Runawaymo，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "罗伯特·雷德福环境视野奖",
+              "type": "term",
+              "explanation": "这是主办方与雷德福中心合作新增的奖项，表彰探讨环境主题的叙事作品。获奖对象为影片的导演、编剧及制片人，并非表演奖；片方资料将中国公司Rediance列为制作方之一。"
+            },
+            {
+              "term": "独立精神奖",
+              "type": "term",
+              "explanation": "奖项由美国非营利机构Film Independent主办，涵盖独立电影和电视等领域。约翰·赵凭领跑影片入围配角奖；多数奖项将于2027年3月6日颁出。"
+            }
+          ]
+        },
+        {
+          "headline": "迪士尼动画《比莉与魔法的开始》将在日本上映",
+          "summary": "迪士尼日本公布当地首映礼消息，日本配音演员麻生久美子、铃木保奈美和生田斗真等到场。新片《比莉与魔法的开始》（日本片名暂译）定于12月4日在日本院线上映。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "迪士尼日本首映公告",
+              "url": "https://www.disney.co.jp/movie/billie/news/20261202_01"
+            },
+            {
+              "name": "迪士尼英文影片页",
+              "url": "https://movies.disney.com/hexed"
+            },
+            {
+              "name": "日本院线排片",
+              "url": "https://www.unitedcinemas.jp/minatomirai/film.php?movie=14030"
+            },
+            {
+              "name": "原图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Hailee_Steinfeld_by_Gage_Skidmore.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Hailee_Steinfeld_by_Gage_Skidmore.jpg/960px-Hailee_Steinfeld_by_Gage_Skidmore.jpg",
+            "credit": "海莉·斯坦菲尔德2018年圣迭戈动漫展资料照，并非日本首映现场；Gage Skidmore，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "Hexed",
+              "type": "term",
+              "explanation": "这是华特迪士尼动画工作室推出的原创长片。发现自己拥有魔法的少女比莉进入女巫世界，逐渐揭开家族秘密。"
+            },
+            {
+              "term": "原声与本地配音",
+              "type": "term",
+              "explanation": "海莉·斯坦菲尔德为英语版女主角比莉配音，日本上映另有日语配音阵容。12月4日是日本档期，不是影片全球首次上映；美国已于11月25日上映。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "日本集英社推出中国小说日译选集第二卷，收录莫言等十二位作家",
+          "summary": "日本集英社将《家族与生活》（暂译）的纸书和电子版发行日定为12月4日；这一卷收录莫言、郝景芳、毕飞宇、梁鸿、双雪涛等十二位中国作家的作品，从家族往事、夫妻矛盾写到高龄者寻找伴侣。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "集英社官方书系",
+              "url": "https://lp.shueisha.co.jp/cclg/"
+            },
+            {
+              "name": "集英社电子版",
+              "url": "https://ebooks.shueisha.co.jp/detail.php?book=08157023952169000000"
+            }
+          ],
+          "image": {
+            "url": "https://lp.shueisha.co.jp/cclg/images/02_book.png",
+            "credit": "《家族与生活》日文版书封，图源：集英社书系页"
+          },
+          "glossary": [
+            {
+              "term": "中国现代文学画廊",
+              "type": "term",
+              "explanation": "集英社百年纪念书系按五个主题组织，计划收入55篇以1990年代以后为主的中短篇。出版社所说的未入日本单行本，不等于每篇此前都没有日译。"
+            },
+            {
+              "term": "饭塚容",
+              "type": "person",
+              "explanation": "这位日本翻译家参与选编，曾把余华《活着》和高行健《灵山》译成日文。同为选编者的还有研究中国文学的滨田麻矢和作家绵矢莉莎。"
+            }
+          ]
+        },
+        {
+          "headline": "东野圭吾《劫持白银》日文增补版收录创作幕后",
+          "summary": "实业之日本社将《劫持白银》日文增补版的发售日定为12月4日，书中补入东野圭吾谈创作缘起的文字。这是以滑雪场为舞台的旧作增补，并非一部新小说或中文版。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "实业之日本社增补版",
+              "url": "https://www.j-n.co.jp/books/978-4-408-56047-2/"
+            },
+            {
+              "name": "出版社回顾",
+              "url": "https://www.j-n.co.jp/news/752/"
+            },
+            {
+              "name": "三采文化繁体版书目",
+              "url": "https://www.suncolor.com.tw/BookPage.aspx?bokno=104010101069"
+            }
+          ],
+          "image": {
+            "url": "https://www.j-n.co.jp/wp/wp-content/uploads/2026/09/978-4-408-56047-2.jpg",
+            "credit": "《劫持白银》日文增补版书封，图源：实业之日本社"
+          },
+          "glossary": [
+            {
+              "term": "《劫持白银》",
+              "type": "term",
+              "explanation": "原作于2010年以文库本形式推出，帮助实业之日本社创立同名文库系列。出版社后来也推出过单行本和改编漫画。"
+            },
+            {
+              "term": "日本文库本",
+              "type": "concept",
+              "explanation": "文库本通常采用便于随身携带的小开本，常用来再版作品，也可以直接首发小说。本次增补版仍为A6文库本，增收创作背景资料。"
+            }
+          ]
+        },
+        {
+          "headline": "大前粟生出版日记体小说，想象战争如何进入日常",
+          "summary": "河出书房新社12月3日出版《有一天，我能告诉你我做过什么吗？》（暂译），以虚构日记写一位被征召的作家如何在生活被战争打断后继续写作。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "河出书房新社书目",
+              "url": "https://www.kawade.co.jp/sp/isbn/9784309033013/"
+            },
+            {
+              "name": "出版社试读",
+              "url": "https://web.kawade.co.jp/tameshiyomi/252571/"
+            }
+          ],
+          "image": {
+            "url": "https://www.kawade.co.jp/img/cover_l/9784309033013.jpg",
+            "credit": "小说日文书封，图源：河出书房新社"
+          },
+          "glossary": [
+            {
+              "term": "大前粟生",
+              "type": "person",
+              "explanation": "大前粟生1992年生于日本兵库县，写过《和毛绒玩具说话的人很温柔》（暂译）。这部较早的作品曾被改编成电影。"
+            },
+            {
+              "term": "日记体小说",
+              "type": "concept",
+              "explanation": "日记体用人物当时写下的记录推进故事，叙述者通常不知道后来会发生什么。同一生活细节在前后日记中变了意义，也可以让读者察觉环境变化。"
+            }
+          ]
+        },
+        {
+          "headline": "托卡尔丘克《太古和其他的时间》在美国推出新版",
+          "summary": "美国出版社河岸图书12月1日推出《太古和其他的时间》的精装、电子书和有声书，沿用安东尼娅·劳埃德-琼斯的英译。这部小说写一个虚构波兰村庄中三代人的生活，不是作者新近创作的小说。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "企鹅兰登书屋书目",
+              "url": "https://www.penguinrandomhouse.com/books/743098/primeval-and-other-times-by-olga-tokarczuk-translated-by-antonia-lloyd-jones/"
+            },
+            {
+              "name": "诺贝尔奖书目",
+              "url": "https://www.nobelprize.org/uploads/2019/10/biobibliography-literatureprize2018-swedish.pdf"
+            }
+          ],
+          "image": {
+            "url": "https://images2.penguinrandomhouse.com/cover/9780593717271",
+            "credit": "美国新版精装书封，图源：企鹅兰登书屋"
+          },
+          "glossary": [
+            {
+              "term": "奥尔加·托卡尔丘克",
+              "type": "person",
+              "explanation": "托卡尔丘克是波兰作家，获2018年诺贝尔文学奖。《太古和其他的时间》的波兰语原作出版于1996年。"
+            },
+            {
+              "term": "安东尼娅·劳埃德-琼斯",
+              "type": "person",
+              "explanation": "她是将波兰语文学译成英语的译者，这部小说的英译最早于2010年出版。本次美国版采用同一译本，而非重新翻译。"
+            }
+          ]
+        },
+        {
+          "headline": "阿根廷作家利西特拉在瓜达拉哈拉领取索尔·胡安娜文学奖",
+          "summary": "何塞菲娜·利西特拉12月2日在瓜达拉哈拉国际书展凭《裂痕》（暂译）领奖，评委一致选中这部写家庭隔阂和记忆的作品。得主11月已经公布，这次她在现场谈到阅读怎样让人暂停喧嚣、保持专注。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展颁奖回顾",
+              "url": "https://www.fil.com.mx/prensa/boletin.asp?id=3429&ids="
+            },
+            {
+              "name": "出版社书目及试读",
+              "url": "https://www.planetadelibros.com.ar/libro-crac/415933"
+            }
+          ],
+          "image": {
+            "url": "https://pdlibrosarg.cdnstatics2.com/usuaris/libros/thumbs/290d2757-8a9c-4261-8768-429531657065/d_295_510/portada_crac_josefina-licitra_202505142016.webp",
+            "credit": "阿根廷版《裂痕》书封，图源：Seix Barral／Planeta"
+          },
+          "glossary": [
+            {
+              "term": "索尔·胡安娜文学奖",
+              "type": "award",
+              "explanation": "这个奖由瓜达拉哈拉书展颁发，表彰西班牙语女性作家的小说。奖名来自墨西哥殖民时期的诗人、学者索尔·胡安娜·伊内斯·德拉克鲁斯。"
+            },
+            {
+              "term": "《裂痕》",
+              "type": "term",
+              "explanation": "利西特拉从一篇写父亲的文章出发，试图拼起相隔多年的人生和家族记忆。阿根廷出版社在2025年推出该书，现提供西班牙语试读。"
+            }
+          ]
+        },
+        {
+          "headline": "西班牙作家乌克莱斯在墨西哥谈《空屋半岛》的多次改写",
+          "summary": "西班牙作家戴维·乌克莱斯12月1日在瓜达拉哈拉书展与贝尼托·泰博对谈。他说自己19岁动笔写《空屋半岛》（暂译），21岁投稿未果，后来反复改写，最终用带有魔幻色彩的小说写西班牙内战。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展",
+              "url": "https://fil.com.mx/prensa/boletin.asp?id=3422&ids=1"
+            },
+            {
+              "name": "肖像与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:David_Ucl%C3%A9s_en_la_Feria_del_Libro_de_Madrid_de_2026.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/David_Ucl%C3%A9s_en_la_Feria_del_Libro_de_Madrid_de_2026.jpg",
+            "credit": "乌克莱斯在2026年马德里书展，非此次墨西哥活动；MaGrc，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "戴维·乌克莱斯",
+              "type": "person",
+              "explanation": "乌克莱斯是西班牙小说家，也从事音乐和翻译。他凭另一部小说《灯火熄灭之城》（暂译）获2026年纳达尔奖，并不是这次对谈才获奖。"
+            },
+            {
+              "term": "《空屋半岛》",
+              "type": "term",
+              "explanation": "这部小说2024年出版。作者在书展解释为什么在史实之外加入不可能发生的场景，希望它们让读者记住小说所写的人和经历。"
+            }
+          ]
+        },
+        {
+          "headline": "《暗影使徒》获起点国际年度之书，六部中国网文入藏大英图书馆",
+          "summary": "起点国际12月1日在伦敦举行颁奖，Guiltythree凭奇幻小说《暗影使徒》获年度之书。阅文集团12月2日公布结果，并称另有六部旗下中国网文新增入藏大英图书馆。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "阅文集团发布稿",
+              "url": "https://www.globenewswire.com/news-release/2026/12/02/3413814/0/en/webnovel-spirity-awards-2026-honors-global-writers-at-the-british-library.html"
+            },
+            {
+              "name": "英中贸易协会活动日期",
+              "url": "https://www.cbbc.org/events/partner-event-china-literature-yuewenjituan-webnovel-spirity-awards-ceremony-2026"
+            }
+          ],
+          "image": {
+            "url": "https://ml.globenewswire.com/Resource/Download/5f0e91bb-e77f-43f7-bc7d-48a04904121e/1.jpg",
+            "credit": "起点国际颁奖发布稿配图，图源：阅文集团／GlobeNewswire"
+          },
+          "glossary": [
+            {
+              "term": "起点国际",
+              "type": "org",
+              "explanation": "起点国际是阅文集团面向海外市场的网络文学平台。年度之书是这个平台赛事的奖项，不是由大英图书馆组建评审并单独授予的奖项。"
+            },
+            {
+              "term": "大英图书馆馆藏",
+              "type": "concept",
+              "explanation": "阅文称此次新增六部作品后，已有44部旗下作品进入该馆馆藏。主办方在图书馆场地举办颁奖，与图书馆收录书目是不同的事。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "奥利维娅·科尔曼2022年出席伦敦电影节。她在新版《傲慢与偏见》中饰演班纳特太太。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Olivia_Colman_2022_%28cropped_2%29.jpg",
+            "credit": "Raph_PH，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）；原图已裁切"
+          },
+          "source": {
+            "name": "原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Olivia_Colman_2022_%28cropped_2%29.jpg"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "导演艾娃·杜韦内2026年10月在蒙特克莱尔电影节的肖像。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Ava_DuVernay_Portrait_2026.jpg/960px-Ava_DuVernay_Portrait_2026.jpg",
+            "credit": "Montclair Film，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）；原图已裁切，缩小展示"
+          },
+          "source": {
+            "name": "原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Ava_DuVernay_Portrait_2026.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "一只小熊猫，红褐色皮毛和脸上的浅色斑纹十分醒目。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/The_Red_Panda.jpg/960px-The_Red_Panda.jpg",
+            "credit": "Anik Banerjee，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；缩小展示"
+          },
+          "source": {
+            "name": "原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:The_Red_Panda.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "英国布里斯托尔动物园的一只蓝色箭毒蛙，蓝色皮肤上散布黑斑。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Blue.poison.dart.frog.arp.jpg",
+            "credit": "Arpingstone，公版"
+          },
+          "source": {
+            "name": "原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Blue.poison.dart.frog.arp.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "泰国曼谷·帕胡拉特布市",
+        "paragraphs": [
+          "曼谷老城区的帕胡拉特也叫“小印度”。按泰国旅游局的介绍，这里有旁遮普裔和锡克社群，也是经营逾百年的商业区。沿街的店铺不是只卖给游客的纪念品店：有人来买裁衣用的布料和针线，也有人挑成衣。同一条街上，泰式服装和印度纱丽都能买到。",
+          "从布市走到附近的老暹罗商场，可以继续逛泰丝服装店；商场中庭还有传统甜点摊。布料商、裁衣用品店、成衣店和点心摊挨得近，买衣服不必只逛一个地方。锡克庙也在这个街区，进去要脱鞋、穿着得体；泰国旅游局的访客指南提醒，女性需戴头巾。",
+          "泰服也分场合。诗丽吉王后纺织博物馆收藏的一套 Ruean Ton，圆领上衣前有五粒扣，袖长到小臂，下面配筒裙。这是八种女式王家制定泰服中最不正式的一种；泰服也会在婚礼和宗教活动中穿着，但不能据此说曼谷人平日都穿。",
+          "12月2日，泰服的制作知识、手艺及穿着习俗在厦门列入联合国教科文组织人类非遗代表作名录。曼谷市政厅前当天有人穿泰服聚会，那是为入选安排的庆祝活动。平日想看这身衣服如何走出博物馆，布市里卖的布、针线与一件件成衣，是另一种线索。"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Siam_traditional_clothes.jpg/1280px-Siam_traditional_clothes.jpg",
+            "caption": "曼谷国家博物馆展出的泰国传统服装，2018年2月4日资料照，非市政厅庆祝现场。",
+            "credit": "Z3144228，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；https://commons.wikimedia.org/wiki/File:Siam_traditional_clothes.jpg；缩小展示"
+          }
+        ]
+      }
+    }
+  ]
+}
