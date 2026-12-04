@@ -1,0 +1,1359 @@
+{
+  "date": "2026-12-05",
+  "title": "2026年12月5日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "从太平洋伸向南加州的水汽带",
+        "interpretation": "NASA地球观测站12月4日发布一段资料动画，追踪11月底至12月初东太平洋和北美西部上空的水汽。图中的绿色代表水汽含量较高的区域。这是动画的预览画面，并非用相机拍下的云图。\n\n颜色所显示的是整根空气柱里的水汽：如果把这些水汽全部凝结成液态水，会有多少水。它不是地面雨量，不能把最绿的一处直接读成下雨最多的一处。\n\nNASA把这次水汽输送与12月1日袭击南加州的强风暴联系起来。风暴在异常温暖的近岸海面上增强，雨不只落在海岸，也到达内陆山地与沙漠。沿着图里的水汽带看，可以理解一次沿岸风暴为何会影响离海较远的地方。",
+        "image": {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1024&h=682&fit=clip",
+          "credit": "NASA地球观测站／Lauren Dauphin，使用NASA戈达德全球建模与同化办公室GEOS资料，动画预览图。"
+        },
+        "sources": [
+          {
+            "name": "NASA地球观测站：南加州风暴与水汽动画",
+            "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "印尼巴布亚多地骚乱，逾1.1万人离家避难",
+          "summary": "印度尼西亚国家警察12月4日通报，巴布亚多地骚乱已造成严重伤亡，超过1.1万名居民被迫离家避难。警方说，瓦梅纳的避难人数最多，并将协助遇难者家属把遗体运回家乡。",
+          "importance": "major",
+          "sources": [
+            {
+              "name": "印度尼西亚国家警察：巴布亚局势通报",
+              "url": "https://mediahub.polri.go.id/in/polda/jawa-timur/image/detail/626187-polri-sampaikan-perkembangan-penanganan-situasi-kamtibmas-di-papua-dan-kendari"
+            },
+            {
+              "name": "印尼国家通讯社：撤离和家属援助",
+              "url": "https://en.antaranews.com/news/447423/govt-to-help-repatriate-papua-unrest-victims-as-death-toll-hits-62"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Wamena,_Papua,_Indonesia_2019_07.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Wamena%2C_Papua%2C_Indonesia_2019_07.jpg",
+            "credit": "印度尼西亚巴布亚地区瓦梅纳2019年街景资料照，非骚乱现场；Spasimir Pilev／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "印度尼西亚巴布亚地区",
+              "type": "term",
+              "explanation": "这个地理称呼涵盖印度尼西亚位于新几内亚岛西部及邻近岛屿的多个省，并不等同于其中的巴布亚省。警方通报的避难人数涵盖多个地方，而不是一座城市的数据。"
+            },
+            {
+              "term": "瓦梅纳",
+              "type": "term",
+              "explanation": "瓦梅纳位于巴布亚内陆的巴列姆山谷，现属高地巴布亚省。按警方通报，超过八千名避难者是在瓦梅纳一带登记，约占此次总数的四分之三。"
+            }
+          ]
+        },
+        {
+          "headline": "埃塞俄比亚通过修宪，总统与总理职权将合并",
+          "summary": "埃塞俄比亚联邦议会两院12月3日批准宪法修正案，合并总统与总理职权，新设副总统，总统仍由议会下院选出并对议会负责。过渡条款安排现任总理阿比·艾哈迈德于2027年4月9日宣誓就任总统，他目前尚未就任。",
+          "importance": "major",
+          "sources": [
+            {
+              "name": "埃塞俄比亚广播公司：宪法修正案条款",
+              "url": "https://www.ebc.et/English/Home/NewsDetails?NewsId=10189"
+            },
+            {
+              "name": "埃塞俄比亚通讯社：两院批准修宪",
+              "url": "https://www.ena.et/web/eng/w/eng_10027663"
+            },
+            {
+              "name": "美联社：新制度与过渡安排",
+              "url": "https://apnews.com/article/3f1f75dae38fff0c193bc52cfc4c1741"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Ethiopian_Parliament.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ethiopian_Parliament.jpg",
+            "credit": "埃塞俄比亚联邦议会人民代表院资料照，非这次修宪会议；美国之音／维基共享资源，公有领域"
+          },
+          "glossary": [
+            {
+              "term": "由议会选出的行政总统",
+              "type": "concept",
+              "explanation": "修宪后，总统同时担任国家元首和政府首脑，但不单设总统直选。议会下院从本院议员中选出总统，也可以通过不信任投票将其免职。"
+            },
+            {
+              "term": "总统任期上限",
+              "type": "concept",
+              "explanation": "新制将总统任期与议会六年任期衔接，同一人最多可当选两届，是否连任不影响计算。若只完成一届的部分任期，超过三年的也计为完整一届。"
+            }
+          ]
+        },
+        {
+          "headline": "委内瑞拉反对派前总统候选人冈萨雷斯结束流亡回国",
+          "summary": "当地12月3日，委内瑞拉反对派前总统候选人埃德蒙多·冈萨雷斯从西班牙飞抵加拉加斯附近，在流亡两年多后回国。反对派领袖玛丽亚·科里娜·马查多到场迎接，但冈萨雷斯返国并不意味着他已经就任总统。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美联社：冈萨雷斯抵达机场",
+              "url": "https://apnews.com/article/37d39d9db59fbf1b3a1e598006a8eaf6"
+            },
+            {
+              "name": "埃菲社：当地抵达与反对派回应",
+              "url": "https://efe.com/mundo/2026-12-04/edmundo-gonzalez-regresa-venezuela-exilio/"
+            },
+            {
+              "name": "卡特中心：2024年选举最终评估",
+              "url": "https://www.cartercenter.org/stories/center-finds-democracy-thwarted-in-venezuela/"
+            },
+            {
+              "name": "欧洲议会：萨哈罗夫奖",
+              "url": "https://www.europarl.europa.eu/news/en/press-room/20241212IPR25959/premio-sacharov-pe-onora-edmundo-gonzalez-urrutia-e-maria-corina-machado"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Edmundo_Gonzalez_2024.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Edmundo_Gonzalez_2024.jpg",
+            "credit": "冈萨雷斯在欧洲议会的2024年资料照，非回国现场；CC-BY-4.0: © European Union 2024 – Source: EP，Pietro Naj-Oleari（https://creativecommons.org/licenses/by/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "委内瑞拉2024年总统选举",
+              "type": "term",
+              "explanation": "委内瑞拉选举当局宣布时任总统马杜罗获胜，却未公布逐投票站结果。受邀观察选举的卡特中心认为官方结果无法独立核验，反对派公布的计票单则显示冈萨雷斯领先。"
+            },
+            {
+              "term": "萨哈罗夫思想自由奖",
+              "type": "award",
+              "explanation": "这是欧洲议会颁发的人权与思想自由奖。冈萨雷斯和马查多共同获得2024年度奖项，颁奖典礼在法国斯特拉斯堡举行。"
+            }
+          ]
+        },
+        {
+          "headline": "瑞典四党联合政府正式上任，克里斯特松连任首相",
+          "summary": "瑞典王室确认，由乌尔夫·克里斯特松领导的新政府于12月4日正式上任，首相之外另有24名大臣。新内阁由温和党、基督教民主党、自由党及中间党组成，四党在议会未过半，仍需瑞典民主党从内阁之外提供支持。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "瑞典王室：政府完成交接",
+              "url": "https://www.kungahuset.se/arkiv/nyheter/2026-12-04-ny-regering-tilltradd-i-konselj"
+            },
+            {
+              "name": "瑞典政府：内阁名单",
+              "url": "https://www.government.se/press-releases/2026/12/261204-swedens-new-government/"
+            },
+            {
+              "name": "路透社：四党内阁及议会支持",
+              "url": "https://www.reuters.com/world/europe/swedish-parliament-expected-approve-centre-rights-kristersson-new-prime-minister-2026-11-30/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Ulf_Kristersson_Gothenburg_2026-08-07_01.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ulf_Kristersson_Gothenburg_2026-08-07_01.jpg",
+            "credit": "瑞典首相克里斯特松2026年8月在哥德堡的资料照，非新内阁就任现场；Axadem／维基共享资源，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "少数派联合政府",
+              "type": "concept",
+              "explanation": "联合执政的几个党派在议会席位合计不足半数。它们可以在获外部党派支持或容许下组阁，但通过预算或有争议的法案仍要争取票数。"
+            },
+            {
+              "term": "瑞典换届国务会议",
+              "type": "term",
+              "explanation": "议会先表决议长提出的首相人选，新首相再公布内阁。正式交接由国王在王宫主持的国务会议确认，但不是由国王选择由哪一党执政。"
+            }
+          ]
+        },
+        {
+          "headline": "菲律宾副总统莎拉·杜特尔特首次在弹劾审理中作证",
+          "summary": "12月4日，菲律宾副总统莎拉·杜特尔特在参议院首次出庭作证，回应关于财产来源无法解释的指控。众议院起初提出的四项弹劾指控已撤回三项，剩余指控尚未裁决。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "菲律宾众议院：控方关于作证的通报",
+              "url": "https://congress.gov.ph/index.php/media/press-releases/10411"
+            },
+            {
+              "name": "美联社：弹劾庭作证",
+              "url": "https://apnews.com/article/c19adad257734889cc8156b7ec264757"
+            },
+            {
+              "name": "路透社：莎拉·杜特尔特出庭",
+              "url": "https://interaksyon.philstar.com/politics-issues/2026/12/04/322971/vp-sara-takes-the-stand-in-politicized-impeachment-trial/"
+            },
+            {
+              "name": "配图及出处",
+              "url": "https://commons.wikimedia.org/wiki/File:Vice_President_Sara_Duterte%27s_oath_at_Senate.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Vice_President_Sara_Duterte%27s_oath_at_Senate.jpg",
+            "credit": "莎拉·杜特尔特12月4日在菲律宾参议院宣誓作证；Wendell D. Alinea／菲律宾参议院社交媒体部门，菲律宾公有领域"
+          },
+          "glossary": [
+            {
+              "term": "菲律宾弹劾程序",
+              "type": "concept",
+              "explanation": "众议院负责提出和推进弹劾指控，参议院则作为弹劾法庭审理。弹劾审理针对公职资格，并不是在普通刑事法庭定罪。"
+            },
+            {
+              "term": "资产申报与财产来源",
+              "type": "concept",
+              "explanation": "本案尚在审理的争点之一是申报财产及家庭商业收益能否解释其资产变化。接受质询与法律上认定资产来源不明是两件事。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "人工智能概念股领跌，纳斯达克综合指数收跌2.4%",
+          "summary": "美国当地12月4日收盘，纳斯达克综合指数跌2.4%，标普500跌1.5%，道琼斯工业平均指数跌0.8%。英伟达跌7.8%、博通跌7.9%、超威半导体跌8.0%，即使标普500里上涨的股票较多，大型科技股跌势仍压低了指数。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美联社：美国股市收盘及科技股表现",
+              "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"
+            },
+            {
+              "name": "上海证券交易所：重点指数收盘数据",
+              "url": "https://www.sse.com.cn/market/sseindex/overview/?eqid=bc155b3c0000af7400000004642e80ed"
+            },
+            {
+              "name": "第一财经：12月4日A股收盘涨跌",
+              "url": "https://finance.eastmoney.com/a/202612043947642833.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/NASDAQ_stock_market_display.jpg/960px-NASDAQ_stock_market_display.jpg",
+            "credit": "纽约时代广场纳斯达克行情屏资料图，非当日行情；bfishadow / Wikimedia Commons，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "市值加权指数",
+              "type": "concept",
+              "explanation": "市值越大的成分股通常对这种指数的变动影响越大。即使上涨的成分股数量占多数，少数高权重公司大跌也可能让指数整体下行。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "按当地12月4日各自收盘价对前一交易日比较，上证综指跌1.24%至3618.69点，美股标普500跌约1.5%。成分和行业构成不同，且A股先收盘，不能把两者同日下跌直接视为同一事件的反应。"
+            }
+          ]
+        },
+        {
+          "headline": "美国11月非农岗位减少6000个，前两月合计下修7.8万个",
+          "summary": "美国劳工统计局12月4日公布，11月经季节调整的非农就业岗位减少6000个，失业率为4.0%，10月为4.1%。9月和10月新增岗位合计较此前估算少7.8万个，其中10月修订为增加14.4万个。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美国劳工统计局：11月就业报告",
+              "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+            },
+            {
+              "name": "国家统计局：10月国民经济运行情况",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg/960px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg",
+            "credit": "华盛顿美国劳工部大楼资料图；Shawn T. Moore / 美国劳工部，公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "非农就业与失业率",
+              "type": "concept",
+              "explanation": "美国非农就业来自机构调查，统计受薪岗位；一个人兼任两份工作可能计为两个岗位。失业率来自独立的家庭调查，以失业人数除以劳动力人数，因此两项数据不一定同向。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "对照同为2026年10月的调查失业率：中国全国城镇为5.1%，美国经季节调整的全国失业率为4.1%。两者相差1.0个百分点，但地域范围和季节调整口径不同，不宜把差距直接解释为就业强弱。"
+            }
+          ]
+        },
+        {
+          "headline": "印度央行加息50个基点，政策利率升至6.00%",
+          "summary": "印度储备银行12月4日将政策回购利率从5.50%上调至6.00%，立即生效。央行指出，印度10月消费者价格同比上涨6.1%，首次在两年来超过6%的容忍上限。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "印度储备银行：货币政策决议",
+              "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+            },
+            {
+              "name": "印度储备银行：利率立即生效通知",
+              "url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=13775&Mode=0&fn=2752"
+            },
+            {
+              "name": "国家统计局：中国10月CPI",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965795.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Reserve_Bank_of_India%2C_Mumbai_HQ_in_September_2024.jpg/960px-Reserve_Bank_of_India%2C_Mumbai_HQ_in_September_2024.jpg",
+            "credit": "印度储备银行孟买总部资料图；DesiBoy101 / Wikimedia Commons，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "政策回购利率",
+              "type": "term",
+              "explanation": "这一利率是印度央行通过回购操作向金融机构提供短期资金时的重要基准。50个基点就是0.50个百分点，本次上调不等于每笔存贷款利率同步上调相同幅度。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "按两国各自居民消费价格指数比较，2026年10月印度同比上涨6.1%，中国同比上涨0.7%，相差5.4个百分点。两国消费篮子不同，印度央行特别提到谷物和豆类等食品价格上升，不能直接把印度的加息逻辑套到中国。"
+            }
+          ]
+        },
+        {
+          "headline": "美国对部分进口多晶硅及光伏产品启用最低价关税",
+          "summary": "美国海关与边境保护局的执行指引确认，12月4日起，部分进口多晶硅、硅锭硅片、太阳能电池和组件适用按最低进口价计算的附加税。部分衍生品另适用从价附加税，适用税率和待遇随原产地及税号而异。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美国海关与边境保护局执行指引",
+              "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434f9d4"
+            },
+            {
+              "name": "美国总统公告与各产品最低进口价",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/08/adjusting-imports-of-polysilicon-and-its-derivatives-into-the-united-states/"
+            },
+            {
+              "name": "中国国家统计局2025年统计公报",
+              "url": "https://www.stats.gov.cn/zwfwck/sjfb/202602/t20260228_1962662.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Solar_panels_in_the_desert.jpg/960px-Solar_panels_in_the_desert.jpg",
+            "credit": "美国科罗拉多州梅萨维德光伏阵列资料图（2013年），Dennis Schroeder／NREL，美国公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "最低进口价",
+              "type": "concept",
+              "explanation": "它是计税基准，不是发电站向电网出售电力的价格。美国公布的基准中，进口多晶硅按每公斤21美元计算，太阳能组件按每瓦0.38美元计算。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "国家统计局公报显示，中国2025年规模以上工业的太阳能电池产量按容量计约832.7吉瓦，反映的是生产而非对美出口。美国的新规按入境货物税号、原产地和申报价格执行，不能用中国总产量推算被影响的出口量或价格。"
+            }
+          ]
+        },
+        {
+          "headline": "越南11月货物贸易额同比增63.1%，对华进口占前11个月进口约42%",
+          "summary": "越南国家统计机构公布，11月货物进出口总额1264亿美元，同比增63.1%，当月顺差42.4亿美元。1至11月累计仍逆差78.1亿美元，中国是越南最大的货物进口来源。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "越南国家统计机构：11月社会经济月报",
+              "url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/"
+            },
+            {
+              "name": "国家统计局：中国10月国民经济运行情况",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Container_Ship_at_the_Hai_Phong_International_Container_Terminal_01.jpg/960px-Container_Ship_at_the_Hai_Phong_International_Container_Terminal_01.jpg",
+            "credit": "越南海防国际集装箱码头资料图；Nathan.cima / Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "货物贸易顺差",
+              "type": "concept",
+              "explanation": "出口货值减去进口货值为正，就是货物贸易顺差，服务贸易不在这项计算内。越南已连续三个月录得货物顺差，但尚未扭转前11个月累计逆差。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "越南按美元统计的2026年1至11月货物进口为5724.9亿美元，其中来自中国的为2400.5亿美元，约占42%。这是越方进口口径；中国国家统计局当期公报给的是截至10月的全国货物贸易，不宜拿来直接核算11月双边差额。"
+            }
+          ]
+        },
+        {
+          "headline": "经合组织将2026年全球经济增长预测上调至3.2%",
+          "summary": "经合组织12月4日将2026年全球实际国内生产总值增速预测从9月的2.9%上调至3.2%，并预计2027年和2028年均增长3.3%。报告认为人工智能投资支撑了经济，但能源成本和融资压力仍带来下行风险。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "经合组织：12月经济展望",
+              "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"
+            },
+            {
+              "name": "经合组织：9月中期经济展望",
+              "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-interim-report-september-2026_f751d02b-en.html"
+            },
+            {
+              "name": "经合组织：中国章节",
+              "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/china_a4b3320c.html"
+            },
+            {
+              "name": "国家统计局：中国前三季度GDP初步核算",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261020_1965658.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ch%C3%A2teau_de_la_Muette%2C_Paris_19_March_2019_001.jpg/960px-Ch%C3%A2teau_de_la_Muette%2C_Paris_19_March_2019_001.jpg",
+            "credit": "巴黎经合组织总部穆埃特堡资料图；MySociety / Wikimedia Commons，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "实际GDP增速",
+              "type": "concept",
+              "explanation": "实际国内生产总值剔除价格变化，反映产出规模的增长或收缩。这里的全年增速是经合组织根据现有数据和假设作的预测，不是统计机构已经确认的全年实绩。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "经合组织同一版报告预计2026年中国实际GDP增长4.6%，比全球预测值高1.4个百分点，2027年中国预测为4.3%。中国国家统计局初步核算的前三季度实际增长同为4.6%，但那是已公布的前三季度数据，不是全年预测。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "英伟达确认延迟提交季报，并披露财报内控存在重大缺陷",
+          "summary": "英伟达12月4日向美国证券交易委员会提交延期通知，称董事会主导的调查发现财务报告内部控制存在重大缺陷，未能按期提交截至10月25日的季度报告。公司说部分以往的内控有效性结论不能再依赖，但这些缺陷没有导致已经发布的历史财务报表出现错报。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "英伟达提交的Form 12b-25原件",
+              "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf"
+            },
+            {
+              "name": "英伟达投资者关系：11月17日已发业绩摘要",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg",
+            "credit": "英伟达圣克拉拉总部资料图（2018年），Coolcaesar，Jacek Halicki后期修订／Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "10-Q季度报告",
+              "type": "term",
+              "explanation": "10-Q是美国上市公司按季度提交给监管机构的正式报告，含财务报表、经营分析和风险等披露。英伟达此前已发布这一季度的业绩新闻稿；这次延期的是正式季度报告。"
+            },
+            {
+              "term": "财务报告内部控制重大缺陷",
+              "type": "concept",
+              "explanation": "这是指公司有合理可能无法及时防止或发现重大的财务报表错报。英伟达称有些应报告的潜在利益冲突未在内部及时传达，这并不等于监管机构已作出违规裁决。"
+            }
+          ]
+        },
+        {
+          "headline": "SK海力士子公司不再推进美国纽约州闪存厂选址",
+          "summary": "纽约州州长办公室12月4日向路透社确认，SK海力士旗下Solidigm不再推进纽约州建厂，Solidigm表示仍在全球评估选址。路透社此前报道，这一方案以获得把美国设备运往大连厂的许可为条件；叫停纽约州方案并不等于大连扩产获批。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "路透社：纽约州州长办公室与Solidigm回应",
+              "url": "https://uk.marketscreener.com/index.php/news/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-ce7851d2da8ef323"
+            },
+            {
+              "name": "Solidigm：母公司收购与大连厂资料",
+              "url": "https://news.solidigm.com/en-WW/212943-sk-hynix-completes-the-first-phase-of-intel-nand-and-ssd-business-acquisition/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Intel_SSD_330_Series_NAND_flash_PCB.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Intel_SSD_330_Series_NAND_flash_PCB.jpg/960px-Intel_SSD_330_Series_NAND_flash_PCB.jpg",
+            "credit": "英特尔旧款固态硬盘电路板资料图，非拟建工厂产品。Phiarc / Wikimedia Commons，CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "Solidigm",
+              "type": "org",
+              "explanation": "Solidigm是韩国SK海力士收购英特尔闪存与固态硬盘业务后设立的美国子公司。交易也涉及英特尔位于中国大连的闪存工厂资产，因此这次美国选址和大连设备许可牵涉同一集团在两地的投资安排。"
+            },
+            {
+              "term": "NAND闪存",
+              "type": "term",
+              "explanation": "NAND是一种断电后仍能保留数据的半导体存储器，常见于手机和固态硬盘。它主要承担数据存储，不同于处理器在运行程序时用来高速读写的内存。"
+            }
+          ]
+        },
+        {
+          "headline": "MiniMax发布M4，披露对华为与平头哥芯片的适配",
+          "summary": "MiniMax于12月4日推出M4，可通过其编程工具及应用接口使用。公司披露模型适配华为昇腾950DT和平头哥真武M890，并给出自家测试；这些成绩不是在统一条件下对各家硬件的普遍排名。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "MiniMax：M4发布与部署说明",
+              "url": "https://www.minimax.io/blog/m4"
+            },
+            {
+              "name": "MiniMax：投资者关系公告列表",
+              "url": "https://ir.minimax.io/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:HuaweiShenzhen3.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/HuaweiShenzhen3.jpg/960px-HuaweiShenzhen3.jpg",
+            "credit": "深圳华为办公楼资料图，非M4机房。Raysonho @ Open Grid Scheduler / Grid Engine，Wikimedia Commons，CC0 1.0。"
+          },
+          "glossary": [
+            {
+              "term": "高带宽存储器（HBM）",
+              "type": "term",
+              "explanation": "HBM是给计算芯片提供快速数据读写的一类堆叠内存。长文档问答等任务会占用较多内存，MiniMax称M4尽量把暂时用不到的运算缓存放到固态硬盘上，以减少对HBM容量的依赖。"
+            },
+            {
+              "term": "混合专家模型",
+              "type": "concept",
+              "explanation": "这类模型由多个可分别调用的计算模块组成，每处理一个词元只启用其中一部分。M4公布的总参数约2.74万亿，而处理每个词元时激活约660亿参数，两者不等于同一个计算量指标。"
+            }
+          ]
+        },
+        {
+          "headline": "谷歌试推Pillowfort，可在浏览器里边试玩边修改游戏",
+          "summary": "谷歌实验室12月3日推出Pillowfort，可从草图或描述生成能在浏览器试玩的二维和三维游戏，暂停后可圈出想改的位置并导出项目文件。它先在美国、日本、印度等七国向年满18岁的用户推出，其余地区开放候补登记。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "谷歌：Pillowfort发布公告",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+            },
+            {
+              "name": "谷歌实验室：试玩示例和地区说明",
+              "url": "https://labs.google.com/pillowfort/about"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Google-headquarters.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Google-headquarters.jpg",
+            "credit": "加州谷歌总部资料图，非Pillowfort界面。Steven Arnold / Wikimedia Commons，CC BY 3.0。"
+          },
+          "glossary": [
+            {
+              "term": "可玩原型",
+              "type": "concept",
+              "explanation": "可玩原型是能实际操作的游戏试作，通常先验证玩法、输入和节奏，不代表正式成品。Pillowfort让创作者在运行画面上圈选与标注修改对象，不必只靠文字描述画面中的位置。"
+            },
+            {
+              "term": "项目导出",
+              "type": "term",
+              "explanation": "谷歌表示Pillowfort可把完整项目打包为ZIP文件，让用户在工具之外查看项目文件并继续开发。这不同于分享试玩链接，也不等于能直接导入现有的游戏引擎或自动上架。"
+            }
+          ]
+        },
+        {
+          "headline": "Salesforce与OpenAI扩展合作，销售团队可在ChatGPT里改记录",
+          "summary": "Salesforce与OpenAI公布新版插件，符合条件的企业团队可在ChatGPT里用语音查询商机或提议更新记录，并沿用原有权限和审批。OpenAI称插件仍是测试版，Slack里的语音功能计划于2027年初再向符合条件的工作区推出。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "OpenAI：合作公告与测试范围",
+              "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
+            },
+            {
+              "name": "Salesforce：12月3日公告",
+              "url": "https://www.salesforce.com/ap/news/press-releases/2026/12/03/ph-salesforce-openai-introduce-chatgptforce-bringing-the-power-of-the-1-ai-crm-to-chatgpt/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Salesforce_Tower,_San_Francisco_(52534130223).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Salesforce_Tower%2C_San_Francisco_%2852534130223%29.jpg",
+            "credit": "旧金山Salesforce Tower资料图。lamblukas / Wikimedia Commons，CC BY 2.0。"
+          },
+          "glossary": [
+            {
+              "term": "客户关系管理（CRM）",
+              "type": "term",
+              "explanation": "CRM系统集中保存客户联系人、销售商机及跟进进度，供授权的团队共用。新版插件增加了营销与营收运营的功能，例如起草报价再送进企业已有的审批流程。"
+            },
+            {
+              "term": "插件的写入权限",
+              "type": "concept",
+              "explanation": "能读取记录不表示能修改记录，工作区管理员可以决定是否开启写入。插件还遵循Salesforce账号已有的访问权限与业务规则，用户须在屏幕上确认拟议的更新。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "欧盟城市报告：首都住房供应未跟上家庭增长",
+          "summary": "欧盟委员会本周发布《欧洲城市状况报告》，并于12月4日在布鲁塞尔安排发布讨论：过去十年多数城市住房增加，但首都城市新增住房没有跟上家庭数的增长。报告还发现，2023年欧盟都市区以64%的人口创造了71%的经济产出。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "欧盟联合研究中心：报告要点",
+              "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/eu-cities-drive-growth-face-higher-housing-costs-and-climate-risks-2026-12-02_en"
+            },
+            {
+              "name": "欧盟联合研究中心：12月4日发布会",
+              "url": "https://joint-research-centre.ec.europa.eu/events/state-european-cities-report-2026-2026-12-04_en"
+            },
+            {
+              "name": "图片原页",
+              "url": "https://commons.wikimedia.org/wiki/File:Rue_des_Halles,_Brussels.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Rue_des_Halles,_Brussels.jpg",
+            "credit": "布鲁塞尔市街头资料图。Karmakolle / Wikimedia Commons，CC0 1.0。"
+          },
+          "glossary": [
+            {
+              "term": "都市区",
+              "type": "concept",
+              "explanation": "欧盟统计在比较经济规模时，不只看城市行政边界，也关注联系紧密的通勤区域。报告中的64%指都市区人口，不等于只住在市中心的人口占比。"
+            },
+            {
+              "term": "《欧洲城市状况报告》",
+              "type": "term",
+              "explanation": "报告用欧洲各地的数据比较住房、交通、环境与经济状况。上一版于2016年发布，欧盟委员会今后计划每年更新。"
+            }
+          ]
+        },
+        {
+          "headline": "洪都拉斯咖啡产区让学校课表错开采收季",
+          "summary": "联合国儿童基金会12月3日通报，亲善大使奥兰多·布鲁姆结束四天访问；在洪都拉斯西部的圣胡安，他走访了按咖啡采收季调整课程时间的社区学校。当地还设有儿童活动空间，让家长下田时，孩子可以在有人照看的地方学习和游戏。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "联合国儿童基金会：洪都拉斯访问通报",
+              "url": "https://www.unicef.org/press-releases/unicef-goodwill-ambassador-orlando-bloom-visits-honduras-armed-violence-recruitment"
+            },
+            {
+              "name": "图片原页与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:UNICEF_Goodwill_Ambassador_Orlando_Bloom.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/UNICEF_Goodwill_Ambassador_Orlando_Bloom.jpg",
+            "credit": "布鲁姆2016年参与联合国儿童基金会乌克兰活动资料图，非本次现场。UNICEF/UN017925/Georgiev，CC BY 2.0。"
+          },
+          "glossary": [
+            {
+              "term": "联合国儿童基金会亲善大使",
+              "type": "term",
+              "explanation": "基金会请公众人物为儿童权利发声，帮助社区议题受到关注。布鲁姆此行见了儿童、家庭及社区工作者，并呼吁更多资源投向预防工作。"
+            },
+            {
+              "term": "儿童安全友好空间",
+              "type": "concept",
+              "explanation": "这类社区场所给儿童提供有人照看的活动地点。在本次走访的圣胡安，孩子可在家长采收咖啡期间到这里学习和游戏。"
+            }
+          ]
+        },
+        {
+          "headline": "英国约克郡把17只本地白螯螯虾迁入水库",
+          "summary": "英国环境署和自然英格兰12月3日通报，约克郡保护伙伴已把17只本地白螯螯虾放入一座水库，为当地已有的庇护种群补充个体。它们先在利兹的新设施隔离观察六周，确认健康后于11月底放归。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英国环境署和自然英格兰：放归通报",
+              "url": "https://www.gov.uk/government/news/lifeline-for-native-crayfish-as-facility-helps-expand-populations"
+            },
+            {
+              "name": "图片原页与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Austropotamobius_pallipes.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Austropotamobius_pallipes.jpg",
+            "credit": "欧洲白螯螯虾资料图，非本次放归个体。David Gerke / Wikimedia Commons，CC BY-SA 3.0。"
+          },
+          "glossary": [
+            {
+              "term": "白螯螯虾",
+              "type": "term",
+              "explanation": "它是英国唯一的本地淡水螯虾，受当地野生动物保护法规保护。外来的信号螯虾不仅与它争食和争地盘，还会携带对它致命的螯虾瘟疫。"
+            },
+            {
+              "term": "方舟保护点",
+              "type": "concept",
+              "explanation": "约克郡称相对隔离、能让本地螯虾避开外来种和疫病的水域为方舟保护点。这次接收个体的水库自2023年起承担这一保护作用。"
+            }
+          ]
+        },
+        {
+          "headline": "一只两岁的苏门答腊虎从波兰迁到名古屋",
+          "summary": "12月3日，日本名古屋东山动植物园接收了来自波兰弗罗茨瓦夫动物园的两岁雄性苏门答腊虎哈里，这是国际和日本本地保育计划的一部分。哈里是园内第三只苏门答腊虎，园方将视其适应情况另行通知开放参观日期。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "名古屋东山动植物园：到园情况",
+              "url": "https://www.higashiyama.city.nagoya.jp/news/2026/12/post-1593.html"
+            },
+            {
+              "name": "名古屋市发布：保育计划来由",
+              "url": "https://www.higashiyama.city.nagoya.jp/news/archives/2026/12/207abea17c65a5d3ffdae2f57be3fd75e9ae266e.pdf"
+            },
+            {
+              "name": "世界自然基金会：栖息地与保护",
+              "url": "https://www.worldwildlife.org/species/tiger/sunda-tiger/"
+            },
+            {
+              "name": "图片原页与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Sumatra-Tiger_(Wroc%C5%82aw_Zoo).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Sumatra-Tiger_(Wroc%C5%82aw_Zoo).jpg",
+            "credit": "弗罗茨瓦夫动物园苏门答腊虎资料图，非哈里。Fiver, der Hellseher / Wikimedia Commons，CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "全球物种管理计划",
+              "type": "concept",
+              "explanation": "世界动物园和水族馆协会协调各地动物园共同管理部分物种的圈养种群。名古屋市称哈里的迁移同时依据这项计划和日本的苏门答腊虎管理计划。"
+            },
+            {
+              "term": "苏门答腊虎",
+              "type": "term",
+              "explanation": "野生苏门答腊虎分布在印度尼西亚苏门答腊岛。森林减少与非法猎捕是其主要威胁，动物园之间的合作不能替代野外栖息地保护。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "研究估算：欧洲今夏极端天气或使欧盟当年产出减少1120亿欧元",
+          "summary": "12月3日发表的一项研究估算，今夏热浪、干旱和洪水可能使欧盟受影响地区2026年产出比未遭灾情景低约1120亿欧元，相当于欧盟2025年总增加值的0.66%。研究还估计，热浪对未经加工食品价格的推升通常强于加工食品，南欧尤为明显。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "《通讯·地球与环境》研究原文",
+              "url": "https://www.nature.com/articles/s43247-026-04258-5"
+            },
+            {
+              "name": "自然出版集团研究说明",
+              "url": "https://www.natureasia.com/en/info/press-releases/detail/9495"
+            },
+            {
+              "name": "欧洲央行：今夏天气影响的独立背景分析",
+              "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261104~78299c3eaf.en.html"
+            }
+          ],
+          "image": {
+            "url": "https://media.springernature.com/lw685/springer-static/image/art:10.1038%2Fs43247-026-04258-5/MediaObjects/43247_2026_4258_Fig1_HTML.png",
+            "credit": "图为论文对极端高温推升食品价格的估算（图1），不是已观测到的涨幅。Usman 等 / Communications Earth & Environment，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "总增加值（GVA）",
+              "type": "concept",
+              "explanation": "它衡量生产创造的价值，通常以产出减去生产过程消耗的货物和服务计算。论文把估算的2026年产出差额与2025年欧盟总增加值相比，并不是说欧盟GDP实测下降了0.66%。"
+            },
+            {
+              "term": "无灾对照情景",
+              "type": "concept",
+              "explanation": "研究用历史天气和地区经济资料估计受灾地区与未发生同类灾害时可能出现的差距。这反映模型对少生产了多少的判断，不等于保险理赔总额，也不是官方国民账户里的最终损失数字。"
+            }
+          ]
+        },
+        {
+          "headline": "欧日水星探测器计划于北京时间12月10日分离",
+          "summary": "欧洲航天局12月4日公布，已在水星轨道上的贝皮科伦坡任务计划于欧洲当地12月9日夜间、北京时间12月10日清晨分离两台科学轨道器。两台探测器随后将分别研究水星本体和磁层，分离是否成功仍须等遥测和状态检测确认。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "欧洲航天局：12月4日分离时间表",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december"
+            },
+            {
+              "name": "欧洲航天局：任务及轨道器分工",
+              "url": "https://www.esa.int/missions/about-us/directorates/science/bepicolombo"
+            },
+            {
+              "name": "欧洲航天局：分离示意图授权与署名",
+              "url": "https://www.esa.int/media/separation-of-mercury-magnetospheric-orbiter-en-208279"
+            }
+          ],
+          "image": {
+            "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter3/17405629-1-eng-GB/208279/image-thumb__208279__fit_medium/Separation_of_Mercury_Magnetospheric_Orbiter.8fcca5ee.webp",
+            "credit": "贝皮科伦坡两台轨道器分离的官方概念图，非实际画面。探测器：ESA/ATG medialab；水星底图：NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington；ESA Standard Licence。"
+          },
+          "glossary": [
+            {
+              "term": "水星行星轨道器（MPO）",
+              "type": "term",
+              "explanation": "这是欧洲航天局负责的轨道器，用来调查水星表面和内部。分离后还要调整轨道，才能到达更靠近水星表面的科学观测位置。"
+            },
+            {
+              "term": "水星磁层轨道器（Mio）",
+              "type": "term",
+              "explanation": "这是日本宇宙航空研究开发机构负责的轨道器，主要观测水星磁场如何与太阳风相互作用。它和MPO一起飞行了八年，分离后将独立供电和运行。"
+            }
+          ]
+        },
+        {
+          "headline": "国际象棋世界冠军赛第九局和棋，辛达罗夫继续领先两分",
+          "summary": "12月4日，乌兹别克斯坦挑战者辛达罗夫执白与印度卫冕冠军古克什激战41回合后握手言和，总比分仍由辛达罗夫以5.5比3.5领先。按赛制慢棋最多14局，下一局将于12月6日举行。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "国际棋联：第九局官方直播回放",
+              "url": "https://www.youtube.com/watch?v=GyM4Kw8q2l8"
+            },
+            {
+              "name": "国际棋联：赛程与赛制",
+              "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-schedule-format-and-prize-fund-confirmed/"
+            },
+            {
+              "name": "《卫报》：第九局结果与棋谱",
+              "url": "https://www.theguardian.com/sport/2026/dec/04/world-chess-championship-2026-game-9-gukesh-sindarov-draw"
+            },
+            {
+              "name": "维基共享资源：图片出处",
+              "url": "https://commons.wikimedia.org/wiki/File:TataSteelChess2026-4.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/TataSteelChess2026-4.jpg",
+            "credit": "辛达罗夫在2026年塔塔钢铁国际象棋赛首轮前与裁判交谈，非本局现场。Vysotsky / Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "慢棋冠军赛计分",
+              "type": "concept",
+              "explanation": "每局胜方得1分，和棋双方各拿半分。本届比赛慢棋最多14局，先拿到7.5分即夺冠，14局后若7比7才进入加赛。"
+            },
+            {
+              "term": "现代防御",
+              "type": "term",
+              "explanation": "本局古克什执黑以现代防御开局，即白方王前兵先走两格后，黑方先走一步边翼兵准备让象出动。这类布局不急于用黑兵占据中心，而是容许白方先建立中心，再寻找机会挑战。"
+            }
+          ]
+        },
+        {
+          "headline": "F1阿布扎比站第二次练习，诺里斯快维斯塔潘0.141秒",
+          "summary": "12月4日，迈凯伦车手兰多·诺里斯在F1赛季收官站阿布扎比站第二次自由练习中，以1分25秒178跑出最快单圈，领先红牛的维斯塔潘0.141秒，梅赛德斯的拉塞尔第三。排位赛安排在12月5日，正式比赛在12月6日。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "F1官方：第二次自由练习成绩",
+              "url": "https://www.formula1.com/en/results/2026/races/1302/abudhabil/practice/2"
+            },
+            {
+              "name": "F1官方：第二次练习报告",
+              "url": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1"
+            },
+            {
+              "name": "F1官方：阿布扎比站完整赛程",
+              "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
+            },
+            {
+              "name": "维基共享资源：图片出处",
+              "url": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_McLaren_-_Lando_Norris_-_FP1.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/2026_Chinese_GP_-_McLaren_-_Lando_Norris_-_FP1.jpg",
+            "credit": "诺里斯驾驶迈凯伦参加2026年中国大奖赛第一练的资料图，非阿布扎比现场。Liauzh / Wikimedia Commons，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "第二次自由练习（FP2）",
+              "type": "term",
+              "explanation": "它是车队在正式排位赛前试验赛车调校、轮胎和载油状态的时段。各队的练习计划不同，单圈名次不决定正赛发车位置，也不计入锦标赛积分。"
+            },
+            {
+              "term": "亚斯码头赛道",
+              "type": "term",
+              "explanation": "赛道位于阿布扎比的亚斯岛，单圈5.281公里。本届收官战安排58圈，周五第二次练习先于周六排位赛和周日正式比赛。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "评论家选择奖公布提名，《奥德赛》以19项刷新纪录",
+          "summary": "美国评论家选择协会12月4日公布第32届评论家选择奖提名，克里斯托弗·诺兰执导的《奥德赛》入围最佳影片等19项，超过《芭比》此前的18项纪录。电视剧方面，《伊甸之东》和《外交风云》各获6项提名，结果将于2027年1月3日揭晓。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "评论家选择协会：提名公告",
+              "url": "https://www.criticschoice.com/nominations-announced-for-the-32nd-annual-critics-choice-awards-hosted-by-janelle-james/"
+            },
+            {
+              "name": "图片授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Christopher_Nolan_Cannes_2018.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Christopher_Nolan_Cannes_2018.jpg",
+            "credit": "克里斯托弗·诺兰2018年戛纳资料照。Georges Biard / Wikimedia Commons，CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "评论家选择奖",
+              "type": "award",
+              "explanation": "由美国评论家选择协会设立，同时评选电影和电视作品。它与由美国电影艺术与科学学院颁发的奥斯卡奖是不同的奖项。"
+            },
+            {
+              "term": "克里斯托弗·诺兰",
+              "type": "person",
+              "explanation": "诺兰是《奥德赛》的导演和编剧。本届评选中，他凭该片同时获最佳导演、最佳改编剧本及最佳歌曲提名，歌曲一项是与人共同创作。"
+            }
+          ]
+        },
+        {
+          "headline": "《The Gallerist》在美国上映，阎羽茜用画廊写黑色喜剧",
+          "summary": "导演阎羽茜的黑色喜剧《The Gallerist》12月4日在美国影院上映，由娜塔莉·波特曼和珍娜·奥尔特加出演。影片今年1月在圣丹斯电影节首映，故事围绕一名急于出头的画廊老板和迈阿密巴塞尔艺术展展开。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Roadside Attractions：美国上映日期",
+              "url": "https://roadsideattractions.com/filmography/thegallerist/"
+            },
+            {
+              "name": "摄影指导经纪团队：上映确认",
+              "url": "https://www.echoartists.com/news/jj9tet4wz923tms-jyxk7-e2zkw"
+            },
+            {
+              "name": "圣丹斯电影节：首映和影片介绍",
+              "url": "https://fest26-wp.festival.sundance.org/blogs/cathy-yans-the-gallerist-turns-the-art-world-into-a-high-stakes-farce/"
+            },
+            {
+              "name": "图片授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Director_Cathy_Yan_at_The_Gallerist_Sundance_2026_Premiere_01_(cropped).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Director_Cathy_Yan_at_The_Gallerist_Sundance_2026_Premiere_01_%28cropped%29.jpg",
+            "credit": "阎羽茜在2026年圣丹斯首映礼。Jennifer 8. Lee / Wikimedia Commons，CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "阎羽茜",
+              "type": "person",
+              "explanation": "阎羽茜曾执导《海上浮城》，在2018年圣丹斯电影节亮相。她为《The Gallerist》担任导演，并与詹姆斯·佩德森共同编剧。"
+            },
+            {
+              "term": "圣丹斯电影节",
+              "type": "org",
+              "explanation": "圣丹斯电影节由非营利机构圣丹斯电影学会组织，长期展映独立电影。电影节首映不是院线公映，本片两者相隔约十个月。"
+            }
+          ]
+        },
+        {
+          "headline": "布拉德·伯德动画《Ray Gunn》在美国部分影院先映",
+          "summary": "布拉德·伯德执导的动画《Ray Gunn》12月4日起在美国部分影院上映，Netflix安排12月18日上线。影片把私家侦探故事放进复古未来城市，山姆·洛克威尔、斯嘉丽·约翰逊和汤姆·韦茨担任配音。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Netflix Tudum：影院和上线日期",
+              "url": "https://www.netflix.com/tudum/articles/ray-gunn-first-look"
+            },
+            {
+              "name": "Netflix Tudum：12月4日配音介绍",
+              "url": "https://www.netflix.com/tudum/articles/ray-gunn-cast-guide"
+            },
+            {
+              "name": "图片授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Brad_Bird_2018.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Brad_Bird_2018.jpg",
+            "credit": "布拉德·伯德2018年资料照。Boungawa / Wikimedia Commons，CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "布拉德·伯德",
+              "type": "person",
+              "explanation": "伯德执导过《超人总动员》和《美食总动员》。他把这部动画的灵感形容为侦探片《马耳他之鹰》遇见科幻冒险《巴克·罗杰斯》。"
+            },
+            {
+              "term": "复古未来主义",
+              "type": "concept",
+              "explanation": "这种设计从过去对未来的想象出发，而不是按当代工程或科技预测还原未来。片中的飞车和摩天大楼，与老派侦探片的构图和气氛同时出现。"
+            }
+          ]
+        },
+        {
+          "headline": "佩德罗·帕斯卡饰演返乡大提琴手，《Behemoth!》在美国上映",
+          "summary": "探照灯影业12月4日在美国推出该片，佩德罗·帕斯卡饰演离家巡演二十年后回到洛杉矶的大提琴手。影片由托尼·吉尔罗伊编剧并执导，演员还包括奥利维亚·王尔德和伊娃·维克托。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "探照灯影业：上映日期与主创",
+              "url": "https://www.searchlightpictures.com/behemoth"
+            },
+            {
+              "name": "探照灯影业：媒体资料",
+              "url": "https://press.searchlightpictures.com/behemoth"
+            },
+            {
+              "name": "图片授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Pedro_Pascal,_actor,_at_SXSW_2025_01.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Pedro_Pascal,_actor,_at_SXSW_2025_01.jpg/960px-Pedro_Pascal,_actor,_at_SXSW_2025_01.jpg",
+            "credit": "佩德罗·帕斯卡2025年西南偏南电影节资料照。Bea Phi / Wikimedia Commons，CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "佩德罗·帕斯卡",
+              "type": "person",
+              "explanation": "帕斯卡在本片饰演大提琴手艾历克斯·塞里安。角色在洛杉矶与家庭以及自己离开多年后的生活重新建立联系。"
+            },
+            {
+              "term": "托尼·吉尔罗伊",
+              "type": "person",
+              "explanation": "吉尔罗伊在本片身兼编剧和导演。他也曾编剧并执导《迈克尔·克莱顿》，那部电影以法律与企业危机为背景。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "辻村深月《火焰穹顶》获日本第61届新风奖",
+          "summary": "小学馆12月4日宣布，辻村深月的两卷本长篇《火焰穹顶》（暂译）获第61届新风奖，作品围绕一桩旧案在小城引起的流言展开。该奖由31家成员书店企业的500多名员工投票选出。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "小学馆获奖公告",
+              "url": "https://prtimes.jp/main/html/rd/p/000004005.000013640.html"
+            },
+            {
+              "name": "小学馆作品专题",
+              "url": "https://www.shogakukan.co.jp/pr/fire_dome/"
+            }
+          ],
+          "image": {
+            "url": "https://prcdn.freetls.fastly.net/release_image/13640/4005/13640-4005-789b809fafa9af39be0052fcd8d5a14b-727x504.jpg",
+            "credit": "小学馆发布的《火焰穹顶》上下卷书影。"
+          },
+          "glossary": [
+            {
+              "term": "新风奖",
+              "type": "award",
+              "explanation": "新风奖由日本的书店新风会设立。参与投票的是会员书店的员工，有别于主要由作家或评论家担任评委的文学奖。"
+            },
+            {
+              "term": "辻村深月",
+              "type": "person",
+              "explanation": "辻村深月是日本小说家，曾凭《没有钥匙的梦》获直木奖。她也写了获日本本屋大奖的《镜之孤城》，两项书店奖不是同一个奖。"
+            }
+          ]
+        },
+        {
+          "headline": "莫理斯《香江神探福邇，字摩斯2》首次在日本开售",
+          "summary": "香港作家莫理斯的《香江神探福邇，字摩斯2：生死决战》日译本12月3日在日本书店开售，由舩山むつみ翻译。小说里的两名主角从清末香港追查到东亚其他地方，第一卷的日译增补版也在同日开售。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "作品社第二卷书目与发售日",
+              "url": "https://www.hanmoto.com/bd/isbn/9784867931738"
+            },
+            {
+              "name": "作品社第一卷书目",
+              "url": "https://www.hanmoto.com/bd/isbn/9784867931721"
+            },
+            {
+              "name": "远流出版",
+              "url": "https://m.ylib.com/book/YLM37"
+            },
+            {
+              "name": "日本翻译大奖官方网站",
+              "url": "https://besttranslationaward.wordpress.com/2023/04/24/第九回日本翻訳大賞-受賞作決定/"
+            }
+          ],
+          "image": {
+            "url": "https://www.sakuhinsha.com/oversea/image/31738.jpg",
+            "credit": "《香江神探福邇，字摩斯》第二卷日译本书影，作品社。"
+          },
+          "glossary": [
+            {
+              "term": "福邇与华笙",
+              "type": "term",
+              "explanation": "两人是以福尔摩斯与华生为原型的虚构人物。福邇是满洲旗人侦探，华笙则是曾任清军军官的医生，也是案件的记录者。"
+            },
+            {
+              "term": "日本翻译大奖",
+              "type": "award",
+              "explanation": "奖方于2023年公布本系列第一卷旧日译版为第九届两部获奖作之一。当时由文艺春秋出版，这次作品社的增补版加入一篇福邇和福尔摩斯相遇的短篇。"
+            }
+          ]
+        },
+        {
+          "headline": "匡灵秀在瓜达拉哈拉谈《臺北故事》西语版",
+          "summary": "匡灵秀12月3日在墨西哥瓜达拉哈拉国际书展谈到，失去祖父的经历启发了《臺北故事》的创作。小说写一名19岁的华裔美国学生赴台北参加暑期中文课程，并重新思考自己的身份。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展现场回顾",
+              "url": "https://fil.com.mx/prensa/boletin.asp?id=3440&ids=1"
+            },
+            {
+              "name": "书展西语版活动日程",
+              "url": "https://www.fil.com.mx/prog/resultados.asp?e=2026&f=0&ide=703&ids=0&idsr=1&r=6"
+            },
+            {
+              "name": "臉譜中文版",
+              "url": "https://www.cite.com.tw/book?id=108744"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Rf_kuang_2023_5.jpg",
+            "credit": "匡灵秀在大英图书馆（2023年资料图，非本次书展）。The British Library，CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "匡灵秀",
+              "type": "person",
+              "explanation": "匡灵秀以英文写作，作品包括《巴别塔学院》和《黄色脸孔》。在这次对谈里，她也提到自己偏爱十九世纪故事，狄更斯是她感兴趣的作家之一。"
+            },
+            {
+              "term": "《臺北故事》",
+              "type": "term",
+              "explanation": "这部小说的英文名是Taipei Story，西语名是Una historia de Taipéi。台湾出版社臉譜的版本还特别收入作者致台湾读者的留言。"
+            }
+          ]
+        },
+        {
+          "headline": "《追貘》与《龟心》分获新加坡文学奖华文两奖",
+          "summary": "新加坡文学奖12月3日颁出，陈建文的《追貘》获华文小说散文奖，郑泽榆的《龟心》获华文诗歌奖。英文小说散文奖授予杰迈玛·韦的首部长篇《The Original Daughter》。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "新加坡书籍理事会：华文小说散文获奖作",
+              "url": "https://www.bookcouncil.sg/slp-2026/slp-longlist-book-details/prose-cn/slp2026-a-wild-tapir-chase"
+            },
+            {
+              "name": "新加坡书籍理事会：华文诗歌获奖作",
+              "url": "https://www.bookcouncil.sg/slp-2026/slp-book-details/poetry-cn/slp2026-beneath-the-shell"
+            },
+            {
+              "name": "《海峡时报》颁奖报道",
+              "url": "https://www.straitstimes.com/life/arts/jemimah-wei-wins-singapore-literature-prize-for-prose-poetry-prize-goes-to-debut-poet-chim-sher-ting"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Former_Parliamentary_Chamber%2C_The_Arts_House_at_the_Old_Parliament%2C_Singapore_-_20110407-01.JPG",
+            "credit": "颁奖场地新加坡艺术之家原议事厅（2011年资料图），Smuconlaw／Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "新加坡文学奖",
+              "type": "award",
+              "explanation": "新加坡文学奖创设于1992年，由新加坡书籍理事会主办。本届按华文、英文、马来文和淡米尔文设组，每种语言分别评诗歌与小说散文。"
+            },
+            {
+              "term": "《追貘》与《龟心》",
+              "type": "term",
+              "explanation": "《追貘》收录陈建文十五篇短篇，在现实场景和虚构的科幻、奇幻设定之间切换。《龟心》以龟为核心意象，用六辑诗写记忆、时间及回乡等主题。"
+            }
+          ]
+        },
+        {
+          "headline": "尼尔·舒斯特曼的新长篇《Rising Thunder》英国版发行",
+          "summary": "英国出版社沃克图书12月3日发行尼尔·舒斯特曼的《Rising Thunder》。这部《Scythe》前传开启新系列《First Blades》，写原系列中掌管生死的组织如何起步。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "沃克图书英国版",
+              "url": "https://www.walker.co.uk/9781529530070/rising-thunder/"
+            },
+            {
+              "name": "西蒙与舒斯特美国版",
+              "url": "https://www.simonandschuster.com/books/Rising-Thunder/Neal-Shusterman/First-Blades/9781665972086"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Neal_shusterman_2013.jpg",
+            "credit": "舒斯特曼在2013年得克萨斯书展（资料图）。Larry D. Moore／Wikimedia Commons，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "尼尔·舒斯特曼",
+              "type": "person",
+              "explanation": "舒斯特曼是美国青少年小说作家，也写过《Unwind》系列。他的《Challenger Deep》获美国国家图书奖青少年文学奖。"
+            },
+            {
+              "term": "《Scythe》",
+              "type": "term",
+              "explanation": "这套反乌托邦小说设想人类摆脱自然死亡，社会另设一个组织来决定谁必须死去。前传的时间在原故事之前，重心是这一制度的由来。"
+            }
+          ]
+        },
+        {
+          "headline": "石田夏穂《别护着我》推出日语有声版",
+          "summary": "集英社12月3日公布，石田夏穂的《别护着我》（暂译）日语有声版于12月4日上线，由仁胡朗读。这部作品收录三篇围绕外貌与人际关系的中篇，纸书已于6月发行。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "集英社有声书公告",
+              "url": "https://prtimes.jp/main/html/rd/p/000000966.000011454.html"
+            },
+            {
+              "name": "集英社原版书目",
+              "url": "https://www.bungei.shueisha.co.jp/shinkan/watakaba/"
+            }
+          ],
+          "image": {
+            "url": "https://prcdn.freetls.fastly.net/release_image/11454/966/11454-966-99e1524e6b012f48cedb44599a73725c-838x1200.jpg",
+            "credit": "集英社发布的《别护着我》书影。"
+          },
+          "glossary": [
+            {
+              "term": "石田夏穂",
+              "type": "person",
+              "explanation": "石田夏穂是日本作家，毕业于东京工业大学。她在2020年以《其周围五十八厘米》（暂译）获得大阪女性文艺奖。"
+            },
+            {
+              "term": "野间文艺新人奖",
+              "type": "award",
+              "explanation": "《别护着我》的纸书于今年11月获第48届野间文艺新人奖。有声版是本次发布的新版本，并非该奖再次评选，也不是作者另写的新作品。"
+            }
+          ]
+        },
+        {
+          "headline": "瓜达拉哈拉书展首部网漫《FILerxs》推出纸本",
+          "summary": "瓜达拉哈拉国际书展12月3日介绍了插画家Panelismo创作的《FILerxs》，现场向听众赠送纸本。十篇连载取材于作家、参展商和读者逛书展的经历。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展现场回顾",
+              "url": "https://fil.com.mx/prensa/boletin.asp?id=3444&ids=1"
+            },
+            {
+              "name": "书展十篇连载公告",
+              "url": "https://fil.com.mx/prensa/boletin.asp?id=3353&ids=3"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/FIL_Guadalajara_2024.jpg",
+            "credit": "2024年瓜达拉哈拉国际书展资料图，非本次漫画分享会。Christian Cariño／Wikimedia Commons，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "Panelismo",
+              "type": "person",
+              "explanation": "Panelismo是来自瓜达拉哈拉的插画家。他说网漫人物的灵感来自自己的经历，以及身边以作者、参展商和访客身份参加书展的人。"
+            },
+            {
+              "term": "漫画与图像小说展区",
+              "type": "term",
+              "explanation": "本届瓜达拉哈拉国际书展把《FILerxs》的分享会安排在漫画与图像小说展区开幕时。这个展区自创设以来已办到第十届，分享会是面向书展读者的节目。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "珍娜·奥尔特加在第81届威尼斯电影节亮相。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Jenna_Ortega-63824.jpg/500px-Jenna_Ortega-63824.jpg",
+            "credit": "Harald Krichel / Wikimedia Commons，CC BY-SA 4.0。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Jenna_Ortega-63824.jpg"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "弗洛伦丝·皮尤在《雷霆特攻队》洛杉矶首映红毯接受采访。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Actress_Florence_Pugh_-_Thunderbolts_-_L.A._Premiere_%28cropped%29.jpg/960px-Actress_Florence_Pugh_-_Thunderbolts_-_L.A._Premiere_%28cropped%29.jpg",
+            "credit": "Ron Raffety / Wikimedia Commons，CC BY-SA 2.0（裁切图）。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Actress_Florence_Pugh_-_Thunderbolts_-_L.A._Premiere_%28cropped%29.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "小熊猫从枝叶间探出头。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Red_panda%28Ailurus_fulgens%29.jpg/960px-Red_panda%28Ailurus_fulgens%29.jpg",
+            "credit": "Mathias Appel / Wikimedia Commons，CC0 1.0。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Red_panda%28Ailurus_fulgens%29.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "冰岛的北极狐，毛色与周围的雪地相映。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/A_Iceland_Arctic_Fox.jpg",
+            "credit": "David Mark / Wikimedia Commons，CC0 1.0。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:A_Iceland_Arctic_Fox.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "奥地利维也纳·咖啡馆",
+        "paragraphs": [
+          "在维也纳的老咖啡馆里，杯子不是桌上唯一值得留意的东西。大理石小桌、弯木椅、软包卡座与报纸架，是奥地利联合国教科文组织委员会列出的典型陈设。有的座位朝着街窗，有的卡座适合小声说话。在不必招呼同伴的时候，一份店里备好的报纸，就足够让人独自坐上一阵。",
+          "传统上，服务员会把咖啡连同一杯水放在托盘上端来。点一杯维也纳梅朗日，喝到的是加了热奶和奶泡的咖啡；点名叫Einspänner的那种，端来的则常是一只带把的玻璃杯，咖啡上浮着打发的奶油。两杯的区别不只是名字，连用什么杯子、喝到嘴里的第一口，也不一样。",
+          "读报不是装饰。维也纳市政府的咖啡馆史说，昔日店里除了备报，也有牌桌游戏和台球。作家会在这里工作，会友的客人也能把同一张桌子当作约好的碰头点。今天还有供应手冲的现代小店，并不是每家都摆报纸架；那杯随咖啡来的水，却仍然能在传统店里看到。",
+          "二〇一一年收入奥地利本国非物质文化遗产清单的，是这种咖啡馆文化，不是某一家店的建筑，也不是联合国教科文组织的全球名录。小桌上摆得下杯、碟、水和摊开的纸，留住客人的常常不只是一杯咖啡。"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/W00158.jpg/1280px-W00158.jpg",
+            "credit": "维也纳中央咖啡馆室内资料图，O.Mustafin／Wikimedia Commons，CC0。",
+            "caption": "维也纳中央咖啡馆"
+          }
+        ]
+      }
+    }
+  ]
+}
