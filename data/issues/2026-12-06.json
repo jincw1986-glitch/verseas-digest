@@ -1,0 +1,1321 @@
+{
+  "date": "2026-12-06",
+  "title": "2026年12月6日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "水星的同一面，左黑白右彩色",
+        "interpretation": "NASA于12月5日重刊这张水星对照图。两边都以东经75度为中心，左图是灰度拼图，右图是彩色拼图。它们不是探测器在同一时刻拍下的两张相片，而是用数千张光照条件相近的影像做成的地图。\n\n灰度图一个像素约代表地面250米，彩色图约一公里。前者便于分辨撞击坑和明暗边缘，后者在较粗的尺度上显示不同区域的色彩差异。\n\n信使号2011年进入水星轨道后，在水星的第一个太阳日拍下几乎整个表面。水星上的一个太阳日指从一次正午到下一次正午，约等于地球上的176天。",
+        "image": {
+          "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg",
+          "credit": "NASA／约翰斯·霍普金斯大学应用物理实验室／卡内基科学研究所，信使号影像拼图。"
+        },
+        "sources": [
+          {
+            "name": "NASA每日天文图",
+            "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/"
+          },
+          {
+            "name": "NASA原始影像档案",
+            "url": "https://science.nasa.gov/photojournal/the-first-solar-day/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "乌克兰多地遭袭，卡尼夫跨河道路一度关闭",
+          "summary": "乌克兰方面12月5日通报，俄方袭击造成基辅等地人员伤亡，切尔卡瑟州卡尼夫基础设施受损。当地跨第聂伯河道路因而一度关闭，后已恢复通行；没有可靠消息证实大坝主体受损。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "切尔卡瑟州政府：卡尼夫通行受阻及设施受损",
+              "url": "https://ck-oda.gov.ua/holova-oda/igor-taburecz-pro-masovanu-ataku-rf-na-kaniv/"
+            },
+            {
+              "name": "卡尼夫地方资讯：道路已经恢复通行",
+              "url": "https://kaniv.net/"
+            },
+            {
+              "name": "路透社：乌克兰多地人员伤亡与设施受影响",
+              "url": "https://gvwire.com/2026/12/05/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted/"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%93%D0%95%D0%A1.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/%D0%9A%D0%B0%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%93%D0%95%D0%A1.jpg/960px-%D0%9A%D0%B0%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%93%D0%95%D0%A1.jpg",
+            "credit": "卡尼夫水电站2021年资料照，非袭击现场；Riwnodennyk／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "卡尼夫水电站",
+              "type": "term",
+              "explanation": "卡尼夫水电站是第聂伯河梯级水电站之一，位于乌克兰中部。跨河道路封闭反映交通曾受影响，不能据此判断大坝结构或水电机组是否受损。"
+            },
+            {
+              "term": "切尔卡瑟州",
+              "type": "term",
+              "explanation": "切尔卡瑟州位于乌克兰中部，卡尼夫是州内城市之一。当地通报主要说明卡尼夫的设施和交通影响，与乌克兰全国通报的统计范围不同。"
+            }
+          ]
+        },
+        {
+          "headline": "扎波罗热核电站一条外部电源线路恢复供电",
+          "summary": "乌克兰国家核电公司12月5日表示，扎波罗热核电站一条外部输电线路已恢复供电，电站正在把厂内用电切回乌克兰电网。当天，国际原子能机构斡旋的第九次局部停火生效，为抢修创造了条件。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "乌克兰国家核电公司：恢复外部供电",
+              "url": "https://energoatom.com.ua/news/zaes-vidnovila-zivlennia-vlasnix-potreb-vid-objednanoyi-energosistemi-ukrayini"
+            },
+            {
+              "name": "法新社：国际原子能机构斡旋局部停火",
+              "url": "https://www.arabnews.com/world/local-ukraine-truce-to-fix-nuclear-plant-power-line-begins-iaea-3015333"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%90%D0%95%D0%A1_(2).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/%D0%97%D0%90%D0%95%D0%A1_%282%29.jpg/960px-%D0%97%D0%90%D0%95%D0%A1_%282%29.jpg",
+            "credit": "扎波罗热核电站2021年资料照，非本次抢修现场；Leo211／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "核电站外部电源",
+              "type": "term",
+              "explanation": "核反应堆即使停止发电，也需要冷却和监测，因此电站可能仍需从外部电网取电。线路恢复供电不代表反应堆已重新发电。"
+            },
+            {
+              "term": "国际原子能机构",
+              "type": "org",
+              "explanation": "这是负责核安全、核安保与核保障监督的国际机构，在扎波罗热核电站设有现场专家团队。它斡旋的局部停火是为了让抢修人员能安全作业，并不等于俄乌全线停火。"
+            }
+          ]
+        },
+        {
+          "headline": "冈比亚总统选举投票结束，现任总统争取第三个任期",
+          "summary": "冈比亚12月5日举行总统选举，多数投票站关闭后开始计票，现任总统阿达马·巴罗与包括前副总统达尔博在内的对手角逐总统职位。截至发稿，尚无选举委员会公布的全国正式结果。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "冈比亚独立选举委员会：投票安排及登记资料",
+              "url": "https://iec.gm/home/"
+            },
+            {
+              "name": "冈比亚政府刊物：投票站就地计票流程",
+              "url": "https://gambiadaily.gov.gm/iec-assures-readiness-for-december-5-presidential-election/"
+            },
+            {
+              "name": "美联社：投票结束报道",
+              "url": "https://apnews.com/article/83fafad617e61a00124e8229472a4306"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Gambia,_Banjul,_Arch_22.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Gambia%2C_Banjul%2C_Arch_22.jpg/960px-Gambia%2C_Banjul%2C_Arch_22.jpg",
+            "credit": "冈比亚首都班珠尔22号拱门2017年资料照，非投票现场；Hannu Sääskilahti／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "弹珠投票",
+              "type": "term",
+              "explanation": "冈比亚选民不是在纸上划选，而是把一颗弹珠投入带有候选人标识的金属桶。投票结束后，工作人员在各投票站清点每只桶内的弹珠。"
+            },
+            {
+              "term": "冈比亚独立选举委员会",
+              "type": "org",
+              "explanation": "冈比亚独立选举委员会负责汇总各地数据，并在核验后正式宣布全国结果。开票前的民调和一些投票站的数字都不能替代最终结果。"
+            }
+          ]
+        },
+        {
+          "headline": "日本外相首次访问汤加，两国签署首都海堤改善项目",
+          "summary": "日本外相茂木敏充12月5日首次以日本外相身份访问汤加，两国签署首都努库阿洛法海堤改善项目。两国外长另在联合声明中确认推进富阿阿莫图国际机场改造，并欢迎汤加生物识别电子护照项目取得进展。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "日本外务省：访问及海堤项目签署",
+              "url": "https://www.mofa.go.jp/a_o/ocn/to/pageite_000001_01976.html"
+            },
+            {
+              "name": "日本与汤加：两国外长联合公报",
+              "url": "https://www.mofa.go.jp/files/101131068.pdf"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Tonga_Royal_Palace.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Tonga_Royal_Palace.jpg",
+            "credit": "汤加首都努库阿洛法王宫2006年资料照，非签约现场；Jansan／维基共享资源，CC BY 2.5（https://creativecommons.org/licenses/by/2.5/）"
+          },
+          "glossary": [
+            {
+              "term": "努库阿洛法",
+              "type": "term",
+              "explanation": "努库阿洛法是汤加首都，位于汤加塔布岛北岸。海堤改善针对首都沿岸的海浪风险，签署项目不等于工程已经完成。"
+            },
+            {
+              "term": "富阿阿莫图国际机场",
+              "type": "term",
+              "explanation": "富阿阿莫图国际机场也位于汤加塔布岛，是汤加的国际航空门户。机场改善与此次签署的首都海堤是两项不同的工程。"
+            }
+          ]
+        },
+        {
+          "headline": "第24届多哈论坛开幕，讨论加沙停火与海湾紧张局势",
+          "summary": "第24届多哈论坛12月5日在卡塔尔开幕，与会者讨论加沙停火后的安排以及海湾地区的安全局势。挪威外交大臣艾德提出应为霍尔木兹海峡恢复通行和美伊对话创造条件，这是与会者的主张，不是论坛达成的协议。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "多哈论坛：本届正式会议议程",
+              "url": "https://dohaforum.org/program"
+            },
+            {
+              "name": "卡塔尔埃米尔办公室：论坛开幕",
+              "url": "https://diwan.gov.qa/ar-QA/Briefing-Room/News/Activities-and-Occasions/2026/December/5/hh-the-amir-inaugurates-doha-forum-2026"
+            },
+            {
+              "name": "卡塔尔通讯社：圆桌讨论发言",
+              "url": "https://qna.org.qa/en/news/news-details?date=5%2F12%2F2026&id=doha-forum-2026-prime-minister-and-minister-of-foreign-affairs-qatar-has-a-major-responsibility-to-restore-security-and-stability-in-the-region"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Sheraton_Hotel_Doha_-_Qatar.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Sheraton_Hotel_Doha_-_Qatar.jpg",
+            "credit": "多哈论坛举办地点喜来登酒店2008年外景资料照，非本届会场现场；Okansoyluturk／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "多哈论坛",
+              "type": "org",
+              "explanation": "卡塔尔主办的多边政策论坛，邀请各国官员、研究者和民间组织代表讨论国际议题。它不是条约谈判机关，论坛发言并不会自动成为政府间承诺。"
+            },
+            {
+              "term": "霍尔木兹海峡",
+              "type": "term",
+              "explanation": "这条水道连接波斯湾和阿曼湾，伊朗位于北岸，阿曼在南岸拥有沿海领土。通行状况牵涉海湾产油国与能源进口国，但论坛上的呼吁并不表明运输已恢复。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "比特币周六一度跌至4.14万美元",
+          "importance": "notable",
+          "summary": "路透社报道，北京时间12月5日21时05分，比特币报41,399.77美元。圣路易斯联储汇总的Coinbase数据也显示，当日北京时间9时的固定时点报价已降至43,877.55美元，较前一天同一时点下跌约17.1%。",
+          "sources": [
+            {
+              "name": "圣路易斯联储FRED｜Coinbase日度报价",
+              "url": "https://fred.stlouisfed.org/series/CBBTCUSD"
+            },
+            {
+              "name": "路透社｜12月5日盘中报价",
+              "url": "https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949"
+            },
+            {
+              "name": "中国证监会｜八部门2026年通知",
+              "url": "https://www.csrc.gov.cn/csrc/c100028/c7614318/content.shtml"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bitcoins.jpg",
+            "credit": "资料图：比特币纪念币模型｜Jorge Franganillo / Wikimedia Commons / CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "固定时点报价",
+              "type": "concept",
+              "explanation": "比特币连续交易，不像美股那样每天有交易所统一收盘。这个序列是Coinbase的美元报价，统一取美西时间17时，适合比较同一平台相邻日期的价格。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "没有可与Coinbase报价直接比较的中国境内合规交易所报价。人民银行等八部门2026年通知明确，比特币不具法偿性，在境内开展虚拟货币相关业务活动属于非法金融活动。"
+            }
+          ]
+        },
+        {
+          "headline": "纳斯达克确认美股交易将延长至每个交易日23小时",
+          "importance": "notable",
+          "summary": "纳斯达克交易所12月4日再次确认，将从美东时间12月6日21时（北京时间12月7日10时）起实行每周五天、每天23小时交易。新增夜间交易时段为美东时间21时至次日4时，20时到21时仍暂停交易。",
+          "sources": [
+            {
+              "name": "纳斯达克｜12月4日交易成员通知",
+              "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
+            },
+            {
+              "name": "美国证交会｜23小时交易批准文件",
+              "url": "https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105199.pdf"
+            },
+            {
+              "name": "上交所｜2026年交易规则",
+              "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/exchange/c/c_20260424_10816482.shtml"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/NASDAQ_stock_market_display.jpg",
+            "credit": "资料图：纽约时报广场纳斯达克行情显示屏｜bfishadow / Flickr via Wikimedia Commons / CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "夜间交易时段",
+              "type": "term",
+              "explanation": "新时段加在现有盘前、常规盘和盘后交易之外，按北京时间为上午10时至下午5时。它不改变美东时间16时的常规盘收盘，夜间成交也不等于当日官方收盘价。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "现行上交所规则下，沪市股票连续竞价为北京时间9时30分至11时30分、13时至14时57分，随后是收盘集合竞价。沪市股票竞价集中在本地白天，不像纳斯达克这次会新增覆盖中国白天的美股夜盘。"
+            }
+          ]
+        },
+        {
+          "headline": "全球食品商品价格11月环比下跌1.3%，糖价回落",
+          "importance": "routine",
+          "summary": "联合国粮农组织12月4日公布，11月食品价格指数降至132.0点，较10月下跌1.3%，但仍比去年同月高5.4%。糖价指数环比下跌9.7%，谷物指数环比下跌2.8%，而大米指数上涨4.8%。",
+          "sources": [
+            {
+              "name": "联合国粮农组织｜11月食品价格公告",
+              "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en"
+            },
+            {
+              "name": "中国国家统计局｜11月下旬流通领域价格",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Zea_mays.jpg",
+            "credit": "资料图：不同品种玉米｜Keith Weller / USDA Agricultural Research Service / 公有领域"
+          },
+          "glossary": [
+            {
+              "term": "粮农组织食品价格指数",
+              "type": "term",
+              "explanation": "该指标综合衡量国际交易中谷物、植物油、乳品、肉类和食糖五类商品的报价。它不是超市食品价格指数，大米上涨也不妨碍整体指数被玉米和糖的跌幅拉低。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "国家统计局监测显示，11月下旬中国流通领域二等黄玉米为每吨2146.2元，一级白砂糖为每吨5081.7元，均较11月中旬下降0.6%。同是11月商品报价，但这组是中国境内特定等级的旬度比较，不能把跌幅和国际篮子的月环比直接相比。"
+            }
+          ]
+        },
+        {
+          "headline": "加拿大11月失业率降至6.4%，就业增加约2.4万人",
+          "importance": "routine",
+          "summary": "加拿大统计局12月4日公布，11月失业率比10月下降0.3个百分点，少了约5.7万人找工作。就业人数净增约2.4万人，其中全职增加约4.7万人，兼职减少约2.3万人。",
+          "sources": [
+            {
+              "name": "加拿大统计局｜11月劳动力调查",
+              "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+            },
+            {
+              "name": "中国国家统计局｜10月国民经济与调查失业率",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261116_1965844.html"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Tunney%27s_Pasture.jpg",
+            "credit": "资料图：渥太华塔尼牧场政府办公区｜Robkelk / Wikimedia Commons / 公有领域"
+          },
+          "glossary": [
+            {
+              "term": "劳动参与率",
+              "type": "concept",
+              "explanation": "劳动参与率把正在工作及正在找工作的人加在一起，再与相应年龄人口比较。停止找工作的人不再计入失业人口，所以解读失业率下降时也要看就业和劳动参与情况。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "国家统计局公布的10月中国城镇调查失业率为5.1%，较9月下降0.1个百分点。这里只作近期背景，加拿大是11月全国口径，中国是10月城镇口径，不能把两者差额当成可比值。"
+            }
+          ]
+        },
+        {
+          "headline": "欧元区10月实际零售量环比回升0.4%",
+          "importance": "routine",
+          "summary": "欧盟统计局12月4日初估，欧元区10月零售量在扣除价格因素、做季节调整后环比增长0.4%，9月为下降0.7%。欧盟整体同期环比增长0.3%，欧元区10月同比增长0.1%。",
+          "sources": [
+            {
+              "name": "欧盟统计局｜10月零售量初估",
+              "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/4-04122026-ap"
+            },
+            {
+              "name": "中国国家统计局｜10月消费品零售",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261116_1965839.html"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Carrefour_Market.jpg",
+            "credit": "资料图：法国家乐福Market超市｜MathildePVD / Wikimedia Commons / CC0 1.0"
+          },
+          "glossary": [
+            {
+              "term": "实际零售量",
+              "type": "term",
+              "explanation": "统计机构用价格指数从零售额中剔除价格变化，估计货品销售量的变动。这样就不会把单纯涨价造成的销售额增加当成销量回升。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国国家统计局公布的10月社会消费品零售总额季调环比增长0.02%。月份与环比频率相同，但中国指标包含餐饮、使用名义金额，不能直接与欧元区实际零售量对比。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "美国众院公开黄仁勋闭门证词，情报委员会确认下周另开保密听证",
+          "importance": "notable",
+          "summary": "美国当地12月4日，众议院外交委员会和中国问题特别委员会公布英伟达首席执行官黄仁勋12月1日的闭门宣誓问答笔录，内容涉及向新加坡客户Megaspeed销售芯片及去向核查。众议院情报委员会另确认他定于12月10日出席保密听证，公开笔录本身不等于国会已作出违规认定。",
+          "sources": [
+            {
+              "name": "美国众议院外交委员会：发布笔录",
+              "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"
+            },
+            {
+              "name": "美国众议院情报委员会：确认听证",
+              "url": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Jensen_Huang_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_%281%29.jpg/960px-Jensen_Huang_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_%281%29.jpg",
+            "credit": "资料图：黄仁勋出席2025年CES展会。Pronoia / Wikimedia Commons，CC0 1.0"
+          },
+          "glossary": [
+            {
+              "term": "闭门宣誓问答笔录",
+              "type": "term",
+              "explanation": "国会调查中，证人可在非公开场合宣誓答问，委员会随后可视情况对外公布笔录。这次公开的是12月1日的众院问答，不是12月3日公开举行的参院银行委员会听证。"
+            },
+            {
+              "term": "芯片终端用户审查",
+              "type": "concept",
+              "explanation": "出口合规不仅看直接买家，还需要核查最终使用方以及货物是否会被转售至受限制的地点。披露一份证词可以让公众检查问答原文，但不能替代监管调查或最终认定。"
+            }
+          ]
+        },
+        {
+          "headline": "台积电在亚利桑那州动工建设第五座晶圆厂，AMD确认后续在当地用2纳米制程",
+          "importance": "notable",
+          "summary": "台积电12月4日在美国凤凰城举行第五座先进晶圆厂的动工仪式，并为扩建后的南园区揭幕，新厂并未投产。AMD同日表示已在台积电亚利桑那厂完成第五代EPYC服务器处理器的验证，计划在当地用2纳米制程生产第六代。",
+          "sources": [
+            {
+              "name": "台积电：亚利桑那扩产公告",
+              "url": "https://pr.tsmc.com/english/news/3358"
+            },
+            {
+              "name": "AMD：处理器验证与生产计划",
+              "url": "https://newsroom.amd.com/news/amd-tsmc-build-future-advanced-computing-america/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/231105-1_TSMC_Fab_21_construction.jpg/960px-231105-1_TSMC_Fab_21_construction.jpg",
+            "credit": "资料图：2023年台积电凤凰城Fab 21施工场地，并非本次第五座厂房。Hunter Trick（TrickHunter）/ Wikimedia Commons，CC BY-SA 4.0"
+          },
+          "glossary": [
+            {
+              "term": "晶圆代工",
+              "type": "concept",
+              "explanation": "晶圆代工企业根据客户的设计，在硅片上制造大量芯片。厂房动工之后还要安装设备、调试工艺并验证良率，不能把建设进度等同于产能已经可用。"
+            },
+            {
+              "term": "2纳米制程",
+              "type": "term",
+              "explanation": "2纳米是芯片制造商给一代工艺取的名称，不表示芯片上的每个部件都只有2纳米宽。它通常用于区分晶体管结构、单位面积可容纳的元件密度，以及性能和功耗。"
+            }
+          ]
+        },
+        {
+          "headline": "港大与浙大团队展示可在室温做组合优化的全模拟芯片",
+          "importance": "routine",
+          "summary": "香港大学12月4日介绍了与浙江大学合作、发表于《科学》的原型：研究者把组合优化题转成电路问题，由忆阻器网络在室温下求解。团队已制成可处理96个变量的原型；报告中针对800个节点的速度与能耗结果来自电路仿真，并非实物芯片实测。",
+          "sources": [
+            {
+              "name": "香港大学电机电子工程系",
+              "url": "https://ece.hku.hk/hku-engineering-researchers-unveil-room-temperature-compute-in-physics-memristor-chip-in-science-for-ultrafast-energy-efficient-combinatorial-optimisation/"
+            },
+            {
+              "name": "《科学》论文",
+              "url": "https://www.science.org/doi/10.1126/science.aec3435"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/University_of_Hong_Kong.jpg/960px-University_of_Hong_Kong.jpg",
+            "credit": "资料图：香港大学本部大楼，不是芯片照片。Baycrest / Wikimedia Commons，CC BY-SA 2.5"
+          },
+          "glossary": [
+            {
+              "term": "忆阻器",
+              "type": "term",
+              "explanation": "忆阻器是一种导电能力会随过去施加的电信号而变化的元件。研究者可用它保存电路内部的状态，让计算和存储在同一电路中完成。"
+            },
+            {
+              "term": "组合优化",
+              "type": "concept",
+              "explanation": "组合优化是在大量离散方案里寻找最符合目标与约束的一项，例如从不同搭配中找出成本最低的安排。随着变量增多，潜在组合会快速增加，因此小规模原型的结果不能直接外推到大型实际任务。"
+            }
+          ]
+        },
+        {
+          "headline": "WhatsApp在欧洲开始开放跨应用群聊，Balsio率先接入",
+          "importance": "routine",
+          "summary": "Meta在12月4日宣布，欧洲地区已启用第三方聊天的WhatsApp用户将陆续可以与支持的其他应用用户创建或加入群聊，交换文字、照片、文件和语音消息。Balsio是首个接入群聊的外部应用，这项功能须用户主动开启。",
+          "sources": [
+            {
+              "name": "Meta：欧洲跨应用群聊",
+              "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/"
+            },
+            {
+              "name": "欧盟委员会：消息互通规则",
+              "url": "https://digital-markets-act.ec.europa.eu/businesses-portal/messaging-interoperability_en"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/WhatsApp_icon.jpg",
+            "credit": "资料图：手机上的WhatsApp标识，并非新功能界面。microsiervos / Wikimedia Commons，CC BY 2.0"
+          },
+          "glossary": [
+            {
+              "term": "《数字市场法》第7条",
+              "type": "term",
+              "explanation": "欧盟要求被指定为守门人的即时通信服务在满足条件时向第三方提供互通能力，防止用户仅因联系人集中在一个平台而难以换用其他服务。开放义务按功能分阶段落实，个人消息、群聊和语音或视频通话不必同一时间开放。"
+            },
+            {
+              "term": "跨应用群聊",
+              "type": "concept",
+              "explanation": "跨应用群聊可以让成员各用自己原有的通信软件进入同一个群，不必把所有人迁到一个平台。这与链接邀请不同：参与前仍需要两边应用已接入互通，并由用户决定是否开启或允许他人邀请。"
+            }
+          ]
+        },
+        {
+          "headline": "ARC推理竞赛公布成绩，四支队伍在封闭图形题测试中超过85%",
+          "importance": "routine",
+          "summary": "ARC Prize基金会12月4日公布，四支队伍在限制算力和禁止联网的ARC-AGI-2非公开题集测试中超过85%，第一名得分91.25%，四队均公开了方案。另一项需要在互动环境摸索规则的ARC-AGI-3竞赛由Tufa Labs以72.56%居首，两项成绩不能互相替代。",
+          "sources": [
+            {
+              "name": "ARC Prize基金会：结果与分析",
+              "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+            },
+            {
+              "name": "ARC Prize基金会：竞赛成绩",
+              "url": "https://arcprize.org/competitions/2026"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Rubik_Cube.jpg/500px-Rubik_Cube.jpg",
+            "credit": "资料图：色块规则益智玩具魔方，与本次竞赛题目不同。Gaurav Dhwaj Khadka / Wikimedia Commons，CC BY-SA 4.0"
+          },
+          "glossary": [
+            {
+              "term": "ARC-AGI-2",
+              "type": "term",
+              "explanation": "这套基准先给出几组色块网格的输入和答案，让参赛系统自己推断变换规则，再补出新网格。它测量的是一类抽象图形推理任务，并不能单凭一个成绩判断系统已具备人类水平的通用智能。"
+            },
+            {
+              "term": "非公开测试题集",
+              "type": "concept",
+              "explanation": "主办方把部分答案与题目保留给评测，以检查参赛方案能否处理没有见过的题型。排行榜还规定竞赛的可用算力以及能否联网，不能把这个受限成绩和其他条件下的公开演示直接比较。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "南部非洲九国在马塞卢提出儿童网络保护宣言",
+          "summary": "12月5日，南部非洲九国在莱索托首都马塞卢举行的地区儿童日活动上提出共同宣言，把儿童网络安全列为政策优先事项。宣言收录了儿童代表的意见：他们希望能安全使用网络和人工智能，遇到伤害时也能获得尊重隐私的帮助。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "联合国儿童基金会：《马塞卢宣言》",
+              "url": "https://www.unicef.org/zambia/reports/maseru-declaration-regional-world-childrens-day-2026"
+            },
+            {
+              "name": "图片原页",
+              "url": "https://commons.wikimedia.org/wiki/File:Maseru_Panorama_1-2007.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Maseru_Panorama_1-2007.jpg/1280px-Maseru_Panorama_1-2007.jpg",
+            "credit": "莱索托首都马塞卢资料图，摄于2007年。Netroamer / Wikimedia Commons，CC BY 3.0。"
+          },
+          "glossary": [
+            {
+              "term": "《马塞卢宣言》",
+              "type": "term",
+              "explanation": "这是九个参会政府共同发布的政策文件，不是已经生效的区域性法律。正文在政府承诺之前用了两页呈现儿童和青年自己的意见。"
+            },
+            {
+              "term": "儿童友好型求助",
+              "type": "concept",
+              "explanation": "儿童代表希望遭遇网络伤害后能向可信任的成人求助，而不必担心被责备或被禁止使用技术。他们也要求能获得保护隐私的心理、法律与健康支持。"
+            }
+          ]
+        },
+        {
+          "headline": "哥本哈根纸岛启用市立水文化馆",
+          "summary": "12月5日，丹麦哥本哈根纸岛的KAI水文化馆开门迎客，日本隈研吾事务所参与设计，馆内设十座水池和举办活动的公共空间。与港湾直接相连的游泳和浸水区不在此次开放范围内，预计2027年初启用。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "哥本哈根市KAI：开放通告",
+              "url": "https://kai.kk.dk/en/front-page/press/press-package-december-5th-2026/copenhagens-new-water-culture-house-kai-opens-its-doors"
+            },
+            {
+              "name": "图片原页",
+              "url": "https://commons.wikimedia.org/wiki/File:Christianshavn_(%C3%B8)._Papir%C3%B8en._K%C3%B8benhavn._2025._Foto_Hans_Christian_Hansen.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Christianshavn_%28%C3%B8%29._Papir%C3%B8en._K%C3%B8benhavn._2025._Foto_Hans_Christian_Hansen.jpg/960px-Christianshavn_%28%C3%B8%29._Papir%C3%B8en._K%C3%B8benhavn._2025._Foto_Hans_Christian_Hansen.jpg",
+            "credit": "哥本哈根纸岛资料图，摄于2025年。Hans Christian Hansen（XYZA-2400）/ Wikimedia Commons，CC0 1.0。"
+          },
+          "glossary": [
+            {
+              "term": "纸岛",
+              "type": "term",
+              "explanation": "这座人工岛的正式名称是克里斯蒂安斯霍尔姆，位于哥本哈根港内。这里曾用作纸张仓储，因此得了“纸岛”的俗称。"
+            },
+            {
+              "term": "KAI水文化馆",
+              "type": "org",
+              "explanation": "这是把水上运动、儿童戏水和文化活动放在同一建筑里的市立公共设施。日本隈研吾事务所2017年赢得设计竞赛，馆体上部的五座砖塔借鉴了港口历史仓库。"
+            }
+          ]
+        },
+        {
+          "headline": "英国盖特威克与曼彻斯特机场新增非接触式入境闸机",
+          "summary": "英国边境部门12月4日更新指引，盖特威克和曼彻斯特机场已加入非接触式入境闸机试行地点。部分符合条件的旅客可不把护照放上读卡器即可完成核验，但仍必须携带有效护照。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英国边境部门：非接触式入境指引",
+              "url": "https://www.gov.uk/government/publications/getting-through-the-uk-border-faster/contactless-travel-using-egates"
+            },
+            {
+              "name": "图片原页",
+              "url": "https://commons.wikimedia.org/wiki/File:GAT_South_eGates.JPG"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/GAT_South_eGates.JPG/960px-GAT_South_eGates.JPG",
+            "credit": "盖特威克机场南航站楼旧款自助闸机资料图，非本次新设备。Elliott Killingbeck / Wikimedia Commons，CC BY-SA 3.0。"
+          },
+          "glossary": [
+            {
+              "term": "非接触式入境闸机",
+              "type": "term",
+              "explanation": "这类闸机会拍摄面部图像并比对身份，而不必先把护照放上读卡器。无法完成比对时，旅客仍需读护照或接受人工核验。"
+            },
+            {
+              "term": "入境闸机资格",
+              "type": "concept",
+              "explanation": "可以使用普通电子闸机，不代表一定可以免放护照。新功能向部分国籍的合资格旅客开放，英国边境部门也说明，现有身份和安全审查并未取消。"
+            }
+          ]
+        },
+        {
+          "headline": "英国为长期任职的志愿治安法官设立勋章",
+          "summary": "英国司法部12月5日宣布，为服务超过20年的在任治安法官颁发长期服务勋章，满30年和40年可获额外绶带扣。英格兰和威尔士以外，苏格兰、马恩岛、直布罗陀与福克兰群岛的对应志愿司法人员也纳入。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英国司法部：长期服务勋章",
+              "url": "https://www.gov.uk/government/news/new-medal-to-recognise-decades-of-invaluable-service-by-magistrates"
+            },
+            {
+              "name": "图片原页",
+              "url": "https://commons.wikimedia.org/wiki/File:Entrance_to_Westminster_Magistrates%27_Court%2C_March_2025.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Entrance_to_Westminster_Magistrates%27_Court%2C_March_2025.jpg/960px-Entrance_to_Westminster_Magistrates%27_Court%2C_March_2025.jpg",
+            "credit": "伦敦威斯敏斯特治安法院入口资料图，摄于2025年。Mike Peel（www.mikepeel.net）/ Wikimedia Commons，CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "志愿治安法官",
+              "type": "term",
+              "explanation": "英格兰和威尔士的这类法官是不领薪的志愿者，依规定参与基层案件审理。其工作可涉及刑事、青少年与家庭案件，并不等同于专职法官。"
+            },
+            {
+              "term": "绶带扣",
+              "type": "concept",
+              "explanation": "绶带扣附在勋章绶带上，用来区分同一种勋章的额外荣誉。此处分别标记30年和40年服务，不是两种独立的新勋章。"
+            }
+          ]
+        },
+        {
+          "headline": "京都文人画展纪念池大雅逝世250周年",
+          "summary": "京都文化博物馆12月5日开启纪念池大雅逝世250周年的展览，展至2027年2月14日。展览包括京都府藏《柳下童子图屏风》，并带入文人画影响下的其他京都画家作品。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "京都文化博物馆：《大雅与京都的文人画》",
+              "url": "https://www.bunpaku.or.jp/exhi_sogo_post/20261205-20270214/"
+            },
+            {
+              "name": "图片原页",
+              "url": "https://commons.wikimedia.org/wiki/File:MET_DP-14063-016.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/MET_DP-14063-016.jpg",
+            "credit": "池大雅《山水与汉诗对联》（暂译），大都会艺术博物馆藏作资料图，非本次展品。The Metropolitan Museum of Art / Wikimedia Commons，CC0 1.0。"
+          },
+          "glossary": [
+            {
+              "term": "池大雅",
+              "type": "person",
+              "explanation": "池大雅是江户时代在京都活动的画家，以山水和书法闻名。他的部分作品把汉诗与山水并置，体现了中国文人传统在日本的影响。"
+            },
+            {
+              "term": "文人画",
+              "type": "concept",
+              "explanation": "这一传统把绘画与诗文、书法相联系，重视作者在笔墨中的个性表达。日本文人画家借鉴中国绘画，也把这种笔墨用于本地景物与交游场合。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "马尔尚北京短池世锦赛打破男子400米混合泳世界纪录",
+          "summary": "12月5日，法国选手莱昂·马尔尚以3分52秒23夺得北京短池游泳世锦赛男子400米个人混合泳冠军，把原世界纪录缩短2秒10。女子同项比赛中，中国选手于子迪以4分22秒65摘银并刷新亚洲纪录，澳大利亚选手珍娜·福雷斯特夺冠。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "世界泳联：12月5日晚场赛果",
+              "url": "https://www.worldaquatics.com/news/4619262/beijing-2026-live-reporting-from-day-five-evening-session"
+            },
+            {
+              "name": "世界泳联：赛事资料",
+              "url": "https://www.worldaquatics.com/competitions/5052/world-aquatics-swimming-championships-25m-2026"
+            },
+            {
+              "name": "维基共享资源：照片出处",
+              "url": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Marchand_-_JO_2024.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/L%C3%A9on_Marchand_-_JO_2024.jpg/960px-L%C3%A9on_Marchand_-_JO_2024.jpg",
+            "credit": "马尔尚在巴黎奥运会获得400米个人混合泳冠军后的资料图，非北京赛场。JME91800 / Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "短池世锦赛",
+              "type": "term",
+              "explanation": "短池使用25米泳池，与奥运游泳所用的50米长池不同。同样游400米，短池的转身更多，两个池长的纪录分开统计。"
+            },
+            {
+              "term": "个人混合泳",
+              "type": "term",
+              "explanation": "一名选手按蝶泳、仰泳、蛙泳、自由泳的顺序完成全程。400米项目每种泳姿各游100米，既考验各泳姿速度，也考验体力分配。"
+            }
+          ]
+        },
+        {
+          "headline": "哈贾尔在阿布扎比拿到F1生涯首个杆位",
+          "summary": "12月5日，红牛车手伊萨克·哈贾尔在F1阿布扎比排位赛最后一节跑出1分23秒956，以0.117秒优势击败梅赛德斯车手基米·安东内利。另一位梅赛德斯车手乔治·拉塞尔排第三，赛季收官正赛定于12月6日举行。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "国际汽联：排位赛战报",
+              "url": "https://api.fia.com/news/f1-hadjar-takes-maiden-pole-abu-dhabi-ahead-antonelli-and-russell"
+            },
+            {
+              "name": "F1官方：排位成绩",
+              "url": "https://www.formula1.com/en/results/2026/races/1302/united-arab-emirates/qualifying"
+            },
+            {
+              "name": "维基共享资源：照片出处",
+              "url": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Red_Bull_-_Isack_Hadjar_-_FP1.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2026_Chinese_GP_-_Red_Bull_-_Isack_Hadjar_-_FP1.jpg/960px-2026_Chinese_GP_-_Red_Bull_-_Isack_Hadjar_-_FP1.jpg",
+            "credit": "哈贾尔驾驶红牛赛车参加2026年上海站练习赛的资料图，非本场排位。Liauzh / Wikimedia Commons，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "杆位",
+              "type": "term",
+              "explanation": "指正赛发车格的第一位，通常由排位赛最快车手获得。拿到杆位不等于赢得正赛，也不直接带来积分。"
+            },
+            {
+              "term": "Q3",
+              "type": "term",
+              "explanation": "这是排位赛最后一节，本场由前两节晋级的十名车手争前十名。最终排名看各车手在这一节跑出的最快有效单圈，不是把三节圈速相加。"
+            }
+          ]
+        },
+        {
+          "headline": "北极极夜里，海冰下仍住着丰富的浮游动物",
+          "summary": "德国阿尔弗雷德·魏格纳研究所12月4日介绍一项基于八个月采样的新研究：北冰洋中部海冰下约50米以内，在极夜食物匮乏时仍有种类丰富的浮游动物。样本显示，冰下区域在冬季可作避难处，一些原生活在更深处的物种也会在此时上移。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "阿尔弗雷德·魏格纳研究所：12月4日研究说明",
+              "url": "https://www.awi.de/en/about-us/service/press/single-view/zooplankton-in-der-arktis-ueberleben-in-der-polarnacht.html"
+            },
+            {
+              "name": "Nature Ecology & Evolution：研究论文",
+              "url": "https://doi.org/10.1038/s41559-026-03220-0"
+            },
+            {
+              "name": "维基共享资源：照片出处",
+              "url": "https://commons.wikimedia.org/wiki/File:20191011_MOSAiCLeg1_StefanHendricks_028.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/20191011_MOSAiCLeg1_StefanHendricks_028.jpg/960px-20191011_MOSAiCLeg1_StefanHendricks_028.jpg",
+            "credit": "2019年MOSAiC考察队在极星号旁架设冰上营地的资料图，非极夜冰下画面。Stefan Hendricks / Alfred Wegener Institute / Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "MOSAiC北极考察",
+              "type": "term",
+              "explanation": "这次国际考察自2019年开始，以德国破冰船极星号为基地，随北冰洋海冰漂移观测。跨季节驻留让研究者能在昼夜节律差异明显的时段采到可比较的样本。"
+            },
+            {
+              "term": "冰下浮游动物",
+              "type": "term",
+              "explanation": "它们包括桡足类等小动物，是鱼类和其他海洋动物食物链的一环。极夜时冰藻与浮游植物稀少，一些种类靠之前储存的能量和更灵活的食谱越冬。"
+            }
+          ]
+        },
+        {
+          "headline": "澳大利亚研究把韦尔德山稀土母岩成因指向古大陆裂解",
+          "summary": "12月4日发表的研究把西澳大利亚韦尔德山稀土矿床的母岩侵入时间定在约20.747亿年前。年代与古地磁证据支持大陆裂解触发岩浆形成的解释，而不是此前提出的地幔柱解释。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "苏黎世联邦理工学院：合著论文与摘要",
+              "url": "https://www.research-collection.ethz.ch/entities/publication/0eef4623-82e5-4480-a255-851407795a2f"
+            },
+            {
+              "name": "科廷大学：研究说明",
+              "url": "https://www.curtin.edu.au/news/media-release/australias-largest-rare-earth-deposit-tied-to-ancient-continental-breakup/"
+            },
+            {
+              "name": "维基共享资源：照片出处",
+              "url": "https://commons.wikimedia.org/wiki/File:Carbonatite.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Carbonatite.jpg/960px-Carbonatite.jpg",
+            "credit": "巴西雅库皮兰加碳酸岩标本资料图，并非韦尔德山样本。Eurico Zimbres / Wikimedia Commons，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "碳酸岩",
+              "type": "term",
+              "explanation": "它是由岩浆结晶形成、富含碳酸盐矿物的岩石，并非沉积成因的普通石灰岩。一些大型稀土矿床以它为母岩，但判定母岩年龄不等于判定后续稀土富集的时间。"
+            },
+            {
+              "term": "古地磁",
+              "type": "term",
+              "explanation": "岩石中的磁性矿物形成时可以记录早期地磁场方向。把这种记录与岩石年龄结合，研究者可比较古老大陆块当时的位置与运动。"
+            }
+          ]
+        },
+        {
+          "headline": "好奇号新图：原本拍降落的相机从车底记录火星地表",
+          "summary": "美国航天局12月4日公开好奇号火星车12月2日行进约24米后拍下的地表照片，画面横跨约92厘米。这台车底相机原为录下着陆过程而设计，如今也用固定视角记录车轮经过的岩层和裂隙。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "美国航天局：好奇号任务日志和照片",
+              "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
+            }
+          ],
+          "image": {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg",
+            "credit": "好奇号车底相机12月2日于火星拍摄，右下方可见左前轮的一部分。NASA/JPL-Caltech/MSSS。"
+          },
+          "glossary": [
+            {
+              "term": "火星降落成像仪（MARDI）",
+              "type": "term",
+              "explanation": "这是好奇号车身下方朝地面拍摄的相机，着陆时曾拍下逐渐接近的火星地表。它也能在途中连续取景，重叠的画面可拼成一条沿行车路线的影像。"
+            },
+            {
+              "term": "火星日（sol）",
+              "type": "term",
+              "explanation": "火星上的一个太阳日约为24小时39分，比地球的一天略长。好奇号以着陆后的火星日编号编排任务，照片中的Sol 5091即任务第5091个火星日。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "罗马独立电影节公布长片获奖名单，两部意德电影获奖",
+          "summary": "第25届罗马独立电影节在当地时间12月4日闭幕，主办方次日公布名单：洛里斯·迪·帕斯夸莱执导的《朋克国度》（暂译）获最佳意大利长片，施特拉·玛丽·马尔克特执导的《不用谢》（暂译）获最佳国际长片。评委分别肯定前者用反乌托邦呈现社会矛盾，以及后者对青春期、友情与自主选择的刻画。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "罗马独立电影节",
+              "url": "https://riff.it/miglior-lungometraggio-italiano-punk-state-di-loris-di-pasquale-miglior-lungometraggio-internazionale-thanks-for-nothing-di-stella-marie-markert-media-salles-award-the-women-exhibitors/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Roma_Cinema_Nuovo_Aquila.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Roma_Cinema_Nuovo_Aquila.jpg",
+            "credit": "罗马新鹰电影院外景（资料图）；Blackcat / Wikimedia Commons，CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "罗马独立电影节",
+              "explanation": "这项电影节在罗马举行，本届是第25届。竞赛除了长片，也分别评选纪录片和短片，不能用一个奖项代表全部获奖作品。",
+              "type": "term"
+            },
+            {
+              "term": "意大利长片与国际长片",
+              "explanation": "主办方把这两个单元分别评奖，两个奖并非总冠军和亚军。本届国际长片奖得主来自德国，意大利长片奖则颁给意大利影片。",
+              "type": "term"
+            }
+          ]
+        },
+        {
+          "headline": "阿娃·杜威内纪录片《第十四修正案》上线",
+          "summary": "阿娃·杜威内执导的《第十四修正案》（暂译）于12月4日在Netflix上线，继11月27日美国与英国部分影院上映后扩大了观看渠道。影片结合档案与逾50次访谈，回顾美国宪法第十四修正案百余年来引发的公民身份与平等保护之争。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Netflix Tudum",
+              "url": "https://www.netflix.com/tudum/articles/14th-release-date-news"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Ava_DuVernay_2018.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ava_DuVernay_2018.jpg",
+            "credit": "阿娃·杜威内2018年接受采访（资料图）；MTV International / Wikimedia Commons，CC BY 3.0。"
+          },
+          "glossary": [
+            {
+              "term": "阿娃·杜威内",
+              "explanation": "她在2016年拍过聚焦美国监禁制度的纪录片《第十三修正案》。十年后她沿用以宪法条款为切口的方法，将焦点转到公民身份和平等保护。",
+              "type": "person"
+            },
+            {
+              "term": "美国宪法第十四修正案",
+              "explanation": "这项内战后的修正案是美国公民身份和法律平等保护的重要宪法依据。影片关心的是这些条文如何在不同历史时期被解释和争论，不是宣布法律发生新变化。",
+              "type": "term"
+            }
+          ]
+        },
+        {
+          "headline": "堺雅人主演电影《VIVANT 25》在日本上映",
+          "summary": "由堺雅人主演、福泽克雄执导的《VIVANT 25》于12月4日在日本院线上映，延续同名电视剧的故事。阿部宽、二阶堂富美等剧集演员也出现在电影阵容中。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "东宝",
+              "url": "https://www.toho.co.jp/movie/goods/pvivant_25/index.html"
+            },
+            {
+              "name": "片方补充资料",
+              "url": "https://vivant.toho-movie.jp/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Masato_Sakai_International_Drama_Festival_in_Tokyo_2014_2.png"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Masato_Sakai_International_Drama_Festival_in_Tokyo_2014_2.png",
+            "credit": "堺雅人在2014年东京国际电视剧节（资料图）；日本总务省 / Wikimedia Commons，CC BY 4.0（裁切版）。"
+          },
+          "glossary": [
+            {
+              "term": "堺雅人",
+              "explanation": "他是《半泽直树》的主演，在《VIVANT》里饰演商社职员乃木忧助。电影中他继续饰演这一角色。",
+              "type": "person"
+            },
+            {
+              "term": "《VIVANT》电视剧",
+              "explanation": "TBS把该剧放在周日晚间的“日曜剧场”播出，故事从一笔误汇的款项展开。电影是既有电视剧故事的延续，并非翻拍外国同名电影。",
+              "type": "term"
+            }
+          ]
+        },
+        {
+          "headline": "《药屋少女的呢喃》首部剧场版公布最终预告",
+          "summary": "片方12月5日发布《药屋少女的呢喃：亡妃的秘宝》（暂译）最终预告，并公布22位作家参与的应援插画企划。该系列首部剧场版定于12月11日在日本上映，包含同步开画的IMAX场次。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "《药屋少女的呢喃》动画官网",
+              "url": "https://kusuriyanohitorigoto.jp/news/3629/"
+            },
+            {
+              "name": "片方补充资料",
+              "url": "https://kusuriyanohitorigoto.jp/news/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Toho_Cinemas_Shinjuku_(53086454608).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Toho_Cinemas_Shinjuku_%2853086454608%29.jpg/1280px-Toho_Cinemas_Shinjuku_%2853086454608%29.jpg",
+            "credit": "东京东宝新宿影院（资料图，未指其为影片活动现场）；Dick Thomas Johnson / Wikimedia Commons，CC BY 2.0。"
+          },
+          "glossary": [
+            {
+              "term": "《药屋少女的呢喃》",
+              "explanation": "这部作品源自日向夏所写小说，围绕擅长药理的猫猫破解疑案展开。首部剧场版由日向夏提供原创故事构想，不是把已经播出的电视剧集剪成电影。",
+              "type": "term"
+            },
+            {
+              "term": "IMAX同步开画",
+              "explanation": "这些场次是在日本普通场次上映当天一并开放的，不是提前上映。具体是否有IMAX场及放映时间，以当地影院排片为准。",
+              "type": "term"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "莫言、郝景芳等作家的小说在日本结集，主题是家庭与日常",
+          "summary": "集英社12月4日推出《中国现代文学选集：家庭与生活》（暂译），收录莫言、郝景芳、毕飞宇、梁鸿、双雪涛等作家的12篇作品。选集从家族史、亲子冲突和老年婚恋等角度，呈现几代人的生活与照护压力。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "日本集英社：中国现代文学选集特设页",
+              "url": "https://lp.shueisha.co.jp/cclg/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Mo_Yan_12_2012.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mo_Yan_12_2012.jpg",
+            "credit": "莫言2012年资料照；Bengt Nyman／维基共享资源，CC BY 2.0。"
+          },
+          "glossary": [
+            {
+              "term": "中国现代文学选集",
+              "type": "term",
+              "explanation": "集英社把中国当代中短篇按主题编成五卷日译选集，这一本是第二卷。卷与卷之间换主题，并非按作家或年代顺序编排。"
+            },
+            {
+              "term": "郝景芳",
+              "type": "person",
+              "explanation": "郝景芳是中国小说作者，作品《北京折叠》获过雨果奖最佳中短篇小说奖。这次的日文选集并不限定文类，所以科幻小说作者也和其他作家一同入选。"
+            }
+          ]
+        },
+        {
+          "headline": "陆秋槎、梁清散的后宫科幻小说在日本结集",
+          "summary": "日本新岛屿出版社的《中华后宫科幻选集》12月5日在书店发售。书中既收入陆秋槎的同名题篇和梁清散的《改道》日译，也有以宫廷为背景的日本原创科幻作品。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "出版社供稿：日本出版书志数据库",
+              "url": "https://www.hanmoto.com/bd/isbn/9784909735249"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Forbidden_City_Beijing_China.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Forbidden_City_Beijing_China.jpg",
+            "credit": "北京故宫资料照，用于说明宫廷题材，并非书中具体场景；Philip Nalangan／维基共享资源，CC BY 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "陆秋槎",
+              "type": "person",
+              "explanation": "陆秋槎以推理小说出道，后来也写科幻。选集的日文题目取自他的一篇作品，不表示整本书都是他一人所著。"
+            },
+            {
+              "term": "大惠和实",
+              "type": "person",
+              "explanation": "大惠和实把这两位中国作家的小说译为日语。在这部选集中，中文小说译本与日本作者直接用日语写的作品并列。"
+            }
+          ]
+        },
+        {
+          "headline": "马纳拉谈起为何把《玫瑰的名字》画成漫画",
+          "summary": "瓜达拉哈拉国际书展12月4日发布活动回顾，意大利漫画家米洛·马纳拉在与读者见面时说，他起初对改编有所顾虑，后来经翁贝托·埃科的子女劝说才接手。两卷漫画早已有中文版，本次是书展对谈与签售。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展：马纳拉对谈回顾",
+              "url": "https://www.fil.com.mx/ingles/prensa/boletin.asp?id=3445&ids=3"
+            },
+            {
+              "name": "大块文化：两卷中文版",
+              "url": "https://www.locuspublishing.com/book/detail/11214"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Milo_Manara._37_Comic_Barcelona.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Milo_Manara._37_Comic_Barcelona.jpg",
+            "credit": "马纳拉在2019年巴塞罗那漫画展的资料照，非瓜达拉哈拉现场；Ferran Cornellà／维基共享资源，CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "翁贝托·埃科",
+              "type": "person",
+              "explanation": "埃科是意大利小说家和符号学学者。《玫瑰的名字》把修道院里的疑案同中世纪的知识与信仰之争写在一起。"
+            },
+            {
+              "term": "图像小说改编",
+              "type": "term",
+              "explanation": "改编者不只是给故事配插图，还要用画格、人物和场景接过文字的叙述工作。中文版出版社指出，马纳拉用山势、建筑和人物面貌把原著的修道院世界画出来。"
+            }
+          ]
+        },
+        {
+          "headline": "朱塞佩·真纳的米兰犯罪小说获意大利斯切尔巴嫩科奖",
+          "summary": "朱塞佩·真纳凭《不该回来的人》（暂译）在米兰获奖，出版社12月4日公布消息。评委看重它借犯罪小说写当代米兰的社会现实，以及书中不落俗套的系列人物。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Noir in Festival：获奖结果",
+              "url": "https://www.noirfest.com/home/giuseppe-genna-vince-il-premio-giorgio-scerbanenco/"
+            },
+            {
+              "name": "费尔特里内利出版社",
+              "url": "https://www.feltrinellieditore.it/news/2026/12/04/giuseppe-genna-vince-il-premio-scerbanenco-2026/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Giuseppe_Genna_2024.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Giuseppe_Genna_2024.jpg",
+            "credit": "朱塞佩·真纳2024年资料照；Giuseppegenna／维基共享资源，CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "斯切尔巴嫩科奖",
+              "type": "term",
+              "explanation": "这一奖项自1997年起表彰意大利犯罪小说，以作家乔治·斯切尔巴嫩科命名。本届进入最后一轮的作品一共有五部。"
+            },
+            {
+              "term": "黑色小说",
+              "type": "term",
+              "explanation": "这种犯罪小说除了写案件，也经常把社会阶层、权力和城市生活写进故事。本届评委正是从这些角度看待真纳笔下的米兰。"
+            }
+          ]
+        },
+        {
+          "headline": "巴基斯坦作家阿姆娜获美国独立图书奖总奖",
+          "summary": "Shelf Unbound 12月4日公布，杜尔·阿齐兹·阿姆娜的《碎裂》（暂译）获年度总奖。小说由女主角塔拉讲述她如何从旁遮普小镇走向拉瓦尔品第，一边力争独立生活，一边承受家庭和阶层带来的限制。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Shelf Unbound：独立图书竞赛获奖公告",
+              "url": "https://shelfmediagroup.com/in-the-media/2026-shelf-unbound-best-indie-book-competition-winners-announced/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Street_of_Lahore_(7972649).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Street_of_Lahore_%287972649%29.jpg",
+            "credit": "巴基斯坦旁遮普省拉合尔街头资料照，非小说中的城市拉瓦尔品第；Guilhem Vellut／维基共享资源，CC BY 2.0。"
+          },
+          "glossary": [
+            {
+              "term": "杜尔·阿齐兹·阿姆娜",
+              "type": "person",
+              "explanation": "阿姆娜的第一部长篇是《美国热》（暂译），曾获南亚图书奖。本次获奖的是另一部小说，叙事重心从旅居经验转回巴基斯坦的家庭和社会。"
+            },
+            {
+              "term": "Shelf Unbound独立图书竞赛",
+              "type": "org",
+              "explanation": "按组织者的说法，本届有自出版作者、小型出版社和大学出版社的作品参评。获总奖并不等同于该书拿到某个全美通行的图书奖。"
+            }
+          ]
+        },
+        {
+          "headline": "丹尼尔·克劳斯写《活死人之夜》的书获芝加哥书评奖",
+          "summary": "芝加哥书评12月3日公布，丹尼尔·克劳斯凭《被吞噬了一部分》（暂译）获本届非虚构奖。他逐场重看乔治·A·罗梅罗的《活死人之夜》，把电影分析同自己的回忆交错写在一起。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "芝加哥书评：获奖名单",
+              "url": "https://chireviewofbooks.com/2026/12/03/congratulations-to-the-winners-of-the-2026-chirby-awards/"
+            },
+            {
+              "name": "Counterpoint出版社：图书介绍",
+              "url": "https://www.counterpointpress.com/books/partially-devoured/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_(1968)_Title_Screen.png"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Night_of_the_Living_Dead_%281968%29_Title_Screen.png",
+            "credit": "乔治·A·罗梅罗1968年电影《活死人之夜》片头资料图；维基共享资源，原片在美国属公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "丹尼尔·克劳斯",
+              "type": "person",
+              "explanation": "克劳斯写小说，也写电影评论与个人经验相结合的非虚构作品。他今年拿到普利策奖的是小说《天使坠落》（暂译），和这次获奖的书不是同一本。"
+            },
+            {
+              "term": "《活死人之夜》",
+              "type": "term",
+              "explanation": "这部1968年的电影由乔治·A·罗梅罗执导，在美国现代恐怖电影史上影响深远。克劳斯把放映中的一个个场景当作线索，回看这部片怎样影响了自己。"
+            }
+          ]
+        },
+        {
+          "headline": "瓜达拉哈拉短篇小说交流会迎来第二十届，听众拿小册子同读",
+          "summary": "瓜达拉哈拉国际书展12月4日回顾该活动首场朗读，来自哥伦比亚、古巴、秘鲁和墨西哥的四位作家轮流读自己的作品。书展在现场发了选文小册子，听众可以边听边看原文。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展：第二十届短篇小说交流会",
+              "url": "https://www.fil.com.mx/prensa/boletin.asp?id=3447&ids=1"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Expo_Guadalajara.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Expo_Guadalajara.jpg",
+            "credit": "瓜达拉哈拉会展中心外观资料照，非朗读会现场；Raveonpragha／维基共享资源，作者奉献至公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "国际短篇小说作家交流会",
+              "type": "term",
+              "explanation": "它是瓜达拉哈拉国际书展的文学活动之一，以作家现场朗读和读者提问为主。今年是活动第二十届，不是书展第二十届。"
+            },
+            {
+              "term": "阿尔韦托·奇马尔",
+              "type": "person",
+              "explanation": "奇马尔是墨西哥作家，也是本场活动主持人。他在开场确认在座听众拿到了选文，再依次介绍参加朗读的作家。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "芬兰唱作人艾莉·耶尔韦莱在赫尔辛基阿拉马尔米广场演出。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Aili_J%C3%A4rvel%C3%A4_at_Ala-Malmin_tori_Aug_21%2C_2026_01.jpg/960px-Aili_J%C3%A4rvel%C3%A4_at_Ala-Malmin_tori_Aug_21%2C_2026_01.jpg",
+            "credit": "Kotivalo／维基共享资源，CC BY-SA 4.0。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Aili_J%C3%A4rvel%C3%A4_at_Ala-Malmin_tori_Aug_21,_2026_01.jpg"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "芬兰歌手苏维·泰雷斯尼斯卡手持话筒的演出资料照。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Suviterasniska.jpg",
+            "credit": "Motopark／维基共享资源，CC BY-SA 3.0。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Suviterasniska.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "一只芬兰雪兔停在林间。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Hare_in_forest.jpg/960px-Hare_in_forest.jpg",
+            "credit": "Marko Knuutila／维基共享资源，CC BY 2.0。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Hare_in_forest.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "芬兰拉普兰的一只驯鹿。",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Reindeer_in_Lapland.jpg",
+            "credit": "jill.s／维基共享资源，CC BY-SA 2.0。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Reindeer_in_Lapland.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "芬兰赫尔辛基·独立日",
+        "paragraphs": [
+          "12月6日，赫尔辛基最不必出门也能参与的独立日仪式，是在傍晚六点于窗边点亮两支蜡烛。蜡烛常用蓝白两色，和芬兰国旗同色。有人白天就带着蜡烛步行去希耶塔涅米公墓致意；傍晚，参加火炬游行的大学生也从公墓一带出发，走到市中心的参议院广场。街上和窗前都有火光，未必需要等到下雪才有节日的样子。",
+          "另一项传统发生在客厅。总统府招待会只对受邀者开放，但芬兰公共广播公司会直播迎宾握手。有人约朋友到家里一起看，从宾客排队握手看到他们穿的礼服，也有人在社交平台上讨论本地设计师的作品。今年招待会的菜单从奥兰群岛和芬兰西南部取材，端上群岛面包配腌白鱼和沙棘慕斯蛋糕。这是这一届的正式菜单，并不是家家户户都要准备的独立日食谱。",
+          "电视机里还有一项不用盯着屏幕的节目：公共广播公司安排从独立日前一天下午重播韦伊诺·林纳小说《无名士兵》（暂译）的接力朗读。原版由六十七人轮流读，持续约十八小时；这一轮播完，接着放一九五五年的同名电影。同一本小说先让人听，再让人看，和窗边的灯火一样，成了这个节日可以在家度过的一种方式。"
+        ],
+        "photos": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Finnish_Independence_Day_2015,_Senate_Square_Helsinki_01.JPG",
+            "credit": "Ninaras／维基共享资源，CC BY 4.0，2015年资料照。",
+            "caption": "独立日学生火炬游行抵达赫尔辛基参议院广场"
+          }
+        ]
+      }
+    }
+  ]
+}
