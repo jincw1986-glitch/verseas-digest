@@ -1,0 +1,1322 @@
+{
+  "date": "2026-12-07",
+  "title": "2026年12月7日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "从同步轨道看地球入夜",
+        "interpretation": "12月6日世界时00:40，美国东部静止气象卫星GOES-19记录了这张地球全圆盘图。美国东部已是前一天傍晚，画面把白昼和夜间观测放在同一个圆面上。\n\n这张图用的GeoColor并不是一台相机的一次曝光。日照区组合多个可见光波段，绿色由算法模拟；入夜区域则用红外信号呈现，可以继续分辨云团。画面里的点点城市灯光是供定位用的底图，并不是当晚实时拍到的。\n\nGOES-19随地球同步转动，始终从相近角度观察美洲及周边海洋。气象人员连着看一组这样的影像，就能跟踪大范围云带怎样移动，而不是只看某一刻的形状。",
+        "image": {
+          "path": "images/2026-12-07/goes19-geocolor.jpg",
+          "credit": "CIRA／NOAA，GOES-19 GeoColor，2026年12月6日00:40 UTC；公共气象影像。 等比缩小。"
+        },
+        "sources": [
+          {
+            "name": "NOAA：00:40 UTC当帧原图",
+            "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263400040_GOES19-ABI-FD-GEOCOLOR-1808x1808.jpg"
+          },
+          {
+            "name": "NOAA：GOES-19全圆盘与GeoColor说明",
+            "url": "https://www.star.nesdis.noaa.gov/goes/fulldisk_band.php?band=GEOCOLOR&length=12&sat=G19"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "巴里克确认巴基斯坦矿区遇袭致八人死亡，项目全面暂停",
+          "summary": "加拿大巴里克矿业在12月5日发布的公告中确认，巴基斯坦雷科迪克项目遇袭，四名员工和四名承包人员死亡。公司暂停项目的全部作业，正与巴基斯坦当局合作确认其余人员安全。",
+          "importance": "major",
+          "sources": [
+            {
+              "name": "巴里克矿业声明",
+              "url": "https://www.globenewswire.com/news-release/2026/12/05/3415952/0/en/barrick-confirms-fatalities-following-attack-at-reko-diq-project-in-pakistan.html"
+            },
+            {
+              "name": "巴里克矿业：项目资料",
+              "url": "https://www.barrick.com/English/operations/reko-diq/"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Landscape_in_Balochistan_(Pakistan).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Landscape_in_Balochistan_%28Pakistan%29.jpg/960px-Landscape_in_Balochistan_%28Pakistan%29.jpg",
+            "credit": "巴基斯坦俾路支省景观资料照，非矿区或事件现场；Umer Ghazanfar Malik，CC BY 2.0。"
+          },
+          "glossary": [
+            {
+              "term": "雷科迪克项目",
+              "type": "term",
+              "explanation": "项目位于巴基斯坦俾路支省查盖地区，是大型待开发铜金矿项目。此次暂停的是项目作业，并不意味着一座已经商业投产的矿山停止供货。"
+            },
+            {
+              "term": "巴里克矿业",
+              "type": "org",
+              "explanation": "这家总部位于加拿大的矿业公司持有该项目一半股权。其余股份由巴基斯坦联邦国有企业和俾路支省政府各持四分之一。"
+            }
+          ]
+        },
+        {
+          "headline": "冈比亚公布总统选举结果，巴罗赢得第三个任期",
+          "summary": "冈比亚独立选举委员会12月6日宣布，现任总统阿达马·巴罗赢得12月5日举行的总统选举，以309774票、约39.3%的得票率领先六名对手。主要反对党候选人乌赛努·达博随后承认败选。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/bb0f65c7554772af2c37189d6b6f079f"
+            },
+            {
+              "name": "非洲通讯社：完整票数与达博回应",
+              "url": "https://apanews.net/opposition-leader-darboe-concedes-as-barrow-wins-gambia-vote/"
+            },
+            {
+              "name": "冈比亚独立选举委员会：选举日历",
+              "url": "https://iec.gm/electoral-calendar-2026-2027/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:President_Adama_Barrow_Republic_of_The_Gambia.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/President_Adama_Barrow_Republic_of_The_Gambia.jpg",
+            "credit": "巴罗资料肖像，非本次选举现场；Yiriwabarrow，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "相对多数制",
+              "type": "term",
+              "explanation": "这次总统选举由票数最高的候选人当选，不要求过半，也不举行第二轮。七人竞争时，约39.3%的得票率就足以获胜。"
+            },
+            {
+              "term": "总统任期限制",
+              "type": "term",
+              "explanation": "冈比亚总统每届任期五年，现行宪法未设连任次数上限。美联社报道，分别于2020年和2025年推动的修改未在议会通过。"
+            }
+          ]
+        },
+        {
+          "headline": "以色列和哈马斯均确认哈马斯武装翼负责人在加沙身亡",
+          "summary": "以色列政府12月6日宣布，哈马斯武装翼负责人纳菲兹·萨比赫在加沙城遇袭身亡；路透社随后报道，哈马斯武装翼也发布声明确认其死亡。尚无消息显示双方就停火协议后续执行达成新的安排。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "以色列政府联合声明",
+              "url": "https://www.gov.il/en/pages/joint-statement-by-pm-netanyahu-and-mod-katz-6-dec-2026"
+            },
+            {
+              "name": "路透社经亚洲新闻台发布",
+              "url": "https://www.channelnewsasia.com/world/israel-hamas-chief-killed-gaza-strike-6607651"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Gaza_skyline.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Gaza_skyline.jpg",
+            "credit": "加沙城旧照，非本次事件现场；Giorgio Montersino，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "哈马斯武装翼",
+              "type": "term",
+              "explanation": "哈马斯的武装分支又称卡桑旅，并不等同于其政治领导机构。此次双方确认的是这一分支的负责人死亡。"
+            },
+            {
+              "term": "停火协议与落实",
+              "type": "term",
+              "explanation": "目前报道所说的停火协议于2025年10月达成。哈马斯认为本次事件不利于协议执行，以方对事件的解释不同，双方声明不构成新的共同安排。"
+            }
+          ]
+        },
+        {
+          "headline": "墨西哥多地抗议明年众议院选举的议席分配规则",
+          "summary": "路透社报道，12月6日墨西哥城和其他数十个城市有数千人参加示威，反对他们认为有利于执政党莫雷纳党的议席分配规则。争议涉及2027年众议院选举中200个按比例代表制产生的席位，墨西哥国家选举研究所称，规则并未预先决定议席归属。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "路透社（Investing转载）",
+              "url": "https://www.investing.com/news/world-news/thousands-flood-mexico-streets-in-protest-over-election-rules-5069720"
+            },
+            {
+              "name": "墨西哥国家选举研究所",
+              "url": "https://centralelectoral.ine.mx/2026/11/30/define-ine-mecanismo-para-la-asignacion-de-diputaciones-de-representacion-proporcional-en-el-proceso-electoral-federal-2026-2027/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:ZOCALO_MEXICO_CITY.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/ZOCALO_MEXICO_CITY.jpg",
+            "credit": "墨西哥城宪法广场资料照，非当天示威现场；Fabiola Pelaez，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "墨西哥国家选举研究所（INE）",
+              "type": "term",
+              "explanation": "INE负责组织联邦选举，其总委员会批准了适用于2027年选举的比例代表席分配办法。它认为，这项决定设定的是计票后的操作规则，不是提前宣布选举结果。"
+            },
+            {
+              "term": "比例代表席位",
+              "type": "term",
+              "explanation": "这些席位依据政党得票与相应分配公式产生，不由每个单一选区的第一名直接取得。墨西哥众议院500席中有200席按这一方式分配。"
+            }
+          ]
+        },
+        {
+          "headline": "巴西最高法院多数法官支持量刑新法，博索纳罗尚未获减刑",
+          "summary": "据路透社12月6日报道，巴西联邦最高法院已有多数法官投票支持维持一项调整量刑规则的法律，该法可能影响因策划政变获刑的前总统博索纳罗。法院此前公布的线上审理安排延续至12月15日，多数票并不等于他的刑期已获调整。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "路透社（AOL转载）",
+              "url": "https://www.aol.com/articles/majority-brazils-top-court-backs-152023000.html"
+            },
+            {
+              "name": "巴西联邦最高法院案件说明",
+              "url": "https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-julgar-acoes-contra-lei-da-dosimetria/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg",
+            "credit": "巴西利亚联邦最高法院外景资料照，非本次审理画面；Rodrigo Rocatto，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "量刑新法",
+              "type": "term",
+              "explanation": "巴西第15.402号法律调整破坏民主法治类罪行的刑期计算、服刑阶段转换和服刑期扣减规则。国会推翻总统否决后于2026年5月公布该法。"
+            },
+            {
+              "term": "合宪性审查",
+              "type": "term",
+              "explanation": "最高法院同时审理了四宗针对新法的案件，判断法律条款是否违宪。多数法官支持维持法律，与根据新法重新核定特定被告刑期是不同程序。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "欧盟对部分中国轮胎加征最终反补贴税",
+          "importance": "notable",
+          "summary": "欧盟12月5日起对中国原产、载重指数不超过121的部分新充气橡胶轮胎征收23.89%至24.01%的最终反补贴税，涉及乘用车及部分客货车辆用胎。新规同步调整相关反倾销税率，进口商不能简单把新税率叠加到7月公布的旧税率上。",
+          "sources": [
+            {
+              "name": "欧盟官方公报（实施条例2026/2650）",
+              "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2650/oj/eng"
+            },
+            {
+              "name": "欧盟委员会（7月反倾销措施及进口统计）",
+              "url": "https://policy.trade.ec.europa.eu/news/commission-imposes-anti-dumping-duties-passenger-car-and-light-lorry-tyres-china-2026-07-09_en"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:Car_tires.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Car_tires.jpg/960px-Car_tires.jpg",
+            "credit": "资料图：零售轮胎，Angie 摄，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/），按比例缩小。"
+          },
+          "glossary": [
+            {
+              "term": "反补贴税",
+              "type": "term",
+              "explanation": "这是进口方在调查后对认定受补贴、并损害当地产业的进口产品征收的额外税。反倾销税则处理低于调查所认定正常价值的出口定价，同一种补贴的影响不可在两种措施里重复计入。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "欧委会在7月公布，同一调查产品范围内，2024年欧盟消费约3.3亿条，其中中国原产进口近9300万条，占约28%。这组数据说明措施涉及的既有贸易规模，不是新税启动后的出口降幅。"
+            }
+          ]
+        },
+        {
+          "headline": "乌克兰与IMF就两轮贷款审查达成工作人员层面协议",
+          "importance": "notable",
+          "summary": "乌克兰财政部12月6日宣布，已与国际货币基金组织就四年贷款安排的第二、第三轮审查达成工作人员层面协议，双方讨论了2027年预算和财政改革。约16亿美元的下一笔款项还须完成审查并获IMF执行董事会批准，并未到账。",
+          "sources": [
+            {
+              "name": "乌克兰财政部（两轮审查）",
+              "url": "https://mof.gov.ua/en/news/ukraine_and_the_imf_have_reached_a_staff-level_agreement_on_the_second_and_third_reviews_of_the_eff_program-6061"
+            },
+            {
+              "name": "国际货币基金组织（对中国的第四条款磋商）",
+              "url": "https://www.imf.org/en/News/Articles/2026/02/18/pr-26053-china-imf-executive-board-concludes-2025-article-iv-consultation"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_headquarters.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/International_Monetary_Fund_headquarters.jpg/960px-International_Monetary_Fund_headquarters.jpg",
+            "credit": "资料图：国际货币基金组织总部，APK 摄，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），按比例缩小。"
+          },
+          "glossary": [
+            {
+              "term": "扩展基金安排（EFF）",
+              "type": "term",
+              "explanation": "这是IMF支持面临较长期国际收支问题的成员所用的贷款安排，款项通常随项目审查分期发放。乌克兰这项四年安排于2026年2月获批，总额约81亿美元。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "没有与本次分期拨款同口径的中国数字可比较。IMF在2026年2月审结对中国的2025年度第四条款磋商，这是面向成员的经济政策监督，不等于附带审批和拨款的贷款审查。"
+            }
+          ]
+        },
+        {
+          "headline": "梅赛德斯-奔驰与劳方达成德国工厂协议，不关闭工厂",
+          "importance": "notable",
+          "summary": "梅赛德斯-奔驰12月5日与总职工委员会、德国金属工业工会和雇主协会达成德国生产基地调整框架，工会称德国工厂不关闭，公司承诺投资。作为交换，部分集体协议中的额外给付将从2027年起削减或取消，相关安排持续到2031年底。",
+          "sources": [
+            {
+              "name": "梅赛德斯-奔驰（德国生产基地协议）",
+              "url": "https://media.mercedes-benz.com/en/article/60bb540f-35c5-4ce1-9e84-b194aa1b812f"
+            },
+            {
+              "name": "梅赛德斯-奔驰（三季度分市场销量）",
+              "url": "https://media.mercedes-benz.com/en/article/b747b5d0-3a9a-4b8a-9e5f-a2f26db33418"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Werk_Sindelfingen.JPG"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Mercedes-Benz_Werk_Sindelfingen.JPG/960px-Mercedes-Benz_Werk_Sindelfingen.JPG",
+            "credit": "资料图：梅赛德斯-奔驰辛德尔芬根工厂，Cdalkmann 摄，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/），按比例缩小。"
+          },
+          "glossary": [
+            {
+              "term": "德国总职工委员会",
+              "type": "org",
+              "explanation": "这是跨工厂层级的员工代表机构，参与谈判涉及多个生产基地的事务。此次框架还由工会和雇主协会参与，因此同时涵盖工厂安排和按集体协议发放的额外给付。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "本次谈判针对德国工厂，未公布适用于奔驰在华工厂的同类安排。公司此前披露三季度中国市场乘用车销量同比下降31%，这是区域经营背景，并不能据此推断德国工厂协议在中国执行。"
+            }
+          ]
+        },
+        {
+          "headline": "渣打恢复香港、新加坡等市场的手机银行服务",
+          "importance": "routine",
+          "summary": "渣打银行12月6日表示，集团为增加安全措施而暂时停用多个市场的网上银行和手机银行，手机银行随后已在香港、新加坡、中国内地等多数市场恢复。银行这次确认的是手机端，不能据此判断所有市场的网页版也已恢复。",
+          "sources": [
+            {
+              "name": "路透社（引述渣打银行书面声明）",
+              "url": "https://www.marketscreener.com/news/standard-chartered-restores-digital-banking-services-in-some-countries-after-outage-ce7851d2d089fe26"
+            },
+            {
+              "name": "渣打香港（服务通知）",
+              "url": "https://www.sc.com/hk/banking-important-notice/"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:Standard_Chartered_Bank_Building.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Standard_Chartered_Bank_Building.jpg/500px-Standard_Chartered_Bank_Building.jpg",
+            "credit": "资料图：香港渣打银行大厦，Baycrest（维基百科用户）摄，CC BY-SA 2.5（https://creativecommons.org/licenses/by-sa/2.5/），按比例缩小。"
+          },
+          "glossary": [
+            {
+              "term": "数字银行渠道",
+              "type": "term",
+              "explanation": "手机银行是银行的移动应用，网上银行通常指从浏览器进入的服务。两个渠道可以分批恢复；此次暂停期间，渣打称客户仍可通过电话中心、自助银行和网点办理业务。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "按渣打同一份声明，香港与新加坡的手机银行最先恢复，中国内地也在随后已恢复的市场名单内。银行未披露内地与香港各自的中断时长及受影响客户数，无法对照中断规模。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "美国司法部长称暂未掌握黄仁勋犯罪证据，英伟达业务往来仍受调查",
+          "summary": "美国司法部长托德·布兰奇12月6日说，现有证据未显示黄仁勋犯罪，黄本人不是调查目标。司法部门仍在调查英伟达与其他公司往来，并把英伟达视作合作方；这不代表监管调查结束。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "美国广播公司采访全文",
+              "url": "https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.investing.com/news/world-news/blanche-says-us-is-investigating-nvidia-because-of-who-they-are-5069656"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:2026_Todd_Blanche_---(cropped).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/2026_Todd_Blanche_---%28cropped%29.jpg",
+            "credit": "布兰奇11月23日在美国司法部的资料照，非此次受访现场；白宫／Molly Riley（裁切），公有领域，维基共享资源。"
+          },
+          "glossary": [
+            {
+              "term": "调查目标",
+              "type": "term",
+              "explanation": "部长用这个词区分个人是否是调查指向的当事人，以及政府是否在了解其所在公司与其他企业的交易。未把某人列为目标不是法院裁判，也不等于调查已经结束。"
+            },
+            {
+              "term": "芯片出口管制",
+              "type": "concept",
+              "explanation": "美国按芯片性能、最终用途和目的地等条件设定部分出口许可要求。此次访谈所谈的是供应链中的其他公司及中间渠道，不能把对这些环节的调查直接等同于英伟达或黄仁勋违法。"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI与Anthropic计划2027年上半年完成后量子密码迁移",
+          "summary": "两家公司12月5日联合声明，分别在未发布模型的测试中发现部分现行密码技术存在弱点，已向美国政府报告；声明称美国国家标准与技术研究院的后量子标准不受影响，也未发现对公众的即时威胁。两家公司拟于2027年上半年完成自身系统迁移，关键系统会更早完成。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "OpenAI与Anthropic联合声明",
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+            },
+            {
+              "name": "美国国家标准与技术研究院：后量子密码项目",
+              "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/960px-1515_Third_Street.jpg",
+            "credit": "旧金山OpenAI办公楼资料照，非声明发布现场；Coolcaesar，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "后量子密码",
+              "type": "term",
+              "explanation": "这类密码方案可在普通计算机上运行，目标是抵抗传统和量子计算机的攻击。两家公司的声明称，新标准不受这次所披露弱点影响。"
+            },
+            {
+              "term": "密码迁移",
+              "type": "term",
+              "explanation": "更换密码标准通常涉及服务器、客户端、证书或安全组件的更新，也要确认新旧系统能平稳衔接。2027年上半年是两家公司自家系统的目标，不是对所有互联网服务的统一期限。"
+            }
+          ]
+        },
+        {
+          "headline": "YouTube开始将完全由AI生成的歌曲排除在订阅分成之外",
+          "summary": "YouTube表示，正在分批调整付费音乐订阅分成，把完全由人工智能生成的曲目排除在外。平台还开始向参与的艺人和代表提供歌声相似度识别工具，找到疑似模仿内容后，由艺人决定是否申请下架。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "YouTube全球音乐业务公告",
+              "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+            },
+            {
+              "name": "YouTube日文公告（12月6日）",
+              "url": "https://blog.youtube/intl/ja-jp/news-and-events/youtube-ai-music-artist-protections/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:901_Cherry_Avenue.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/901_Cherry_Avenue.jpg/960px-901_Cherry_Avenue.jpg",
+            "credit": "美国圣布鲁诺YouTube总部资料照，不是本次功能界面；Coolcaesar，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "付费音乐订阅分成",
+              "type": "term",
+              "explanation": "指平台把音乐订阅收入的一部分按约定支付给相关权利人。公告说的是完全由人工智能生成的曲目和订阅分成，并不等同于禁止上传所有使用过人工智能的作品。"
+            },
+            {
+              "term": "歌声相似度识别",
+              "type": "term",
+              "explanation": "工具用于查找可能模拟参与艺人歌声的人工智能生成内容。识别结果可供艺人判断是否提交下架请求，并不会自动把每个相似内容移除。"
+            }
+          ]
+        },
+        {
+          "headline": "鸿海11月营收同比增长约49%，云端网络业务较10月继续增长",
+          "summary": "鸿海12月5日公布未经审计的11月合并营收，约为1.26万亿新台币，同比增长约49%，较10月减少约3.4%。公司指出，受人工智能相关订单需求提前释放带动，云端网络产品业务较10月仍有增长。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "鸿海：11月合并营收",
+              "url": "https://www.honhai.com/en-us/press-center/press-releases/latest-news/2169"
+            },
+            {
+              "name": "鸿海：第三季度业务说明",
+              "url": "https://www.honhai.com/en-us/press-center/press-releases/latest-news/2154"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Dingpu_Plant%2C_Hon_Hai_Precision_Ind._20160801.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Dingpu_Plant%2C_Hon_Hai_Precision_Ind._20160801.jpg/960px-Dingpu_Plant%2C_Hon_Hai_Precision_Ind._20160801.jpg",
+            "credit": "新北市鸿海土城顶埔厂办大楼资料照，不指向本次营收的产地；Padai，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "云端网络产品",
+              "type": "term",
+              "explanation": "这是鸿海披露的产品类别，包括服务器等业务。该类别包含人工智能服务器，但不能拿该类别或集团的全部营收当成人工智能服务器收入。"
+            },
+            {
+              "term": "合并营收",
+              "type": "term",
+              "explanation": "这一口径把母公司和纳入合并范围的子公司收入汇总，并扣除内部交易。未经审计的单月营收不是净利润，也不能替代完整的季度财报。"
+            }
+          ]
+        },
+        {
+          "headline": "F5签约拟收购AI代理安全公司Zenity，基础对价约7亿美元",
+          "summary": "美国应用安全公司F5披露，已经签约拟以约7亿美元的基础对价收购Zenity，希望把人工智能代理的权限管理和审计纳入现有企业安全平台。交易尚未完成，仍须满足反垄断等待期等条件。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "F5：公司说明",
+              "url": "https://www.f5.com/company/blog/f5-to-acquire-zenity-to-enable-context-and-control-for-every-agent"
+            },
+            {
+              "name": "美国证交会：F5披露文件",
+              "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/ffiv-20261203.htm"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Seattle_-_F5_Tower%2C_Columbia_Center.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Seattle_-_F5_Tower%2C_Columbia_Center.jpg/960px-Seattle_-_F5_Tower%2C_Columbia_Center.jpg",
+            "credit": "美国西雅图F5大楼资料照，非交易现场；Joe Mabel，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "AI代理权限管理",
+              "type": "term",
+              "explanation": "企业可限制人工智能工具访问哪些资源、可以代表谁执行哪些操作。把这类权限与使用记录一起管理，有助于管理员检查工具是否超出原先的职责。"
+            },
+            {
+              "term": "基础对价",
+              "type": "term",
+              "explanation": "这里指按不计现金与债务的口径计算的初步收购价格，交易条款还允许作常规调整。公司另计划在交易完成后以股权奖励留住部分员工，这与基础购买对价有所区别。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "伊朗启动女性摩托车驾照办理程序，警方称12月22日起发证",
+          "summary": "路透社12月6日报道，伊朗已启动女性摩托车驾照办理程序，警方表示将从12月22日开始发证。伊朗政府今年1月已批准相关决议，要求警方安排女性教练及考试，但启动程序不等于当天已有申请者获得驾照。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "路透社报道（Al-Monitor转载）",
+              "url": "https://www.al-monitor.com/originals/2026/12/iran-launches-long-delayed-motorcycle-licensing-scheme-women"
+            },
+            {
+              "name": "塔斯尼姆通讯社",
+              "url": "https://newsmedia.tasnimnews.ir/en/news/2026/12/06/3766269/iranian-women-to-receive-motorcycle-licenses-as-of-december-22"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Motorbike%2C_Tehran_%2822062289778%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Motorbike%2C_Tehran_%2822062289778%29.jpg/960px-Motorbike%2C_Tehran_%2822062289778%29.jpg",
+            "credit": "德黑兰摩托车资料照，非此次驾照办理现场；Kamyar Adl，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "摩托车驾照办理新程序",
+              "type": "term",
+              "explanation": "伊朗警方将组织培训和考试，符合要求的女性可按该程序申请驾照。公布开始发证日期不是对申请结果的确认。"
+            },
+            {
+              "term": "女性教练",
+              "type": "term",
+              "explanation": "今年1月的政府决议要求警方安排女性教练教授实际驾驶。和设置考试一样，这是把原先难以办理的驾照变成正式行政流程的一部分。"
+            }
+          ]
+        },
+        {
+          "headline": "菲律宾奥萨米斯洪水，海岸警卫队疏散约1300户",
+          "summary": "菲律宾《每日论坛报》12月6日报道，北棉兰老海岸警卫队在奥萨米斯市马宁科尔社区洪水上涨后参与搜救和疏散，约1300户撤离。这个数字按家庭统计，不是撤离人员的总人数。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "菲律宾《每日论坛报》引述海岸警卫队",
+              "url": "https://tribune.net.ph/2026/12/06/coast-guard-normin-evacuate-1300-families-in-ozamiz-city-flooding"
+            },
+            {
+              "name": "菲律宾气象局洪水信息",
+              "url": "https://www.pagasa.dost.gov.ph/index.php/flood"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Ozamiz01.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ozamiz01.jpg/960px-Ozamiz01.jpg",
+            "credit": "奥萨米斯市滨海公路资料照，非洪水现场；FrenchAng06，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "奥萨米斯",
+              "type": "term",
+              "explanation": "这座港口城市位于棉兰老岛北部的西米萨米斯省。马宁科尔是市内社区，此次处置并不等于全市都在撤离。"
+            },
+            {
+              "term": "北棉兰老海岸警卫队",
+              "type": "term",
+              "explanation": "此次行动由这一辖区的海岸警卫队协调，西米萨米斯省站派队到场。行动对象包括陆上受洪水影响的社区居民，不仅是海上船只。"
+            }
+          ]
+        },
+        {
+          "headline": "Meta称在澳大利亚已限制约150万个疑似未满16岁账号",
+          "summary": "澳大利亚广播公司12月6日报道，Meta称自7月以来又移除了约75万个被认为属于未满16岁澳大利亚用户的账号访问权限，累计约150万个。这是公司识别并处置的账号数，不是被限制的青少年人数或监管部门独立核实的总数。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "澳大利亚广播公司",
+              "url": "https://www.abc.net.au/news/2026-12-06/meta-removes-750-000-more-under-16s-accounts/107467630"
+            },
+            {
+              "name": "澳大利亚网络安全专员公署",
+              "url": "https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions"
+            },
+            {
+              "name": "Meta此前公开数据",
+              "url": "https://about.fb.com/news/2026/08/metas-compliance-with-australias-social-media-ban/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Parliament_House%2C_Canberra.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Parliament_House%2C_Canberra.jpg/1280px-Parliament_House%2C_Canberra.jpg",
+            "credit": "澳大利亚堪培拉国会大厦资料照；Bidgee，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "社交媒体最低年龄规定",
+              "type": "term",
+              "explanation": "自2025年12月10日起，受规管的平台必须采取合理措施防止澳大利亚未满16岁用户创建或保有账户。义务由平台承担，未成年人及其家长不会因账号使用受到该法处罚。"
+            },
+            {
+              "term": "账号与用户",
+              "type": "term",
+              "explanation": "账号是平台计数单位，同一个人可能持有多个账号。Meta的数字反映其按年龄识别后采取的账号处置，不能单独用来判断政策实施后有多少青少年不再用社交媒体。"
+            }
+          ]
+        },
+        {
+          "headline": "纽约地铁再开节日怀旧列车，1930年代车辆载客",
+          "summary": "纽约交通博物馆与纽约大都会运输署在12月6日安排节日怀旧列车，用20世纪30年代的地铁车厢往返曼哈顿休斯敦街附近的第二大道站和上东区第96街站。活动将在感恩节到新年之间的各个星期日运行，按普通地铁车资乘坐。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "纽约交通博物馆12月6日活动页",
+              "url": "https://www.nytransitmuseum.org/program/2026holidayrides/2026-12-06/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Nostalgia_Train_Returns_%288269995050%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Nostalgia_Train_Returns_%288269995050%29.jpg/960px-Nostalgia_Train_Returns_%288269995050%29.jpg",
+            "credit": "纽约地铁2012年节日怀旧列车资料照，非本次行驶现场；Marc A. Hermann／MTA，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）；缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "纽约交通博物馆",
+              "type": "term",
+              "explanation": "该馆保存纽约地铁的历史车辆，此次与大都会运输署合办。活动让部分车辆在正规地铁线路上短期载客，而不只供静态观看。"
+            },
+            {
+              "term": "节日怀旧列车",
+              "type": "term",
+              "explanation": "这是岁末特设班次，并非线路全面改用旧车辆。活动页列明停站和出发时间，乘客用普通地铁付费方式进站。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "北京短池游泳世锦赛落幕，唐钱婷刷新亚洲纪录夺金",
+          "summary": "12月6日，北京短池游泳世锦赛收官夜诞生五项世界纪录，其中美国选手包揽四项。中国选手唐钱婷以28秒59赢得女子50米蛙泳并刷新亚洲纪录；美国队以22金位居奖牌榜首。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "世界泳联收官夜实况",
+              "url": "https://www.worldaquatics.com/news/4619634/beijing-2026-live-reporting-from-day-six-evening-session"
+            },
+            {
+              "name": "《联合早报》收官夜报道",
+              "url": "https://www.zaobao.com.sg/news/sports/story20261206-10114177"
+            },
+            {
+              "name": "资料照与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Watercube.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Watercube.jpg",
+            "credit": "北京国家游泳中心资料照，非决赛现场；angus_mac_123，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "短池游泳",
+              "type": "term",
+              "explanation": "短池的泳道长25米，长池则是50米。相同距离在短池里转身次数更多，技战术不同，因此短池和长池分别记录成绩。"
+            },
+            {
+              "term": "混合泳接力",
+              "type": "term",
+              "explanation": "混合泳接力由四人依次游仰泳、蛙泳、蝶泳、自由泳，每人只游一种泳姿。它和个人混合泳不同，后者通常由同一选手以蝶泳起步。"
+            }
+          ]
+        },
+        {
+          "headline": "维斯塔潘倒数第二圈反超，拿下F1阿布扎比收官战",
+          "summary": "12月6日，红牛车手维斯塔潘在倒数第二圈超过迈凯伦车手皮亚斯特里，第六次赢得阿布扎比大奖赛。皮亚斯特里第二，已提前锁定年度车手冠军的安东内利第三。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "国际汽联赛后报告",
+              "url": "https://api.fia.com/news/f1-verstappen-takes-dramatic-abu-dhabi-victory-after-late-pass-piastri"
+            },
+            {
+              "name": "F1官方成绩",
+              "url": "https://www.formula1.com/en/results/2026/races/1302/united-arab-emirates/race-result"
+            },
+            {
+              "name": "照片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:2026-08-21_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2344.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/2026-08-21_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2344.jpg",
+            "credit": "维斯塔潘在2026年荷兰站的资料照，非本站；Steffen Prößdorf，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "收官战",
+              "type": "term",
+              "explanation": "收官战是赛季最后一场分站赛，但并不意味着年度冠军一定要到这场才决出。车手只要领先的积分超过剩余比赛可拿的分数，就能提前锁定冠军。"
+            },
+            {
+              "term": "亚斯码头赛道",
+              "type": "term",
+              "explanation": "这条赛道位于阿布扎比的亚斯岛，是本届阿布扎比大奖赛举行地点。维斯塔潘本场取得的是他在这个分站的第六场胜利，与他在整个赛季的胜场数是两回事。"
+            }
+          ]
+        },
+        {
+          "headline": "国际象棋世界冠军赛第十局43回合战平，辛达罗夫6比4领先",
+          "summary": "12月6日，印度卫冕冠军古克什在瑞士执白，以车换取轻子并一度取得优势，但乌兹别克斯坦挑战者辛达罗夫守住和局。两人赛完十局后相差两分，常规赛程还剩四局。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "国际棋联第十局实况",
+              "url": "https://www.youtube.com/watch?v=ax95T98l3u0"
+            },
+            {
+              "name": "Chess.com赛后战报",
+              "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-10-1"
+            },
+            {
+              "name": "《卫报》赛后报道",
+              "url": "https://www.theguardian.com/sport/2026/dec/06/gukesh-sindarov-world-chess-championship-game-10-draw"
+            },
+            {
+              "name": "资料照与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_(1).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg",
+            "credit": "辛达罗夫在2026年国际象棋奥林匹克团体赛的资料照；TheBoburshokh，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "弃交换",
+              "type": "term",
+              "explanation": "国际象棋里，通常认为车比马或象更有价值。主动用车换一枚马或象，称为弃交换，棋手这样做往往是为了换取进攻机会或更有利的位置。"
+            },
+            {
+              "term": "世界冠军赛慢棋阶段",
+              "type": "term",
+              "explanation": "慢棋的用时较长，每局胜方得一分，和棋各得半分。比赛最多14局，先到7.5分者夺冠；若双方7比7，则通过快棋等加赛定胜负。"
+            }
+          ]
+        },
+        {
+          "headline": "基拉韦厄火山仍处喷发间歇，美地质调查局更新监测",
+          "summary": "美国地质调查局12月6日通报，夏威夷基拉韦厄火山顶部的熔岩喷泉仍处于间歇期。监测点在11月23日上一轮喷涌结束后记录到地表继续隆起，模型估计下一轮最可能在12月9日至10日出现，尚未实际发生。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "美国地质调查局12月6日通报",
+              "url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-06T18%3A07%3A55%2B00%3A00"
+            },
+            {
+              "name": "美国地质调查局配图",
+              "url": "https://www.usgs.gov/media/images/november-23-2026-kilauea-summit-episode-57-lava-fountain-kwcam"
+            }
+          ],
+          "image": {
+            "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/20261123060005M_KWcam.jpg",
+            "credit": "美国地质调查局公开影像，11月23日火山第57轮喷涌的监控资料图，并非12月6日现场。"
+          },
+          "glossary": [
+            {
+              "term": "地表倾斜",
+              "type": "term",
+              "explanation": "火山下方的岩浆逐渐聚集时，地表可能出现微小变形。倾斜仪可以量到这种变化；它与地震和气体等读数一同使用，而不能单独给出准确的喷发时刻。"
+            },
+            {
+              "term": "熔岩喷泉",
+              "type": "term",
+              "explanation": "富含气体的熔岩从火山口喷出时，可形成向上的喷流。基拉韦厄这次活动由一轮轮喷涌和间歇组成，喷泉暂歇不等于整个喷发过程已经结束。"
+            }
+          ]
+        },
+        {
+          "headline": "罗曼太空望远镜首批正式图像将于北京时间12月8日公开",
+          "summary": "NASA安排在北京时间12月8日凌晨4时30分，通过美国地球物理学会年会直播公开罗曼太空望远镜首批正式图像。望远镜8月升空，9月已公开仪器测试图；本次揭晓不是它第一次接收到星光。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "NASA年会直播预告",
+              "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/"
+            },
+            {
+              "name": "NASA试拍图资料与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Roman-first-image-v3-d1.jpg"
+            },
+            {
+              "name": "NASA发射资料照",
+              "url": "https://commons.wikimedia.org/wiki/File:Nancy_Grace_Roman_Space_Telescope_Launch_(NHQ202608300004).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Nancy_Grace_Roman_Space_Telescope_Launch_(NHQ202608300004).jpg",
+            "credit": "NASA/Joel Kowsky，2026年8月30日发射途中助推器与中央芯级分离的公开资料照，不是望远镜拍摄的首批图像。"
+          },
+          "glossary": [
+            {
+              "term": "广域巡天",
+              "type": "term",
+              "explanation": "巡天是有计划地扫描较大范围的天空，而不是只盯着一个天体。罗曼的广视场仪器可以一次覆盖更宽的天区，适合从大量天体中研究暗能量和系外行星等问题。"
+            },
+            {
+              "term": "试拍图与正式首图",
+              "type": "term",
+              "explanation": "望远镜升空后，团队会先用试拍检查仪器、光学系统和指向。一次正式公开揭晓往往是另一个节点，不意味着此前没拍过任何图像，也不等于正式巡天已经开始。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "托马斯·曼题材电影《祖国》获洛杉矶影评人协会最佳摄影",
+          "summary": "洛杉矶影评人协会12月6日公布，卢卡什·扎尔凭《祖国》（暂译）获得最佳摄影。影片写托马斯·曼1949年与女儿埃丽卡回到战后的德国。",
+          "importance": "routine",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Pawe%C5%82_Pawlikowski_at_the_2026_Cannes_Film_Festival.jpg/960px-Pawe%C5%82_Pawlikowski_at_the_2026_Cannes_Film_Festival.jpg",
+            "credit": "该片导演帕维乌·帕夫利科夫斯基在2026年戛纳获奖时的资料照，并非本次颁奖；Gabriel Hutchinson / WikiPortraits，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "sources": [
+            {
+              "name": "TheWrap获奖名单",
+              "url": "https://www.thewrap.com/industry-news/awards/los-angeles-film-critics-awards-2026-winners-list/"
+            },
+            {
+              "name": "戛纳电影节影片资料",
+              "url": "https://www.festival-cannes.com/en/f/fatherland/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Pawe%C5%82_Pawlikowski_at_the_2026_Cannes_Film_Festival.jpg"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "埃丽卡·曼",
+              "type": "term",
+              "explanation": "她是托马斯·曼的女儿，也是一名演员和作家。影片通过父女同行观察战后德国。"
+            },
+            {
+              "term": "摄影奖",
+              "type": "term",
+              "explanation": "奖项表彰摄影指导对光线、镜头和画面的处理。《祖国》采用黑白影像，由卢卡什·扎尔担任摄影。"
+            }
+          ]
+        },
+        {
+          "headline": "《饥饿游戏》新前传第三周蝉联北美票房冠军",
+          "summary": "据片方12月6日估算，《饥饿游戏：收获日出》（暂译）以2180万美元蝉联北美周末票房冠军。上映以来全球累计约5.02亿美元。",
+          "importance": "routine",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Josh_Hutcherson_%26_Jennifer_Lawrence.jpg",
+            "credit": "乔什·哈切森与詹妮弗·劳伦斯于2013年宣传系列旧作《星火燎原》，非本片剧照；Gage Skidmore，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）"
+          },
+          "sources": [
+            {
+              "name": "美联社引述片方估算",
+              "url": "https://apnews.com/article/ff4d27cd2317d18c3e5c34b39e858672"
+            },
+            {
+              "name": "狮门影业影片资料",
+              "url": "https://tickets.hungergames.movie/synopsis/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Josh_Hutcherson_%26_Jennifer_Lawrence.jpg"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "收获日出",
+              "type": "term",
+              "explanation": "影片改编自苏珊·柯林斯的同名小说。故事以系列人物黑密斯年轻时参加第五十届饥饿游戏为核心。"
+            },
+            {
+              "term": "周末票房估算",
+              "type": "term",
+              "explanation": "周日公布的周末数字包含片方估算，实际值随后可能调整。北美和海外由此分别统计，合并才是全球累计。"
+            }
+          ]
+        },
+        {
+          "headline": "比尔·奈伊获英国独立电影奖理查德·哈里斯荣誉",
+          "summary": "英国独立电影奖宣布，比尔·奈伊为本届理查德·哈里斯奖得主；该项荣誉定于12月6日伦敦颁奖礼颁发。",
+          "importance": "routine",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Bill_Nighy-3031.jpg/960px-Bill_Nighy-3031.jpg",
+            "credit": "比尔·奈伊2020年柏林电影节资料照；Harald Krichel，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）"
+          },
+          "sources": [
+            {
+              "name": "英国独立电影奖官方账号",
+              "url": "https://uk.linkedin.com/company/british-independent-film-awards"
+            },
+            {
+              "name": "Screen颁奖礼报道",
+              "url": "https://www.screendaily.com/news/bifas-2026-follow-the-winners-live-as-they-happen/5223102.article"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Bill_Nighy-3031.jpg"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "理查德·哈里斯奖",
+              "type": "term",
+              "explanation": "该奖以演员理查德·哈里斯命名，表彰演员对英国电影的杰出贡献。它是荣誉奖，不是凭一部影片竞争的表演奖。"
+            },
+            {
+              "term": "比尔·奈伊",
+              "type": "term",
+              "explanation": "英国演员，曾出演《真爱至上》。他也在《生之欲》中饰演得知身患绝症后重新审视生活的公务员。"
+            }
+          ]
+        },
+        {
+          "headline": "爱情喜剧《你、我与托斯卡纳》进入Netflix十二月片单",
+          "summary": "Netflix美国片单列明，将于12月7日上线《你、我与托斯卡纳》（暂译）。哈莉·贝利饰演的安娜借住一位意大利男子的别墅并冒称未婚妻，却在当地遇见他的表亲。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Netflix十二月片单",
+              "url": "https://www.netflix.com/tudum/articles/new-on-netflix"
+            },
+            {
+              "name": "托斯卡纳电影委员会",
+              "url": "https://www.toscanafilmcommission.it/en/you-me-tuscany-the-american-romantic-comedy-filmed-in-toscana/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Halle_Bailey_2023.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Halle_Bailey_2023.jpg",
+            "credit": "哈莉·贝利于2023年宣传《小美人鱼》的资料画面，非本片剧照；4DX，CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）"
+          },
+          "glossary": [
+            {
+              "term": "哈莉·贝利",
+              "type": "term",
+              "explanation": "她曾在迪士尼真人电影《小美人鱼》中饰演爱丽儿。这次她饰演一名独自前往意大利、临时编出一段订婚故事的旅人。"
+            },
+            {
+              "term": "托斯卡纳电影委员会",
+              "type": "term",
+              "explanation": "该机构负责协助影视摄制在托斯卡纳地区落地。它确认影片在当地取景，托斯卡纳既是故事背景，也是拍摄地点。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "勒克莱齐奥与董强在杭州谈《唐诗之路》",
+          "summary": "12月5日，法国作家勒克莱齐奥与董强在杭州晓风·阅见西湖对谈。两人回忆了勒克莱齐奥记得萤火意象、董强据此找到杜甫《见萤火》的经历。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "潮新闻现场报道",
+              "url": "https://tidenews.com.cn/news.html?id=3634136"
+            },
+            {
+              "name": "北京大学外国语学院：合作背景",
+              "url": "https://sfl.pku.edu.cn/wswj/wshd/27wyx122927.htm"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:JeanMarie_Gustave_Le_Clezio_(14202460160).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/JeanMarie_Gustave_Le_Clezio_%2814202460160%29.jpg/960px-JeanMarie_Gustave_Le_Clezio_%2814202460160%29.jpg",
+            "credit": "勒克莱齐奥资料照，非杭州现场；ActuaLitté，CC BY-SA 2.0，维基共享资源。"
+          },
+          "glossary": [
+            {
+              "term": "《唐诗之路》",
+              "type": "term",
+              "explanation": "勒克莱齐奥与董强共同撰写了这本书，中文版于2021年由人民文学出版社出版。书中既有法国作家的阅读体会，也有董强对唐诗背景及语言的说明。"
+            },
+            {
+              "term": "《见萤火》",
+              "type": "term",
+              "explanation": "这是杜甫写巫山秋夜见萤火的一首七律。落在帘边和衣上的萤光，最后引向江边白头、来年能否归去的自问。"
+            }
+          ]
+        },
+        {
+          "headline": "间宫改衣《迷路狗的华尔兹》列入日本12月7日新书",
+          "summary": "朝日新闻出版把间宫改衣新作《迷路狗的华尔兹》（暂译）的发行日列为12月7日。小说写与家人断绝往来的麻衣子因母亲来电，重新面对长期把自己关在家里的妹妹。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "朝日新闻出版书目",
+              "url": "https://publications.asahi.com/product/26159.html"
+            },
+            {
+              "name": "出版社《小说Tripper》公告",
+              "url": "https://prtimes.jp/main/html/rd/p/000002457.000004702.html"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Japanese_Asahi_Shimbun_Tokyo_head_office.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Japanese_Asahi_Shimbun_Tokyo_head_office.jpg/960px-Japanese_Asahi_Shimbun_Tokyo_head_office.jpg",
+            "credit": "东京朝日新闻社大楼资料照，非书封；PRiMENON，CC BY-SA 3.0，维基共享资源。"
+          },
+          "glossary": [
+            {
+              "term": "间宫改衣",
+              "type": "person",
+              "explanation": "日本小说家，处女作《ここはすべての夜明けまえ》获第十一届早川科幻竞赛特别奖。她的新作先在文学杂志《小说Tripper》刊登，再以单行本发行。"
+            },
+            {
+              "term": "野间文艺新人奖",
+              "type": "award",
+              "explanation": "这是日本讲谈社系野间文化财团设立的文学奖，关注新锐作家。出版社标明本作入围第48届，入围不是获奖。"
+            }
+          ]
+        },
+        {
+          "headline": "匡灵秀谈重返故地时的语言隔阂",
+          "summary": "12月5日，匡灵秀在瓜达拉哈拉书展另一场读者对谈中说，走进一个地方才发现自己已无法流利使用原以为属于自己的语言，这会让人重新审视对家乡的归属感。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展",
+              "url": "https://www.fil.com.mx/prensa/boletin.asp?id=3467&ids=1"
+            },
+            {
+              "name": "书展活动节目表",
+              "url": "https://fil.com.mx/prog/resultados.asp?a=Orozco&b=3&e=2026&f=0&ids=0&idsr=0&lan=1&n=Fa&r=0"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Rebecca_Kuang_at_the_2025_Edinburgh_International_Book_Festival_02.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Rebecca_Kuang_at_the_2025_Edinburgh_International_Book_Festival_02.jpg/960px-Rebecca_Kuang_at_the_2025_Edinburgh_International_Book_Festival_02.jpg",
+            "credit": "匡灵秀在2025年爱丁堡国际书展的资料照；Jennifer 8. Lee，CC BY-SA 4.0，维基共享资源。"
+          },
+          "glossary": [
+            {
+              "term": "匡灵秀",
+              "type": "person",
+              "explanation": "她以英文写作，是《巴别塔》和《罂粟战争》的作者。和12月3日介绍《臺北故事》西语版不同，这场活动的主轴是家庭记忆、语言与身份。"
+            },
+            {
+              "term": "离散",
+              "type": "concept",
+              "explanation": "这里说的离散不只指从一地迁往另一地，也指移民与后代如何维系同原居地的关系。听懂一种语言、能流利说出口和觉得自己属于那个地方，并不必然同时发生。"
+            }
+          ]
+        },
+        {
+          "headline": "墨西哥歌手胡丽埃塔·贝内加斯介绍首本回忆录",
+          "summary": "12月5日，胡丽埃塔·贝内加斯在瓜达拉哈拉介绍首本回忆录《Norteña》，从她早年在蒂华纳接触音乐写到第一张专辑问世。这本书与同名新专辑同步构思。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展",
+              "url": "https://www.fil.com.mx/prensa/boletin.asp?id=3470&ids=1"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Escalandrum_y_Julieta_Venegas_-_Feria_del_Libro_de_Guadalajara.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Escalandrum_y_Julieta_Venegas_-_Feria_del_Libro_de_Guadalajara.jpg/960px-Escalandrum_y_Julieta_Venegas_-_Feria_del_Libro_de_Guadalajara.jpg",
+            "credit": "贝内加斯与Escalandrum在2014年同一书展演出的资料照；阿根廷国家文化部，CC BY-SA 2.0，维基共享资源。"
+          },
+          "glossary": [
+            {
+              "term": "胡丽埃塔·贝内加斯",
+              "type": "person",
+              "explanation": "她在墨西哥北部城市蒂华纳长大，是创作歌手和多乐器演奏者。书展对谈中，她说离开熟悉的圈子，才有机会面对并不认识她的观众。"
+            },
+            {
+              "term": "蒂华纳",
+              "type": "term",
+              "explanation": "蒂华纳位于墨西哥下加利福尼亚州，与美国圣迭戈隔境相邻。这座边境城市是贝内加斯回忆成长经历和初入音乐行业的起点。"
+            }
+          ]
+        },
+        {
+          "headline": "卡洛·韦切借《一九八四》谈人工智能时代如何辨别记录",
+          "summary": "12月5日，意大利作家卡洛·韦切在瓜达拉哈拉书展，以奥威尔《一九八四》和文艺复兴时期瓦拉识破伪造文书为例，讨论人工智能时代谁掌握信息、读者怎样核查。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展",
+              "url": "https://www.fil.com.mx/prensa/boletin.asp?id=3464&ids="
+            },
+            {
+              "name": "书展节目表",
+              "url": "https://www.fil.com.mx/prog/resultados.asp?a=&b=&c=&e=2026&f=0&ids=0&idsr=0&n=&pg=11&r=3&tipo="
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible_on_display_at_the_U.S._Library_of_Congress.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Gutenberg_Bible_on_display_at_the_U.S._Library_of_Congress.jpg/960px-Gutenberg_Bible_on_display_at_the_U.S._Library_of_Congress.jpg",
+            "credit": "美国国会图书馆收藏的古登堡圣经，印刷史资料照；MC BSU，CC0，维基共享资源。"
+          },
+          "glossary": [
+            {
+              "term": "卡洛·韦切",
+              "type": "person",
+              "explanation": "这位意大利作家长期研究列奥纳多·达·芬奇和文艺复兴。他的小说写过古登堡，因而从印刷术扩散的历史切入本场讨论。"
+            },
+            {
+              "term": "洛伦佐·瓦拉",
+              "type": "person",
+              "explanation": "这位意大利人文主义者分析了所谓的《君士坦丁赠礼》。他发现文书用语和其中所处的历史时代不合，由此论证文件并非其声称的古代原件。"
+            }
+          ]
+        },
+        {
+          "headline": "瓜达拉哈拉书展将发布由青年作者写成的阅读短篇集",
+          "summary": "瓜达拉哈拉书展公告称，当地时间12月6日晚将发布《一本书能救你》（暂译），收入15至25岁作者的109篇阅读故事。瓜达拉哈拉大学电台将把五篇得奖微型小说改编后播出。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展",
+              "url": "https://www.fil.com.mx/prensa/boletin.asp?id=3471&ids=1"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:FIL_Guadalajara_2024.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/FIL_Guadalajara_2024.jpg/960px-FIL_Guadalajara_2024.jpg",
+            "credit": "2024年瓜达拉哈拉国际书展资料照，非本次活动图；Christian Cariño，CC BY 4.0，维基共享资源。"
+          },
+          "glossary": [
+            {
+              "term": "《一本书能救你》",
+              "type": "term",
+              "explanation": "这本纪念文集源自书展四十周年的阅读推广项目，由瓜达拉哈拉大学出版社出版。作品围绕阅读如何陪伴人们走过失落、喜悦与成长展开。"
+            },
+            {
+              "term": "瓜达拉哈拉大学电台",
+              "type": "org",
+              "explanation": "这家公共大学电台参与了征集，后续将制作和播出获奖微型小说。纸书收录109篇，广播改编只涉及其中五篇。"
+            }
+          ]
+        },
+        {
+          "headline": "合写小说《西尔维》获美国Dzanc小说奖",
+          "summary": "美国独立出版社Dzanc于12月4日宣布，大卫·汉森与大卫·舒曼合写的《西尔维》（暂译）赢得小说奖。全书由108个相互关联的片段构成，追踪父女在彼此难以调和的多个现实中的经历。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Dzanc Books获奖公告",
+              "url": "https://www.dzancbooks.org/blog/prize-for-fiction-winner-2026"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Blank_book_on_a_table.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Blank_book_on_a_table.jpg/960px-Blank_book_on_a_table.jpg",
+            "credit": "空白封面的书籍资料照，并非获奖小说封面；Trey Jones，CC0，维基共享资源。"
+          },
+          "glossary": [
+            {
+              "term": "Dzanc小说奖",
+              "type": "award",
+              "explanation": "该奖由美国独立出版社Dzanc Books开设，从提交的小说手稿中选出得主。这次由三名曾与出版社合作的作家终审，评委中包括上一届得主。"
+            },
+            {
+              "term": "片段式叙事",
+              "type": "concept",
+              "explanation": "它不要求按一个连续的时间线讲完整篇故事。这本小说让同名父女在多个互相矛盾的现实中出现，片段之间的差异本身构成情节。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "玛格丽特·库里亮相2025年戛纳电影节，为《亲爱的，别！》参加摄影会。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Margaret_Qualley_at_the_2025_Cannes_Film_Festival_01.jpg/960px-Margaret_Qualley_at_the_2025_Cannes_Film_Festival_01.jpg",
+            "credit": "2025年戛纳电影节摄影会；Gabriel Hutchinson，CC BY-SA 4.0，维基共享资源。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Margaret_Qualley_at_the_2025_Cannes_Film_Festival_01.jpg"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "艾琳·凯利曼出席2025年《私人生活》戛纳红毯。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Erin_Kellyman_294.jpg/960px-Erin_Kellyman_294.jpg",
+            "credit": "第78届戛纳电影节红毯；YantsImages，CC BY-SA 4.0，维基共享资源。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Erin_Kellyman_294.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "荷兰德伦特省的欧洲松貂，深色皮毛衬出喉胸的浅色斑块。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/European_pine_marten_%28Martes_martes%29_Drenthe.jpg/960px-European_pine_marten_%28Martes_martes%29_Drenthe.jpg",
+            "credit": "Charles J. Sharp，CC BY-SA 4.0，维基共享资源。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:European_pine_marten_(Martes_martes)_Drenthe.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "一只换上冬毛的欧亚红松鼠穿过草地，长尾抬起，耳尖露出毛簇。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Red_Squirrel_%28Sciurus_vulgaris%29_in_winter_coat.jpg/960px-Red_Squirrel_%28Sciurus_vulgaris%29_in_winter_coat.jpg",
+            "credit": "Sandor Somkuti，CC BY-SA 4.0，维基共享资源。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Red_Squirrel_(Sciurus_vulgaris)_in_winter_coat.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "法国·里昂",
+        "paragraphs": [
+          "在法国里昂，索恩河与罗讷河夹出一段半岛。冬夜走到河边，先看见桥和楼的轮廓，再抬头找街上没有投影的地方：有些窗台上点着几盏小灯。市政府今年把灯光节排在12月5日至8日。四晚的公共装置各有布置，但居民把小烛灯放上自家窗台，仍特别认12月8日。",
+          "市政府记下的来历不是一个顺利举行的典礼。1852年，原定揭幕的山上圣母像先因索恩河洪水延期，后来又遇上坏天气。等天色放晴，居民自己点亮窗上的小灯。到了今天，亮不亮一扇窗仍由住户自己决定；今年有个街区特地请大家带上在家、课后班或邻里活动中做的小烛灯，先到广场喝热饮、吃薄饼，再一起摆灯。",
+          "白天还可以留意另一种邻里默契。老城区和红十字山一带有不少穿楼便道，沿着门洞进去，经楼梯或内院就能拐到另一条街。有些住户与市政府约定白天开放通道，居民仍把它当近路，并非每面门都向游客敞开。当地旅游办公室也提醒来访者放轻脚步，别在院里喊叫，因为门洞的两边都还有人居住。"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Lumignons_fete_des_Lumieres_Lyon_8-12-2013.jpg/960px-Lumignons_fete_des_Lumieres_Lyon_8-12-2013.jpg",
+            "credit": "2013年12月8日，里昂居民窗沿的小烛灯；Myrabella，CC BY-SA 4.0，维基共享资源。"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/F%C3%AAte_des_Lumi%C3%A8res_%28Lyon%2C_2025%2C_place_des_Jacobins%29.jpg/960px-F%C3%AAte_des_Lumi%C3%A8res_%28Lyon%2C_2025%2C_place_des_Jacobins%29.jpg",
+            "credit": "2025年雅各宾广场灯光节资料照；Corentin Eustacchi，CC BY-SA 4.0，维基共享资源。"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Lyon_-_Cour_des_Voraces_%2849529785678%29.jpg/960px-Lyon_-_Cour_des_Voraces_%2849529785678%29.jpg",
+            "credit": "红十字山街区的沃拉斯庭院便道；Fred Romero，CC BY 2.0，维基共享资源。"
+          }
+        ]
+      }
+    }
+  ]
+}
