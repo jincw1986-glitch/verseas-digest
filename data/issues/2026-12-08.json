@@ -1,0 +1,1240 @@
+{
+  "date": "2026-12-08",
+  "title": "2026年12月8日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "火山口重新变绿：从空间站看阿纳塔汉岛",
+        "interpretation": "美国国家航空航天局12月7日发布这张国际空间站宇航员拍摄的阿纳塔汉岛影像。原片摄于2025年12月21日，图像为便于展示转到北方朝下；中央凹地并不是岛上另一个湖，而是由数次塌陷形成的火山口。\n\n这座约9公里长的小岛位于塞班以北约120公里。2003年，空间站宇航员曾拍下这里第一次有历史记载的喷发，当时褐色火山灰从岛上升起；两个年代的照片对照，可以看见植被如今重新覆盖大片地面。\n\n露出海面的岛只是这座火山的顶部。科考船用声呐测绘后估算，岛屿只占整个火山体体积的约百分之一；画面中看似平静的海水下面，还藏着更多看不到的地形。",
+        "image": {
+          "path": "images/2026-12-08/anatahan.jpg",
+          "credit": "NASA 地球观测站／国际空间站第74远征队、NASA 约翰逊航天中心；NASA 公共影像 ISS074-E-4940，2025年12月21日。 本刊等比缩小。"
+        },
+        "sources": [
+          {
+            "name": "NASA 地球观测站：A Greener Anatahan",
+            "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/"
+          },
+          {
+            "name": "NASA：2003年火山首次有记录的喷发",
+            "url": "https://science.nasa.gov/earth/earth-observatory/first-recorded-eruption-of-anatahan-volcano/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "加沙超千处流离失所者安置点被列为受灾区",
+          "summary": "据路透社12月7日援引当地部门数据，加沙多轮暴雨和强风累计淹没或损坏约10.36万顶帐篷，影响超过22万人，逾千处安置点被列为受灾区。巴勒斯坦地方政府部门呼吁放行排涝设备和临时住所物资。",
+          "importance": "major",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/business/environment/rain-turns-1000-gaza-displacement-camps-into-disaster-areas-2026-12-07/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Flooded_tents_of_displaced_Palestinians_due_to_heavy_rain_in_Deir_el-Balah%2C_Gaza_Strip.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flooded_tents_of_displaced_Palestinians_due_to_heavy_rain_in_Deir_el-Balah%2C_Gaza_Strip.jpg/960px-Flooded_tents_of_displaced_Palestinians_due_to_heavy_rain_in_Deir_el-Balah%2C_Gaza_Strip.jpg",
+            "credit": "2025年1月加沙代尔拜莱赫帐篷积水资料照，非本次受灾现场；Ashraf Amra／UNRWA，CC BY-SA 3.0 IGO（https://creativecommons.org/licenses/by-sa/3.0/igo/）"
+          },
+          "glossary": [
+            {
+              "term": "流离失所者安置点",
+              "type": "term",
+              "explanation": "这是居民因战事离开住所后暂居的场所，并不一定有固定排水和公共设施。反复搬迁和拆装也会使部分帐篷更容易在风雨中受损。"
+            },
+            {
+              "term": "紧急排涝与临时住所",
+              "type": "term",
+              "explanation": "排水泵、燃料和清障设备可帮助排走积水，让受淹地点恢复使用。活动板房和预制住所解决的是失去遮蔽后的住处，和现场排涝属于不同的需求。"
+            }
+          ]
+        },
+        {
+          "headline": "以色列议会最迟12月14日表决新政府",
+          "summary": "以色列议会发言人12月7日说，议长已向全院通报加迪·艾森科特的组阁意向，最迟12月14日召开会议对新政府进行信任表决。艾森科特前一天表示已达成组阁协议，但政府还没有通过议会表决或宣誓就职。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "《以色列时报》引述议会发言人",
+              "url": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/7b8a0feab90305813016c9265ea93165"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Knesset_building.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Knesset_building.jpg/960px-Knesset_building.jpg",
+            "credit": "以色列议会大楼资料照，非本次会议现场；joshuapaquin，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "议会信任表决",
+              "type": "term",
+              "explanation": "拟议政府须接受议会表决，组阁人宣布能组成政府并不等于已经执政。议会发言人说，表决会议至少要在联盟协议提交议员审阅24小时后才能举行。"
+            },
+            {
+              "term": "少数政府",
+              "type": "term",
+              "explanation": "少数政府是指执政联盟自身没有过半议席，可能依靠联盟外议员支持来通过信任表决。外部支持与加入执政联盟或出任部长是不同的安排。"
+            }
+          ]
+        },
+        {
+          "headline": "英乌领导人在伦敦会晤，英国宣布新一批援助",
+          "summary": "英国首相12月7日在唐宁街会见乌克兰总统，宣布将提供新一批军事援助，双方同意任何和平安排都需要给乌克兰明确、具体的安全保障。同一天在伦敦举行的第五届克里米亚平台议会峰会也讨论了乌克兰局势。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "英国政府会晤通报",
+              "url": "https://www.gov.uk/government/news/pm-meeting-with-president-zelenskyy-of-ukraine-7-december-2026"
+            },
+            {
+              "name": "英国政府援助公告",
+              "url": "https://www.gov.uk/government/news/uk-steps-up-support-for-ukraine-as-leaders-meet-inspiring-brits-benefitting-from-joint-partnership"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Outside_10_Downing_Street_%2815469751621%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Outside_10_Downing_Street_%2815469751621%29.jpg/960px-Outside_10_Downing_Street_%2815469751621%29.jpg",
+            "credit": "英国首相府唐宁街10号外景资料照，非本次会晤现场；Malcolm Murdoch，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "克里米亚平台议会峰会",
+              "type": "term",
+              "explanation": "这是围绕克里米亚问题开展的多边议会会议，本届在伦敦召开。它与英国首相随后同乌克兰总统举行的双边会晤是两项不同的活动。"
+            },
+            {
+              "term": "安全保障",
+              "type": "term",
+              "explanation": "这里指旨在降低未来再次发生冲突风险的机制。英乌本次表示需要明确保障，并不意味着已经公布各方承担的具体义务。"
+            }
+          ]
+        },
+        {
+          "headline": "联合国为2027年人道救援呼吁筹款370亿美元",
+          "summary": "联合国人道主义事务协调厅12月7日在日内瓦发布年度计划，拟在41个国家向1.48亿人提供紧急援助；370亿美元是筹资目标，不是已到账金额。",
+          "sources": [
+            {
+              "name": "联合国：2027年人道救援筹资计划",
+              "url": "https://www.un.org/en/humanitarians-seek-37-billion-aid-operations-2027"
+            },
+            {
+              "name": "美联社：日内瓦发布现场与分项",
+              "url": "https://apnews.com/article/df5392c63844cf4a093c9cecbf2b07aa"
+            },
+            {
+              "name": "路透社：年度筹款说明",
+              "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/07/un-raises-2027-aid-appeal-to-37-billion-as-ebola-el-nio-fuel-needs"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/960px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg",
+            "credit": "联合国日内瓦万国宫资料图，非发布现场；Juan Sanchez Gil／维基共享资源；CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "联合国人道主义事务协调厅",
+              "type": "org",
+              "explanation": "它负责协调联合国机构、非政府组织及其他伙伴的人道救援工作。年度筹款将各机构的救援需求汇总，不代表由协调厅独自发放。"
+            },
+            {
+              "term": "筹资覆盖率",
+              "type": "concept",
+              "explanation": "指已获得的资金占公开筹资需求的比例。它会随着捐款到账和计划调整而变化，与获得过援助的人数比例不是一回事。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "逾百国在约旦通过宣言，重申保护战区平民",
+          "summary": "红十字国际委员会12月7日公布，在约旦死海举行的高级别会议通过《在战争中维护人道宣言》，承诺把遵守国际人道法作为政治优先事项；约旦外交部长表示有133国支持。中国与巴西、法国、约旦、哈萨克斯坦、南非及红十字国际委员会于2024年共同发起相关倡议。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "红十字国际委员会：宣言原文",
+              "url": "https://www.icrc.org/en/statement/declaration-preserving-humanity-in-war"
+            },
+            {
+              "name": "红十字国际委员会：发起国与背景",
+              "url": "https://www.icrc.org/en/news-release/global-landmarks-light-symbolize-red-lines-war-world-leaders-gather-jordan"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/americas/more-than-100-states-sign-declaration-uphold-rules-war-amid-rising-global-2026-12-07/"
+            },
+            {
+              "name": "约旦国家通讯社",
+              "url": "https://pt1.petra.gov.jo/index.php/en/news/fm-133-countries-endorse-declaration-on-humanity-in-war-jordan-ready-to-send-hundreds-of-aid-trucks-daily-to-gaza%C2%A0"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Dead_Sea%2C_Jordanian_Shore.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Dead_Sea%2C_Jordanian_Shore.jpg/960px-Dead_Sea%2C_Jordanian_Shore.jpg",
+            "credit": "约旦一侧死海岸边资料照，非会议现场；Alexandermcnabb，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "国际人道法",
+              "type": "term",
+              "explanation": "它是在武装冲突中保护平民、伤病员等不参加或不再参加战斗人员的规则。以《日内瓦公约》为核心，适用并不取决于哪一方发动战争。"
+            },
+            {
+              "term": "政治宣言",
+              "type": "term",
+              "explanation": "这份文件重申已有的国际人道法义务，并呼吁各国改善落实。它不是一项另设处罚或执行机构的新条约。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "纳斯达克23小时交易已启用，首场夜盘从美东周日晚开始",
+          "importance": "notable",
+          "summary": "纳斯达克确认，12月6日美国东部时间晚9点开始，纳斯达克股票市场启用每周5天、每日23小时的交易安排，北京时间对应12月7日上午10点。美东常规盘仍为9:30至16:00，20:00至21:00保留一小时的每日休市。",
+          "sources": [
+            {
+              "name": "纳斯达克（启用确认与交易时段）",
+              "url": "https://www.nasdaq.com/23-5-trading"
+            },
+            {
+              "name": "上海证券交易所（现行交易规则）",
+              "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/exchange/c/c_20260424_10816482.shtml"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:NASDAQ_studio.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/NASDAQ_studio.jpg/960px-NASDAQ_studio.jpg",
+            "credit": "资料图：纽约时代广场纳斯达克演播室，Luis Villa del Campo 摄，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "全球交易时段",
+              "type": "term",
+              "explanation": "纳斯达克将美东21:00至次日9:30以及16:00至20:00归为全球交易时段，周日晚9点开始的一段划作下一交易日。能否参加特定时段还取决于券商实际提供的服务。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "上交所现行股票竞价交易仍主要在北京时间9:30至11:30、13:00至15:00，按阶段采用连续竞价和收盘集合竞价，另有开盘集合竞价。纳斯达克新增的美东夜盘在冬令时与亚洲白天重叠，但不是沪市交易时间的变化。"
+            }
+          ]
+        },
+        {
+          "headline": "欧元区三季度GDP环比增0.4%，就业人数持平",
+          "importance": "routine",
+          "summary": "欧盟统计局12月7日公布，剔除季节因素后，欧元区三季度GDP环比增长0.4%，低于二季度的0.7%，同比增长1.3%。同期就业人数环比持平，同比增加0.4%。",
+          "sources": [
+            {
+              "name": "欧盟统计局（三季度GDP与就业）",
+              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-07122026-ap"
+            },
+            {
+              "name": "国家统计局（三季度GDP初步核算）",
+              "url": "https://www.stats.gov.cn/zwfwck/sjfb/202610/t20261019_1965618.html"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:Berlaymont_EU_Building-Brussels.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Berlaymont_EU_Building-Brussels.jpg/960px-Berlaymont_EU_Building-Brussels.jpg",
+            "credit": "资料图：布鲁塞尔欧盟委员会总部，acediscovery 摄，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），按比例缩小。"
+          },
+          "glossary": [
+            {
+              "term": "经季节调整的实际GDP",
+              "type": "term",
+              "explanation": "实际GDP把价格涨跌与产出变化分开；季节调整再减少节假日等一年中反复出现的影响。因此同一季度可以同时出现环比增长放缓、同比增速上升。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "按国家统计局初步核算，中国同为2026年三季度的实际GDP环比增长1.2%、同比增长4.5%，欧元区分别是0.4%和1.3%。两边比较的是相同季度的实际经济增速，不把一边的同比与另一边的环比混比。"
+            }
+          ]
+        },
+        {
+          "headline": "德国10月制造业订单环比跌3.1%，汽车和机械拖累",
+          "importance": "routine",
+          "summary": "德国联邦统计局12月7日公布，剔除价格、季节和日历因素后，德国10月制造业新订单环比下降3.1%，汽车和机械设备制造订单分别下降7.9%与8.6%。德国境内客户订单下降10.5%，境外订单反而增加2.1%。",
+          "sources": [
+            {
+              "name": "德国联邦统计局（制造业新订单）",
+              "url": "https://www.destatis.de/EN/Press/2026/12/PE26_423_421.html"
+            },
+            {
+              "name": "国家统计局（10月制造业PMI新订单分项）",
+              "url": "https://www.stats.gov.cn/sj/sjjd/202610/t20261031_1965719.html"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:VW_Wolfsburg.JPG"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/VW_Wolfsburg.JPG/330px-VW_Wolfsburg.JPG",
+            "credit": "资料图：德国沃尔夫斯堡大众工厂，High Contrast 摄，CC BY 2.0 DE（https://creativecommons.org/licenses/by/2.0/de/），按比例缩小。"
+          },
+          "glossary": [
+            {
+              "term": "制造业新订单",
+              "type": "term",
+              "explanation": "德国统计的是选定制造业行业当月收到的订单价值，扣除价格变动后再比较。订单可能先于交货和收入变动，也会受大单拖动，不能直接用来代替月度产量。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "未找到德国同口径的中国10月制造业订单金额环比序列。作为同月需求信号，中国国家统计局制造业PMI的新订单分项是49.4，比上月下降1.1个百分点；它反映问卷中的变化方向，不是订单额跌幅。"
+            }
+          ]
+        },
+        {
+          "headline": "美国10月消费信贷增长放缓，循环信贷转降",
+          "importance": "routine",
+          "summary": "美联储12月7日公布，美国10月消费信贷按季调折年率增长1.4%，低于修订后的9月6.0%。以信用卡为主的循环信贷下降2.6%，汽车贷款等非循环信贷增长2.8%，两项也都是折年率。",
+          "sources": [
+            {
+              "name": "美联储（G.19消费信贷报告）",
+              "url": "https://www.federalreserve.gov/releases/g19/current/"
+            },
+            {
+              "name": "中国人民银行（住户消费性贷款统计口径）",
+              "url": "https://wzdt.pbc.gov.cn/eportal/ui?msgDataId=88d0ef1b297d4820b64f1d2860e8f4fc&pageId=77c3557bd521439ea5cd869f5393ba98"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:Federal_Reserve.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Federal_Reserve.jpg/960px-Federal_Reserve.jpg",
+            "credit": "资料图：美联储华盛顿埃克尔斯大楼，Dan Smith（Rdsmith4）摄，CC BY-SA 2.5（https://creativecommons.org/licenses/by-sa/2.5/）。"
+          },
+          "glossary": [
+            {
+              "term": "循环信贷",
+              "type": "term",
+              "explanation": "循环信贷让借款人在额度内借款、还款后再借，信用卡是常见形式。非循环信贷通常按固定借款额和期限偿还，例如多数汽车贷款；折年率是把月度变动折算为一年速度，并非实际同比。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "没有找到与美国G.19相同的中国10月季调折年率，不做数值对比。人民银行的住户消费性贷款不含房贷，涵盖信用卡、汽车和助学贷款等，但不计入资产证券化产品，不能直接用其余额推算美国口径的两类增速。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "特斯拉和SpaceX终止合并谈判，未就估值等条件达成一致",
+          "summary": "特斯拉和SpaceX于12月7日分别向美国证券交易委员会提交文件，确认双方未能就包括估值在内的交易条件达成一致，已终止合并谈判。特斯拉同时解散了负责谈判的董事会特别委员会。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "特斯拉提交的8-K文件",
+              "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+            },
+            {
+              "name": "SpaceX提交的8-K文件",
+              "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_first_deliveries.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Tesla_Model_S_first_deliveries.jpg/960px-Tesla_Model_S_first_deliveries.jpg",
+            "credit": "2012年特斯拉在加州弗里蒙特交付Model S的资料照，不是谈判现场；Flickr用户jurvetson（Tim Draper／Steve Jurvetson），CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "董事会特别委员会",
+              "type": "term",
+              "explanation": "公司可由没有直接利益冲突的董事组成小组，独立审查或谈判可能涉及关联方的交易。本次谈判终止后，特斯拉解散了其特别委员会并结束了相关顾问的聘用。"
+            },
+            {
+              "term": "估值",
+              "type": "term",
+              "explanation": "估值是谈判各方对企业值多少钱的估计，不是已确定的成交价。两家公司说估值是未谈拢的条件之一，没有披露双方各自提出的价格。"
+            }
+          ]
+        },
+        {
+          "headline": "美国众院公开英伟达总法律顾问笔录，披露停售通知做法",
+          "summary": "美国众议院两个委员会12月7日公开英伟达总法律顾问蒂姆·泰特12月2日的宣誓访谈笔录，区别于此前公开的黄仁勋笔录。委员会引述泰特称，英伟达不会在客户被列入停售名单时自动通知整机制造商，这一做法成为对涉华芯片出口合规的审查焦点之一。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美国众议院外交事务委员会：发布说明与笔录",
+              "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Nvidia_sign.jpg/960px-Nvidia_sign.jpg",
+            "credit": "加州圣克拉拉英伟达园区标识资料照，非访谈现场；Will Buckner，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "停售名单",
+              "type": "term",
+              "explanation": "这里指英伟达的内部客户管控，不等于美国政府的出口管制名单。委员会在发布说明中引用了笔录第28页有关是否自动向整机制造商发出通知的证词。"
+            },
+            {
+              "term": "宣誓访谈笔录",
+              "type": "term",
+              "explanation": "国会委员会可以在非公开场合询问证人，再对外公布记录。笔录提供可核对的证词，不等于委员会、监管机构或法院已经认定违法。"
+            }
+          ]
+        },
+        {
+          "headline": "Verizon签署两项交易，拟收购光纤运营商和98个市场的频谱许可",
+          "summary": "美国电信运营商Verizon于12月7日宣布签约，拟以约65亿美元收购光纤宽带运营商Fidium，并以15亿美元购买Array在98个市场的中频频谱许可。两笔交易均尚未交割，仍须获得监管批准并满足其他条件。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "Verizon：两项协议公告",
+              "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum"
+            },
+            {
+              "name": "美国证交会：Array频谱协议披露",
+              "url": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000054/ad-20261204.htm"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Verizon_Wireless_store.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Verizon_Wireless_store.jpg/960px-Verizon_Wireless_store.jpg",
+            "credit": "Verizon美国门店资料照，不是Fidium网络设备；Anthony92931，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "光纤宽带",
+              "type": "term",
+              "explanation": "光纤用光传输数据，可把固定网络接入家庭和企业。Fidium在一些非大城市市场已有光纤业务，收购若完成才会改变这些网络资产的归属。"
+            },
+            {
+              "term": "中频频谱许可",
+              "type": "term",
+              "explanation": "频谱许可是运营商在指定地区使用特定无线电频段的权利，并不代表收购实体基站。Verizon说交易涉及255项许可，覆盖约3200万人所在地区。"
+            }
+          ]
+        },
+        {
+          "headline": "Meta把Muse个人AI助手扩展至欧盟成年用户",
+          "summary": "Meta于12月7日宣布，年满18岁的欧盟用户即日起可以通过iOS、安卓和网页使用其个人AI助手Muse。公司称欧盟版会连接部分全球和当地服务，并计划在未来几个月把Muse扩展到旗下人工智能眼镜。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Meta：Muse欧盟上线公告",
+              "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Meta_Headquarters_Sign.jpg/960px-Meta_Headquarters_Sign.jpg",
+            "credit": "2022年美国门洛帕克Meta总部入口资料照，不是Muse产品界面；Nokia621，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "Muse",
+              "type": "term",
+              "explanation": "这是Meta单独推出的个人人工智能助手，本次变化是扩大至欧盟成年人。眼镜端仍是后续计划，不属于这次首发范围。"
+            },
+            {
+              "term": "服务连接器",
+              "type": "term",
+              "explanation": "连接器让助手在获得授权后与外部应用或服务交互，能用哪些服务取决于市场和产品所列选项。Meta只说明涵盖全球及当地合作伙伴，不等于每个欧盟市场都提供同一套连接。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "中英公布五年教育合作框架，拟设联合委员会逐年检查进展",
+          "summary": "英国教育部12月7日公布与中国教育部达成的五年合作框架，范围包括学校教育、职业技能、高等教育和数字教育。双方拟设由两国官员共同主持的联合委员会，至少每年会面一次，检查合作进展。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "英国教育部公告",
+              "url": "https://www.gov.uk/government/news/uk-and-china-agree-new-5-year-education-partnership"
+            },
+            {
+              "name": "五年合作框架全文",
+              "url": "https://www.gov.uk/government/publications/5-year-education-cooperation-framework-between-the-uk-and-china/uk-and-china-education-cooperation-framework"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Radcliffe_Camera%2C_Oxford.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Radcliffe_Camera%2C_Oxford.jpg/960px-Radcliffe_Camera%2C_Oxford.jpg",
+            "credit": "英国牛津大学拉德克利夫图书馆资料照，非签署现场；Mike Peel，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/），缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "联合委员会",
+              "type": "term",
+              "explanation": "中英双方各指派一名高级官员共同主持。会议至少每年举行一次，可现场或线上进行，主要检查行动计划、交换信息和讨论优先事项。"
+            },
+            {
+              "term": "教育合作框架",
+              "type": "term",
+              "explanation": "这是两国教育部门为未来五年约定的合作范围和工作方式。具体项目与资金安排仍须遵守各自的法律和政策，框架本身不等于学校招生政策发生变化。"
+            }
+          ]
+        },
+        {
+          "headline": "柬埔寨启动五年儿童营养合作，计划加强基层筛查和转诊",
+          "summary": "柬埔寨政府和联合国儿童基金会12月7日在金边启动五年合作，重点改善孕产妇和儿童营养，并加强对消瘦儿童的早期识别、转诊与治疗。项目支持把五岁以下儿童消瘦比例从9.6%降至2030年的5%以下，这是目标而非已达成结果。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "联合国儿童基金会柬埔寨办公室",
+              "url": "https://www.unicef.org/cambodia/press-releases/launch-child-nutrition-fund-partnership-tackle-malnutrition-cambodia"
+            },
+            {
+              "name": "儿童营养研究",
+              "url": "https://www.unicef.org/cambodia/reports/divergent-drivers-child-stunting-and-wasting-cambodia"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Skyline_of_Phnom_Penh.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Skyline_of_Phnom_Penh.jpg/960px-Skyline_of_Phnom_Penh.jpg",
+            "credit": "柬埔寨首都金边2022年资料照，非发布会现场；Mao Piseth，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/），缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "儿童消瘦",
+              "type": "term",
+              "explanation": "儿童消瘦指儿童相对于身高体重偏低，是急性营养不良的表现。它与按年龄衡量身高的生长迟缓不是同一个指标。"
+            },
+            {
+              "term": "儿童营养基金",
+              "type": "term",
+              "explanation": "这是联合国儿童基金会牵头的筹资和协调机制，帮助各国扩大抗营养不良服务。柬埔寨这项合作不仅关注治疗，也把孕期营养和婴幼儿喂养纳入预防。"
+            }
+          ]
+        },
+        {
+          "headline": "英国启动英格兰建筑安全制度审查，征集居民和行业意见",
+          "summary": "英国政府12月7日启动对英格兰建筑安全监管制度的独立审查，邀请居民、开发商和行业机构提供证据，评估制度实施后对住房安全和建设的影响。审查预计2027年春发布阶段报告，9月前发布最终报告，目前尚未提出新规定。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英国住房、社区和地方政府部",
+              "url": "https://www.gov.uk/government/news/government-launches-review-of-building-safety-system"
+            },
+            {
+              "name": "英国议会书面声明",
+              "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-07/hcws544"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Tower_blocks_from_Silchester_Road_W10_-_geograph.org.uk_-_1485104.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tower_blocks_from_Silchester_Road_W10_-_geograph.org.uk_-_1485104.jpg/960px-Tower_blocks_from_Silchester_Road_W10_-_geograph.org.uk_-_1485104.jpg",
+            "credit": "伦敦西部住宅楼2009年资料照，左侧为火灾前的格伦费尔塔；Robin Sones，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "《2022年建筑安全法》",
+              "type": "term",
+              "explanation": "这部法律在格伦费尔塔火灾后制定，重整建筑安全监管。其第162条要求就指定监管事项开展独立审查。"
+            },
+            {
+              "term": "独立审查",
+              "type": "term",
+              "explanation": "负责人将参照实际运行数据，并向受制度影响的居民、建设行业和监管机构取证。审查报告提出建议，不会直接改变现行建筑规则。"
+            }
+          ]
+        },
+        {
+          "headline": "韩国公示机场开发规划草案，清州机场拟增民航专用跑道",
+          "summary": "韩国国土交通部12月7日在世宗举行公听会，公开第七期机场开发综合规划草案，把清州机场新建民航专用跑道列为新增项目。忠清北道称，若相关特别法获通过且项目免做预备可行性调查，最快可在2030年底开工。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "韩国国土交通部公听会公告",
+              "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092656"
+            },
+            {
+              "name": "韩联社引述忠清北道",
+              "url": "https://www.yna.co.kr/view/AKR20261207131200064?section=local%2Fall"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Cheongju_airport_20090404.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Cheongju_airport_20090404.jpg/960px-Cheongju_airport_20090404.jpg",
+            "credit": "韩国清州机场2009年资料照，非跑道施工现场；Sonata，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/），缩小展示"
+          },
+          "glossary": [
+            {
+              "term": "民航专用跑道",
+              "type": "term",
+              "explanation": "清州机场现为民航和军航共用机场。这次列入草案的是一条拟供民用航空器专门使用的新跑道。"
+            },
+            {
+              "term": "预备可行性调查",
+              "type": "term",
+              "explanation": "大型公共投资在推动前可能需要经过这一评估程序。忠清北道提出的2030年底开工时间依赖特别法及免评估条件，不是已确定的工期。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "NASA公布罗曼太空望远镜首批七幅图，银河中心一图逾三亿颗星",
+          "summary": "NASA于美国当地12月7日公布罗曼太空望远镜首批七幅图像，包括猎户座星云、银河系中心与约6500万光年外的天炉座A星系。团队说，银河中心图像含逾三亿颗恒星，取像用时不到一天；望远镜计划于2027年1月开始全面科学观测。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "NASA正式发布",
+              "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+            },
+            {
+              "name": "NASA银河中心影像说明",
+              "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"
+            },
+            {
+              "name": "天炉座A原图与署名",
+              "url": "https://science.nasa.gov/asset/roman/fornax-a/"
+            }
+          ],
+          "image": {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M90ZZTSTZEH4SZN6SVCJZVN4.jpg?fit=clip&h=2000&w=2000",
+            "credit": "本次发布中的天炉座A（右）及NGC 1317（左）；NASA、STScI、Caltech/IPAC。图像处理：Alyssa Pagan、Joseph DePasquale、Robert Hurt、Dario Fadda、Maxime Rizzo。"
+          },
+          "glossary": [
+            {
+              "term": "天炉座A",
+              "type": "term",
+              "explanation": "天炉座A即NGC 1316，是约6500万光年外的一座透镜状星系。罗曼的大视场在一张图上记录了主星系外围的恒星壳层、微弱星流以及附近的另一个星系NGC 1317。"
+            },
+            {
+              "term": "十亿像素图像",
+              "type": "term",
+              "explanation": "十亿像素表示画面约由十亿个采样点组成，并不等于拍到了十亿个天体。大视场和高分辨率结合，能同时保留银河中心大片区域和其中密集恒星的位置细节。"
+            }
+          ]
+        },
+        {
+          "headline": "古克什执黑赢下世界冠军赛第十一局，将分差缩至一分",
+          "summary": "12月7日，印度卫冕冠军古克什在瑞士的世界冠军赛中，凭长时间的车残局拿下他对辛达罗夫的本届首胜。乌兹别克斯坦挑战者仍以6比5领先，慢棋赛程还剩三局。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "国际棋联第十一局直播",
+              "url": "https://www.youtube.com/live/M0q7Ut0mKX0"
+            },
+            {
+              "name": "《卫报》赛后报道",
+              "url": "https://www.theguardian.com/sport/2026/dec/07/gukesh-sindarov-world-chess-championship-game-11-win"
+            },
+            {
+              "name": "资料照与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Gukesh_D_2026_Olympiad.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Gukesh_D_2026_Olympiad.jpg/960px-Gukesh_D_2026_Olympiad.jpg",
+            "credit": "古克什在2026年国际象棋奥林匹克团体赛的资料照，非本局现场；Yunfan Zhao / lichess.org，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "车残局",
+              "type": "term",
+              "explanation": "双方大部分棋子离场而仍有车时，往往进入车残局。车的活动空间、王的位置和兵能否升变，都可能比暂时多一枚兵更重要。"
+            },
+            {
+              "term": "执黑",
+              "type": "term",
+              "explanation": "国际象棋每局由白方先走，黑方后走。多局对抗赛中双方轮换颜色；古克什在第十一局后手赢棋，下一局将换执白。"
+            }
+          ]
+        },
+        {
+          "headline": "韦布研究七颗热木星：它们形成时或吸收了大量固体小天体",
+          "summary": "马克斯·普朗克天文研究所12月7日公布，团队用韦布望远镜比较七颗热木星的大气光谱，发现其碳、氧等元素的比例更符合吸收大量岩石和冰质小天体的情形。研究还不能确认，轨道倾斜与否会不会造成明显的大气组成差异。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "马克斯·普朗克天文研究所",
+              "url": "https://www.mpia.de/news/science/2026-11-bowie-ahrer"
+            },
+            {
+              "name": "英国皇家天文学会月刊论文",
+              "url": "https://academic.oup.com/mnras/article/554/1/stag2026/9176386"
+            },
+            {
+              "name": "NASA示意图说明",
+              "url": "https://science.nasa.gov/asset/webb/exoplanet-wasp-17-b-artists-concept/"
+            }
+          ],
+          "image": {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2023/10/STScI-01HC3AY82PXH352B641ZRYNNNS.png?fit=clip&h=2000&w=2000",
+            "credit": "样本之一WASP-17 b的旧艺术示意图，并非实拍；NASA、ESA、CSA、Ralf Crawford（STScI）。"
+          },
+          "glossary": [
+            {
+              "term": "热木星",
+              "type": "term",
+              "explanation": "热木星是体积或质量与木星相近、但轨道非常靠近母恒星的气态巨行星。这类行星常在数天内绕恒星一周，温度远高于太阳系的木星。"
+            },
+            {
+              "term": "透射光谱",
+              "type": "term",
+              "explanation": "当行星掠过恒星前方时，一小部分星光会穿过行星大气。不同分子吸收不同波长的光，天文学家据此推断大气组成，而不是直接拍到气体分子。"
+            }
+          ]
+        },
+        {
+          "headline": "量子纠缠在超薄氮化硼中实现，无需将样品降到低温",
+          "summary": "《自然·材料》近日发表普渡大学团队的研究：他们在室温下让超薄六方氮化硼中的电子自旋与原子核自旋产生纠缠，并用核自旋延长量子信息的可用时间。这仍是材料实验，不代表可量产的量子传感器已经问世。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "《自然·材料》原论文",
+              "url": "https://www.nature.com/articles/s41563-026-02805-1"
+            },
+            {
+              "name": "普渡大学物理与天文系",
+              "url": "https://www.physics.purdue.edu/news/2026/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors.html"
+            },
+            {
+              "name": "晶体示意图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Hexagonal_Boron_Nitride.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Hexagonal_Boron_Nitride.jpg/960px-Hexagonal_Boron_Nitride.jpg",
+            "credit": "六方氮化硼晶体结构示意图，并非本次实验图；SJ879 C，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "六方氮化硼",
+              "type": "term",
+              "explanation": "这是由硼、氮原子交替排列形成的层状材料，每层的晶格呈蜂窝状。晶格中的个别缺陷可以束缚电子，为研究自旋提供位置。"
+            },
+            {
+              "term": "自旋纠缠",
+              "type": "term",
+              "explanation": "自旋是一种量子性质，不能简单理解为粒子像陀螺那样转动。两个自旋若发生纠缠，描述测量结果时就必须通过共同的量子状态来理解两者的关联。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "金球奖公布提名，《奥德赛》以九项领跑电影类",
+          "summary": "第84届金球奖于12月7日公布提名，克里斯托弗·诺兰执导的《奥德赛》获九项提名，《怒呛人生》以五项领跑电视类。颁奖礼定于2027年1月10日举行。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "官方公告",
+              "url": "https://goldenglobes.com/articles/nominations-announced-for-84th-annual-golden-globes/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:ChrisNolanBFI150224_%2810_of_12%29_%2853532289710%29_%28cropped%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/ChrisNolanBFI150224_%2810_of_12%29_%2853532289710%29_%28cropped%29.jpg/960px-ChrisNolanBFI150224_%2810_of_12%29_%2853532289710%29_%28cropped%29.jpg",
+            "credit": "诺兰2024年在BFI南岸中心活动资料照，Raph_PH 原摄，Krimuk2.0 裁切，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "金球奖",
+              "type": "term",
+              "explanation": "金球奖同时评选电影和电视作品。此次公布的是提名名单，尚不是获奖结果。"
+            },
+            {
+              "term": "剧情片与音乐或喜剧片",
+              "type": "term",
+              "explanation": "金球奖将最佳电影分为剧情类和音乐或喜剧类。《奥德赛》入围剧情类最佳电影。"
+            }
+          ]
+        },
+        {
+          "headline": "英国独立电影奖揭晓，《我看见楼房如闪电般倒下》获五奖",
+          "summary": "英国电影协会12月7日确认，克里奥·巴纳德执导的《我看见楼房如闪电般倒下》（暂译）获五项英国独立电影奖，包括最佳英国独立影片及最佳导演。另三项是选角、剪辑和音乐监督。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "官方公告",
+              "url": "https://www.bfi.org.uk/news/i-see-buildings-fall-like-lightning-among-bfi-backed-winners-british-independent-film-awards-2026"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Clio_Barnard.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Clio_Barnard.jpg/960px-Clio_Barnard.jpg",
+            "credit": "导演克里奥·巴纳德资料照，Karloz Byrnison / Festival Ambulante，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "英国独立电影奖",
+              "type": "term",
+              "explanation": "这个奖项聚焦英国独立电影，也设单独的国际影片奖。导演、表演及多项幕后制作分开评奖。"
+            },
+            {
+              "term": "音乐监督",
+              "type": "term",
+              "explanation": "这项工作着重选择和落实影片所用的音乐，涉及与制片团队协调及处理作品使用许可。它并不等同于为影片作曲。"
+            }
+          ]
+        },
+        {
+          "headline": "Netflix宣布《疯狂动物城》导演制作新动画《埃迪与魔豆》",
+          "summary": "Netflix于12月7日公布面向家庭观众的新计划，里奇·摩尔执导的动画片《埃迪与魔豆》（暂译）将于2027年推出。平台还宣布动画《Steps》的衍生短片也将于2027年推出。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "官方公告",
+              "url": "https://about.netflix.com/en/news/netflix-families-new-films-series-games-experiences"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Rich_Moore.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Rich_Moore.jpg/960px-Rich_Moore.jpg",
+            "credit": "里奇·摩尔2012年圣迭戈动漫展资料照，Gage Skidmore，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "里奇·摩尔",
+              "type": "term",
+              "explanation": "他曾执导《无敌破坏王》，并参与执导迪士尼动画《疯狂动物城》。这次担任《埃迪与魔豆》的导演。"
+            },
+            {
+              "term": "衍生短片",
+              "type": "term",
+              "explanation": "衍生作品沿用原作的故事世界或部分人物，但可以独立讲一个较短的故事。Netflix公布的《Steps: Troll Troubles》是短片，不是给原作换名字。"
+            }
+          ]
+        },
+        {
+          "headline": "戛纳电影周在布宜诺斯艾利斯展映六部长片",
+          "summary": "戛纳电影节公布的电影周于12月7日至13日在布宜诺斯艾利斯高蒙影院举行。六部入选长片包括曾获戛纳并列最佳导演奖的《黑球》。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "官方公告",
+              "url": "https://www.festival-cannes.com/en/2026/semana-de-cine-2026-the-festival-de-cannes-returns-to-buenos-aires/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Gaumont_Cinema.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gaumont_Cinema.jpg/960px-Gaumont_Cinema.jpg",
+            "credit": "布宜诺斯艾利斯高蒙影院资料照，Cadaverexquisito，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）"
+          },
+          "glossary": [
+            {
+              "term": "戛纳电影周",
+              "type": "term",
+              "explanation": "这是把戛纳选出的影片带到阿根廷放映的活动，而非戛纳主竞赛的重办。展映把不同奖项获奖作品集中排入同一周。"
+            },
+            {
+              "term": "高蒙影院",
+              "type": "term",
+              "explanation": "这家影院位于布宜诺斯艾利斯。它是此次电影周的放映场地，片单面向当地观众。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "安妮·卡森发表诺贝尔文学演讲，从荷马史诗谈到「谁」",
+          "summary": "加拿大诗人安妮·卡森12月7日在斯德哥尔摩发表文学演讲，以《伊利亚特》中阿喀琉斯与吕卡翁的相遇展开对「谁」的追问，诺贝尔奖官方频道保留演讲视频。",
+          "sources": [
+            {
+              "name": "诺贝尔奖官方频道：文学演讲",
+              "url": "https://www.youtube.com/watch?v=4_YXtqlAlmw"
+            },
+            {
+              "name": "瑞典学院：演讲安排",
+              "url": "https://sv-se.eu.invajo.com/event/svenskaakademien/nobelforelasningmedannecarson"
+            },
+            {
+              "name": "《国家报》：演讲西班牙语全文",
+              "url": "https://elpais.com/cultura/2026-12-07/discurso-de-anne-carson-previo-a-la-entrega-del-nobel-de-literatura-tipos-de-quien.html"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Anne_Carson%2C_poet%2C_at_the_2024_National_Book_Awards.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Anne_Carson%2C_poet%2C_at_the_2024_National_Book_Awards.jpg/960px-Anne_Carson%2C_poet%2C_at_the_2024_National_Book_Awards.jpg",
+            "credit": "卡森在2024年美国国家图书奖活动的资料照；Jay Dixit／维基共享资源；CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "安妮·卡森",
+              "type": "person",
+              "explanation": "加拿大诗人、译者及古典学研究者。她的写作经常把古希腊文本与当代诗歌、散文并置。"
+            },
+            {
+              "term": "吕卡翁",
+              "type": "person",
+              "explanation": "卡森谈的是《伊利亚特》第二十一卷的特洛伊王子。这个人物向阿喀琉斯求饶的片段，成为演讲追问个人身份的切入点。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "《朱东润文集》在复旦首发，手稿补回《元好问传》逾万字",
+          "summary": "上海古籍出版社出版的《朱东润文集》12月6日在复旦首发，全套17册收录著作与译作等28种，另收朱东润写给长女的35封家书。",
+          "sources": [
+            {
+              "name": "复旦大学：首发回顾",
+              "url": "https://weibo.com/2/detail/5373444407165157"
+            },
+            {
+              "name": "陈尚君：编校缘起与述略",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34564562"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Guanghua_Tower_of_Fudan_University.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Guanghua_Tower_of_Fudan_University.jpg/960px-Guanghua_Tower_of_Fudan_University.jpg",
+            "credit": "复旦大学光华楼资料图，非发布会现场；谢宇杰／维基共享资源；CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "朱东润",
+              "type": "person",
+              "explanation": "中国文学史家、传记文学家，著有《张居正大传》等。其著述跨越数十年，原先散见于不同版本。"
+            },
+            {
+              "term": "据手稿补订",
+              "type": "concept",
+              "explanation": "编者将既刊文本和作者手稿对读，把可确认的缺文增补到新版本。《元好问传》此次补回一万多字，并非新作者续写。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "新加坡四大名著展今日对公众开放，展出中文古籍与本地马来语译本",
+          "summary": "新加坡国家图书馆与中国国家图书馆合办的《四大名著：经典再叙》12月7日举行开幕式，8日向公众开放，展品包括《红楼梦》己卯本与当地流传的马来语译本。",
+          "sources": [
+            {
+              "name": "新加坡国家图书馆：展览与开放日期",
+              "url": "https://exhibitions.nlb.gov.sg/fourclassics/about/"
+            },
+            {
+              "name": "新加坡总理办公室：12月7日开幕致辞全文",
+              "url": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-the-opening-of-the-four-classics-recast-and-retold-exhibition-dec-2026/"
+            },
+            {
+              "name": "《联合早报》：开幕与展品照片",
+              "url": "https://www.zaobao.com.sg/news/singapore/story20261207-10116638"
+            },
+            {
+              "name": "新加坡国家图书馆：马来语《三国演义》图文",
+              "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-11-issue-4-jan-mar-2016-chrita-dahulu-kala-sam-kok/"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Singapore_National_Library.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Singapore_National_Library.jpg/960px-Singapore_National_Library.jpg",
+            "credit": "新加坡国家图书馆馆舍资料照；IngridThomson／维基共享资源；CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "己卯本",
+              "type": "term",
+              "explanation": "指《脂砚斋重评石头记》的一个早期抄本系统。此次展览现场照片标注的是中国国家图书馆所藏版本。"
+            },
+            {
+              "term": "峇峇马来语",
+              "type": "term",
+              "explanation": "新加坡及周边一些土生华人社群使用的马来语变体。译者曾锦文曾将《三国演义》译成这种语言分册出版，并在册间刊出中文、英文和马来文读者来信。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "瓜达拉哈拉书展向索克语诗人米凯阿斯·桑切斯致敬",
+          "summary": "12月6日，美洲原住民族语言文学交流活动向墨西哥诗人米凯阿斯·桑切斯致敬，阿根廷诗人莉莉安娜·安卡劳与墨西哥演员奥费莉娅·梅迪纳现场朗诵她的诗。",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展：现场回顾",
+              "url": "https://www.fil.com.mx/prensa/boletin.asp?id=3478&ids=1"
+            },
+            {
+              "name": "《诗刊》：桑切斯的索克语原作",
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/157090/aj-jarais-tziupa"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Entrada_a_la_FIL_Guadalajara_2024.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Entrada_a_la_FIL_Guadalajara_2024.jpg/960px-Entrada_a_la_FIL_Guadalajara_2024.jpg",
+            "credit": "2024年瓜达拉哈拉国际书展入口资料照，非致敬现场；Freddy eduardo／维基共享资源；CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "索克语",
+              "type": "term",
+              "explanation": "墨西哥的原住民族语言之一。桑切斯以索克语写诗，读者还可对照她本人的西班牙语版本。"
+            },
+            {
+              "term": "莉莉安娜·安卡劳",
+              "type": "person",
+              "explanation": "来自阿根廷里瓦达维亚海军准将城的马普切诗人。她在本届书展的致敬活动中参与朗诵。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "桑德森的新作《十二月之火》将推出英语精装版",
+          "summary": "Tor Books排定12月8日在美国推出布兰登·桑德森的英语精装《十二月之火》（暂译），这部作品由其架空宇宙中的旅人霍伊德讲述，可以独立阅读。",
+          "sources": [
+            {
+              "name": "Tor Books：版本与发行日期",
+              "url": "https://us.macmillan.com/books/9781250462657/thefiresofdecember/"
+            },
+            {
+              "name": "桑德森官网：作者试读",
+              "url": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december"
+            }
+          ],
+          "image": {
+            "url": "https://mpd-biblio-covers.imgix.net/9781250462657.jpg",
+            "credit": "Tor Books／Macmillan 官方书封"
+          },
+          "glossary": [
+            {
+              "term": "寰宇（Cosmere）",
+              "type": "term",
+              "explanation": "桑德森多部小说共享的架空宇宙，包括《迷雾之子》和《飓光志》所属世界。不同小说可以发生在不同星球，不必先读完所有系列。"
+            },
+            {
+              "term": "霍伊德",
+              "type": "person",
+              "explanation": "能在不同世界旅行的讲故事者，也是这套独立小说的叙述者。按出版社说明，该组作品可以任意顺序阅读。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "劳丽·多夫新作《雨鸦之啼》将推出美国精装版",
+          "summary": "美版精装《雨鸦之啼》（暂译）定于12月8日发行，劳丽·多夫让调查员斯塔尔在一宗油田工人死亡案中重查多年前的失踪悬案。",
+          "sources": [
+            {
+              "name": "企鹅兰登书屋：出版页",
+              "url": "https://www.penguinrandomhouse.com/books/796373/cry-of-the-rain-crow-by-laurie-l-dove/9780593956540/"
+            }
+          ],
+          "image": {
+            "url": "https://images1.penguinrandomhouse.com/cover/9780593956540",
+            "credit": "企鹅兰登书屋官方书封"
+          },
+          "glossary": [
+            {
+              "term": "劳丽·多夫",
+              "type": "person",
+              "explanation": "美国作家，也是该系列前作《暗影面具》（Mask of the Deer Woman，暂译）的作者。新书延续调查员斯塔尔的故事。"
+            },
+            {
+              "term": "旧案重查",
+              "type": "concept",
+              "explanation": "小说中的失踪案在新案发生前已过去多年。两起案件之间是否有关联，是这一册推动情节的疑问。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "墨西哥作家圣陶拉亚在书展介绍第二部长篇",
+          "summary": "12月5日，希梅娜·圣陶拉亚在瓜达拉哈拉国际书展介绍《夜深处的一座花园》（暂译），并谈到如何以虚构人物处理自己的童年遭遇。",
+          "sources": [
+            {
+              "name": "瓜达拉哈拉国际书展：现场回顾",
+              "url": "https://www.fil.com.mx/prensa/boletin.asp?id=3474&ids=1"
+            },
+            {
+              "name": "瓜达拉哈拉国际书展：节目单",
+              "url": "https://fil.com.mx/prog/resultados.asp?a=Santaolalla&b=3&e=2026&f=0&ids=0&idsr=0&lan=1&n=Ximena&r=0"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:FIL_Guadalajara_2024.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/FIL_Guadalajara_2024.jpg/960px-FIL_Guadalajara_2024.jpg",
+            "credit": "2024年瓜达拉哈拉国际书展资料照，非本次发布会；Christian Cariño／维基共享资源；CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "希梅娜·圣陶拉亚",
+              "type": "person",
+              "explanation": "墨西哥小说家。《夜深处的一座花园》是她的第二部长篇。"
+            },
+            {
+              "term": "自传性小说",
+              "type": "concept",
+              "explanation": "作者借自身经验写作，但可以虚构人物、情节和叙述视角。这本书以小说而非纪实传记的形式出版。"
+            }
+          ],
+          "importance": "routine"
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "坂本花织在2025年波士顿世界花样滑冰锦标赛女子自由滑中。",
+          "source": {
+            "name": "维基共享资源：图片与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Kaori_Sakamoto_2025_Worlds_Free_Skate_01.jpg"
+          },
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Kaori_Sakamoto_2025_Worlds_Free_Skate_01.jpg",
+            "credit": "资料照；FloweringDagwood／维基共享资源；CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "刘美贤亮相2025年世界花样滑冰锦标赛的表演滑。",
+          "source": {
+            "name": "维基共享资源：图片与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Alysa_Liu_2025_Worlds_Gala_00.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Alysa_Liu_2025_Worlds_Gala_00.jpg/960px-Alysa_Liu_2025_Worlds_Gala_00.jpg",
+            "credit": "资料照；FloweringDagwood／维基共享资源；CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "一只小熊猫的全身像，可以看清它红褐色的被毛和带环纹的长尾。",
+          "source": {
+            "name": "维基共享资源：图片与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Red_Panda_full_body_2024.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Red_Panda_full_body_2024.jpg/960px-Red_Panda_full_body_2024.jpg",
+            "credit": "资料照；Suyesha-Pooja／维基共享资源；CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "东京动物园里的一对丹顶鹤，黑白羽色衬出头顶的一点红。",
+          "source": {
+            "name": "维基共享资源：图片与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Cranes_japan.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Cranes_japan.jpg/960px-Cranes_japan.jpg",
+            "credit": "资料照；Sputnikcccp／维基共享资源；CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "葡萄牙·丰沙尔",
+        "paragraphs": [
+          "丰沙尔从马德拉岛南岸的港湾沿坡往上铺开。顺着老城区走到农贸市场，先迎面碰到的是卖花和果蔬的摊位，而不是海。1940年开门的这座市场至今仍供城里人买菜；入口处的瓷砖画留着旧日群岛的劳作图景，里面的货架则随着季节换颜色。走进门前不妨回头看看坡道：这一头是山上送来的水果，那一头就是渔船靠岸的城市。",
+          "早上适合去鱼市，拖到中午就错过了最忙的一段。摊头能看到外形细长的黑带鱼，葡萄牙语叫 espada-preto；本地也有把它和香蕉放到同一盘的做法。岛上的圆面包 bolo do caco 另有一种吃法：趁热剖开抹蒜香黄油，可以单吃，也能拿来夹肉。热面包入口先是蒜香，再是松软的面芯，与鱼摊的咸鲜是两种完全不同的味道。",
+          "市场也有一年里不同寻常的一晚。12月23日是当地的「市场之夜」，白天买菜的地方到夜里成为节前碰面的场所，周边街上也有人唱圣诞歌。游客看到的这一夜并不是市场的寻常营业状态：平时，这座市场最有生气的时候仍在早晨，给城市补上鲜鱼、花和当天要用的蔬果。"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Funchal%2C_Mercado_dos_Lavradores_%287%29.jpg/960px-Funchal%2C_Mercado_dos_Lavradores_%287%29.jpg",
+            "credit": "丰沙尔农贸市场大厅，2025年资料照；Palickap／维基共享资源；CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Mercado_dos_Lavradores_visto_da_Rua_Brigadeiro_Oudinot_%2853659430935%29.jpg/960px-Mercado_dos_Lavradores_visto_da_Rua_Brigadeiro_Oudinot_%2853659430935%29.jpg",
+            "credit": "从乌迪诺街看农贸市场外观，2024年资料照；Tony Hisgett／维基共享资源；CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          }
+        ]
+      }
+    }
+  ]
+}
