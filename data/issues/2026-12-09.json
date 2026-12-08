@@ -1,0 +1,1192 @@
+{
+  "date": "2026-12-09",
+  "title": "2026年12月9日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "漫出河岸的一道深蓝：佛罗里达圣约翰斯河",
+        "interpretation": "11月27日，NOAA-21卫星掠过佛罗里达半岛，拍下这幅12月8日由NASA发布的影像。顺着半岛东侧看，一条深蓝色的带子穿过浅湖和低地，那是圣约翰斯河及其漫过河岸的水。\n\n这种颜色不是人在现场能看见的色彩。图像把短波红外、近红外和可见光组合起来，让水显得深蓝、植被显得绿色、城镇偏灰。和NASA同页放出的上一年11月影像对照，湖泊之间原本较窄的水道如今像连成一整片。\n\n这里的洪水不是雨停就立刻结束。圣约翰斯河全长约500公里，高差不到9米，洪峰往下游移动得很慢。镜头拍到这片积水时，上游科科阿已经过了洪峰，而靠下游的桑福德后来还继续涨水。",
+        "image": {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir2_20261127.jpg?fit=clip&h=1499&w=768",
+          "credit": "Michala Garrison／NASA Earth Observatory，使用NASA EOSDIS LANCE、GIBS/Worldview和联合极轨卫星系统VIIRS数据；NASA公共影像。"
+        },
+        "sources": [
+          {
+            "name": "NASA 地球观测站",
+            "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/"
+          },
+          {
+            "name": "美国国家气象局桑福德河位站",
+            "url": "https://water.noaa.gov/gauges/snff1"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "德国选择党首次赢得州总理职位，西格蒙德在萨安州宣誓",
+          "summary": "德国萨克森-安哈尔特州议会12月8日选出德国选择党议员乌尔里希·西格蒙德担任州总理，他在第二轮拿到44票，高于42票门槛，随后宣誓。这是德国选择党首次取得一个州的政府首脑职位，不是联邦政府换届。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "萨克森-安哈尔特州议会",
+              "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
+            },
+            {
+              "name": "路透社报道（Investing.com转载）",
+              "url": "https://www.investing.com/news/world-news/afd-to-lead-germanys-first-farright-state-government-since-world-war-two-5073382"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Landtag_Sachsen-Anhalt_in_Magdeburg.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Landtag_Sachsen-Anhalt_in_Magdeburg.jpg/960px-Landtag_Sachsen-Anhalt_in_Magdeburg.jpg",
+            "credit": "2013年马格德堡州议会大楼资料图；FalkoMD／Wikimedia Commons，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "州总理",
+              "type": "term",
+              "explanation": "德国各州政府首脑一般由州议会选出，负责州级行政事务。州政府也通过联邦参议院参与联邦立法，但换一个州的首脑不会自动改变联邦政府。"
+            },
+            {
+              "term": "绝对多数",
+              "type": "term",
+              "explanation": "这里计算的是全部83名州议员的过半数，即至少42票，而不是只看谁在候选人中得票最多。西格蒙德首轮的41票虽领先，仍须进行第二轮。"
+            }
+          ]
+        },
+        {
+          "headline": "联合国：叙利亚两年近400万人返乡，难民署相关资金近乎减半",
+          "summary": "联合国难民署12月8日公布，自2024年12月叙利亚政治过渡以来，约186万名难民从境外返回，另有211万名境内流离失所者返乡。与此同时，约554万人仍在境内流离失所，难民署叙利亚应对行动资金从2024年的7.89亿美元降至2026年的4.20亿美元。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "联合国难民署",
+              "url": "https://www.unhcr.ca/news/unhcr-calls-for-sustained-support-as-nearly-4-million-syrians-return-home-in-two-years/"
+            },
+            {
+              "name": "联合国日内瓦记者会实录",
+              "url": "https://transcripts.un.org/en/briefing/geneva/2026-12-08"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg/960px-An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg",
+            "credit": "2013年约旦扎塔里叙利亚难民营资料图，并非本次返乡现场；美国国务院照片，公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "难民与境内流离失所者",
+              "type": "term",
+              "explanation": "这两类人都可能因战事离家，前者已经跨越国境，后者仍留在本国。难民署在这份通报中把跨境返回和境内返乡分别统计。"
+            },
+            {
+              "term": "返乡后的重新安置",
+              "type": "term",
+              "explanation": "返乡只是抵达原籍或选择重新定居的第一步，仍要恢复住房、证件、学校、医疗和生计。难民署强调返回应由本人在知情情况下自愿决定，并且安全、有尊严。"
+            }
+          ]
+        },
+        {
+          "headline": "肯尼亚高等法院判美肯卫生资助框架及数据协议违宪",
+          "summary": "肯尼亚高等法院12月8日宣布，与美国签订的卫生合作框架和相关数据共享协议立即无效，认为签署过程未遵守宪法对公众参与、透明度与问责的要求。框架于2025年12月签署，原定美国五年内向肯尼亚卫生部门提供16亿美元支持。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "肯尼亚卫生权益机构KELIN",
+              "url": "https://www.kelinkenya.org/high-court-of-kenya-declares-the-kenya-usa-health-cooperation-framework-and-data-sharing-agreement-unconstitutional/"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/kenyan-court-says-us-health-funding-deal-inconsistent-with-constitution-2026-12-08/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:High_Court%2C_Nairobi.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/High_Court%2C_Nairobi.jpg",
+            "credit": "内罗毕高等法院建筑资料图，非庭审现场；Australiannewsmakers／Wikimedia Commons，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "肯尼亚宪法第10条",
+              "type": "term",
+              "explanation": "这一条规定国家价值和治理原则，包括公众参与、治理透明和问责。法院此次判断的是两份协议的签署过程没有符合这些原则。"
+            },
+            {
+              "term": "卫生数据共享协议",
+              "type": "term",
+              "explanation": "这是随卫生合作框架另行签订的数据交换安排，不等同于资助金额或拨款计划。高等法院本次把它与框架一并宣布无效。"
+            }
+          ]
+        },
+        {
+          "headline": "美国制裁涉嫌运输伊朗石油的跨国航运网络",
+          "summary": "美国财政部外国资产控制办公室12月8日宣布制裁一个涉嫌协助运输伊朗石油的跨国网络，涉及航运中介和船舶相关资产。美方称，其识别的一艘挂香港旗的船曾向中国客户运送伊朗甲醇；公告披露的是特定船舶和交易，并非对中国甲醇进口的一般限制。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美国财政部制裁公告",
+              "url": "https://home.treasury.gov/news/press-releases/sb0706"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:United_States_Department_of_the_Treasury_%2855265815782%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/United_States_Department_of_the_Treasury_%2855265815782%29.jpg/960px-United_States_Department_of_the_Treasury_%2855265815782%29.jpg",
+            "credit": "美国财政部大楼资料图；Ajay Suresh／Wikimedia Commons，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "外国资产控制办公室（OFAC）",
+              "type": "term",
+              "explanation": "这是美国财政部负责管理和执行经济金融制裁的机构。按本次公告，被制裁对象在美国境内或由美国人控制的相关财产须冻结，受美国管辖的相关交易通常被禁止。"
+            },
+            {
+              "term": "甲醇",
+              "type": "term",
+              "explanation": "甲醇是基础化工原料，可用来制造甲醛等多种化工产品，与公告所列的原油不是同一种商品。此次公告提及的是特定船舶此前运输的伊朗甲醇，不代表改变甲醇的一般贸易规则。"
+            }
+          ]
+        },
+        {
+          "headline": "联合国水事会议在阿布扎比开幕，焦点是饮水与卫生服务",
+          "summary": "联合国水事会议12月8日在阿布扎比开幕，由阿联酋和塞内加尔共同主办，逾7000名政府及其他各方代表参加开幕日议程。会议持续到10日，重点是把清洁饮水、卫生设施和可持续用水方面的承诺转成可执行项目。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "联合国开幕公告",
+              "url": "https://www.un.org/sustainabledevelopment/blog/2026/12/2026-un-water-conference-opening-press-release/"
+            },
+            {
+              "name": "联合国会议开幕视频",
+              "url": "https://webtv.un.org/en/asset/k17/k17jpcte0b"
+            },
+            {
+              "name": "联合国秘书长开幕致辞",
+              "url": "https://unsdg.un.org/latest/announcements/water-connects-communities-economies-and-countries-un-secretary-general-un"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:ADNEC.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/ADNEC.jpg/960px-ADNEC.jpg",
+            "credit": "阿布扎比国家展览中心资料图，非会议现场；Ghawady Ehmaid／Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "可持续发展目标6",
+              "type": "term",
+              "explanation": "联合国把全民获得安全饮水和卫生设施列为第6项目标，同时覆盖污染治理、用水效率和水生态保护。开幕会讨论的是如何加快实现既有目标，不是新通过的全球用水公约。"
+            },
+            {
+              "term": "水与卫生服务",
+              "type": "term",
+              "explanation": "安全供水关注家庭能否稳定得到可饮用的水；卫生服务还包括可安全使用的厕所和对污水的处理。即便自来水普及，污水未妥善处理也会污染下游社区的取水来源。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "美国10月货物与服务贸易逆差扩大至1203亿美元",
+          "summary": "美国经济分析局与普查局12月8日公布，10月货物与服务贸易逆差由修订后的1045亿美元扩大至1203亿美元。进口增幅超过出口，资本品进口环比增加145亿美元，其中电脑配件进口增加68亿美元。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美国经济分析局：10月国际贸易",
+              "url": "https://bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+            },
+            {
+              "name": "美国普查局：分项及主要贸易伙伴",
+              "url": "https://www.census.gov/foreign-trade/Press-Release/current_press_release/ft900.pdf"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:View_of_Port_of_Los_Angeles_with_container_ships.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/View_of_Port_of_Los_Angeles_with_container_ships.jpg/960px-View_of_Port_of_Los_Angeles_with_container_ships.jpg",
+            "credit": "美国洛杉矶港的集装箱船，2021年资料图；Downtowngal，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "货物与服务贸易逆差",
+              "type": "concept",
+              "explanation": "进口总额超过出口总额时形成贸易逆差。货物和服务分别核算，10月美国货物逆差扩大，服务顺差反而从上月收窄。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "同一份美国10月报告另列对中国货物贸易逆差185亿美元。该数仅是美方统计的双边货物差额，不含服务，不能直接当成中国海关的对美顺差，也不能用它解释总逆差的全部变化。"
+            }
+          ]
+        },
+        {
+          "headline": "日本三季度经济下修为环比萎缩0.2%",
+          "summary": "日本内阁府12月8日公布二次初值，三季度实际GDP经季调后环比下降0.2%，折年率下降0.8%，初值的折年率为下降0.1%。同期实际货物和服务出口环比下滑0.9%，外需对实际GDP增速的贡献为负0.7个百分点。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "日本内阁府：三季度GDP第二次初步估算",
+              "url": "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/qe263_2/pdf/gaiyou2632_e.pdf#page=2"
+            },
+            {
+              "name": "中国国家统计局：三季度国内生产总值初步核算",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261020_1965658.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Marunouchi_Area_from_Tokyo_Tower.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Marunouchi_Area_from_Tokyo_Tower.jpg/960px-Marunouchi_Area_from_Tokyo_Tower.jpg",
+            "credit": "从东京塔远眺东京丸之内，资料图；Chris 73／Wikimedia Commons，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）"
+          },
+          "glossary": [
+            {
+              "term": "折年率",
+              "type": "concept",
+              "explanation": "折年率是假设一季度的增减速度连续维持四个季度后得到的变动幅度。它不是同比增速，因此不能用日本的负0.8%与另一国的同比数字直接比较。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "统一用2026年第三季度经季调的实际GDP环比，中国国家统计局公布增长1.2%，日本内阁府二次初值为下降0.2%。两边都是与上季度相比，不使用日本折年率，也不混入中国同比数据。"
+            }
+          ]
+        },
+        {
+          "headline": "澳大利亚央行将现金利率目标维持在4.85%",
+          "summary": "澳大利亚储备银行12月8日一致决定维持4.85%的现金利率目标。央行说国内燃油成本仍在向其他商品和服务传导，预计通胀在2027年大部分时间仍高于3%，到年底回到目标区间。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "澳大利亚储备银行：货币政策决议",
+              "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+            },
+            {
+              "name": "中央国家机关住房资金管理中心转载11月LPR公告",
+              "url": "https://www.zzz.ggj.gov.cn/html/xwzx/dtyw/19396.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:RBA_Building_August_2025.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/RBA_Building_August_2025.jpg/960px-RBA_Building_August_2025.jpg",
+            "credit": "澳大利亚储备银行悉尼大楼，2025年资料图；Nick-D，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "现金利率目标",
+              "type": "concept",
+              "explanation": "这是澳大利亚央行对银行间隔夜资金利率设定的目标，而非家庭房贷的报价。它会影响银行融资环境，但各银行的贷款利率还取决于资金成本和竞争。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国2026年11月公布的1年期贷款市场报价利率为3.0%，5年期以上为3.5%。它们是不同期限的贷款参考报价，不是澳大利亚这种银行间隔夜目标，不能把两者的差额视作同口径政策利差。"
+            }
+          ]
+        },
+        {
+          "headline": "欧盟三季度每名就业者与每工时实际产出均同比增长1.1%",
+          "summary": "欧盟统计局12月8日公布，今年三季度按就业人数和按工时计算的实际劳动生产率均同比提高1.1%，二季度分别提高1.0%和0.8%。按就业人数衡量，爱沙尼亚同比提高5.7%，是成员国中增幅最大的。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "欧盟统计局：第三季度劳动生产率",
+              "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261208-3"
+            },
+            {
+              "name": "中国国家统计局：2025年全国统计公报",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Narva_factory.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Narva_factory.jpg/960px-Narva_factory.jpg",
+            "credit": "爱沙尼亚纳尔瓦的一处工厂，2008年资料图，与本期统计无直接关系；Tiia Monto，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）"
+          },
+          "glossary": [
+            {
+              "term": "劳动生产率",
+              "type": "concept",
+              "explanation": "每名就业者生产率用实际GDP除以就业人数，每工时生产率则用实际GDP除以总工时。两项是整个经济体的平均值，不意味着每名劳动者的产出都以相同速度变化。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "本次未找到中国同期、按工时公布的全国生产率数据。中国国家统计局公布的2025年全员劳动生产率按就业人数计算、全年提高6.1%，统计时期不同，不能与欧盟今年第三季度数据直接相比。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "美国公开涉英伟达服务器出口管制新起诉书",
+          "summary": "美国纽约南区联邦检察官办公室12月8日公开替代起诉书，在一宗涉嫌向中国转移受美国出口管制服务器的案件中新增一名被告。另两名被告已于3月被起诉；新增指控仍有待法院审理。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美国司法部",
+              "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/NVIDIA_GPU.jpg/960px-NVIDIA_GPU.jpg",
+            "credit": "英伟达芯片资料图，非涉案设备｜Mickael Courtiade / Wikimedia Commons / CC BY 2.0（https://commons.wikimedia.org/wiki/File:NVIDIA_GPU.jpg）"
+          },
+          "glossary": [
+            {
+              "term": "替代起诉书",
+              "type": "term",
+              "explanation": "美国联邦检方可在案件进行中以新的起诉书取代先前版本，补充或调整被告和指控。本案的新进展是增加一名被告，并不是法院作出了有罪判决。"
+            },
+            {
+              "term": "出口许可",
+              "type": "term",
+              "explanation": "对受管制商品而言，是否需要许可不只看首次出货地点，还可能取决于最终目的地、用户和用途。本案涉及的是搭载受管制芯片的整台服务器，并不是所有英伟达产品。"
+            }
+          ]
+        },
+        {
+          "headline": "谷歌推出 Nano Banana 3，可把平面图拆成可编辑图层",
+          "summary": "谷歌 12 月 8 日发布图像模型 Nano Banana 3，可分离背景、物体和文字，单独修改选中元素，也支持直接生成透明背景。新版图像体验当天开始在 Gemini 推出，18 岁以上用户可用，使用额度因订阅而异。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "Google 官方模型公告",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+            },
+            {
+              "name": "Gemini 上线说明",
+              "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Google_Sign.jpg/960px-Google_Sign.jpg",
+            "credit": "谷歌园区标志资料图｜brionv / Wikimedia Commons / CC BY-SA 2.0（https://commons.wikimedia.org/wiki/File:Google_Sign.jpg）"
+          },
+          "glossary": [
+            {
+              "term": "图层",
+              "type": "term",
+              "explanation": "把图像里的背景、人物和文字等元素分开，移动或修改其中一项时，不必重做整张图。若原图中有区域被前景遮盖，模型会生成补全内容，并非找回看不见的原始像素。"
+            },
+            {
+              "term": "透明背景",
+              "type": "term",
+              "explanation": "透明区域不含实色底，图标或贴纸叠放在其他画面上时，边缘不会自带一块白底。原生支持透明背景意味着生成时就能保留透明区域，不必再单独抠图。"
+            }
+          ]
+        },
+        {
+          "headline": "微软发布 AI 安全白皮书，建议美国建立前沿模型政府评估",
+          "summary": "微软 12 月 8 日发布白皮书，呼吁美国国会在 2027 年上半年通过全面的 AI 安全立法，建议为高风险能力设定法律限制、由政府评估先进模型，并要求云服务商了解使用相关模型的客户。这是微软的政策主张，并非已通过的法案。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "微软官方博客",
+              "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/On_Microsoft_Campus.jpg/960px-On_Microsoft_Campus.jpg",
+            "credit": "微软雷德蒙德园区资料图｜Tom Harpel / Wikimedia Commons / CC BY 2.0（https://commons.wikimedia.org/wiki/File:On_Microsoft_Campus.jpg）"
+          },
+          "glossary": [
+            {
+              "term": "前沿模型安全评估",
+              "type": "term",
+              "explanation": "这里指针对能力领先的模型，测试它是否具备可能造成严重后果的能力，以及现有防护是否有效。微软建议由政府参与评估，而非仅依赖开发商自行判断。"
+            },
+            {
+              "term": "云服务客户识别",
+              "type": "term",
+              "explanation": "这是指提供模型访问的云服务商核实相关客户的身份，而不是查看每名用户的聊天内容。微软把它作为防止滥用的一项建议，尚不是此次公告带来的新法规。"
+            }
+          ]
+        },
+        {
+          "headline": "QuickBooks 在美国向 Claude 用户正式开放，入账仍需确认",
+          "summary": "Intuit 和 Anthropic 12 月 8 日宣布，QuickBooks 在美国结束测试并通过 Claude Marketplace 正式开放，面向专业会计人员的 Intuit Accountant Suite 同日开始美国测试。用户可在对话里处理银行流水对账等工作，但每项改动须经用户批准才会写入账簿。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Intuit 投资者关系公告",
+              "url": "https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2700coastavenue.jpg/960px-2700coastavenue.jpg",
+            "credit": "Intuit 山景城办公园区资料图｜Coolcaesar / Wikimedia Commons / CC BY-SA 4.0（https://commons.wikimedia.org/wiki/File:2700coastavenue.jpg）"
+          },
+          "glossary": [
+            {
+              "term": "银行流水对账",
+              "type": "term",
+              "explanation": "把银行账单上的进出款与企业账簿记录逐笔比对，检查是否漏记、重复或金额不符。此功能在对话里提出匹配方案，是否记入账簿仍由使用者确认。"
+            },
+            {
+              "term": "审计追踪",
+              "type": "term",
+              "explanation": "记录某次账簿修改是怎样提出、核验和获准的，方便事后查找和复核。Intuit 说它会为每项改动生成可追踪编号，把 QuickBooks 中的修改与对应的 Claude 对话关联起来。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "世卫组织：改善饮水、厕所和卫生条件，23 年间估计避免 380 万人死亡",
+          "summary": "世卫组织 12 月 8 日发布覆盖 183 个国家的分析，估计 2000 至 2023 年饮水、环境卫生和个人卫生条件的改善累计避免约 380 万人死亡。与此同时，2023 年仍有约 120 万人死亡可归因于不安全的饮水、卫生设施或卫生条件。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "世界卫生组织",
+              "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Village_pump_in_India.jpg",
+            "credit": "印度乡村水泵资料照：Ekta Parishad / Wikimedia Commons，CC BY-SA 3.0"
+          },
+          "glossary": [
+            {
+              "term": "WASH",
+              "type": "term",
+              "explanation": "这是饮水、环境卫生和个人卫生的英文简称。除了水源是否安全，这组指标也关注厕所能否隔离排泄物，以及人们是否有水和肥皂洗手。"
+            },
+            {
+              "term": "可归因死亡",
+              "type": "term",
+              "explanation": "研究人员利用暴露比例和疾病风险，估算现有死亡中有多少与特定危险因素有关。它不是从死亡证明逐一计数，也不能和跨年累计避免的死亡人数直接相减。"
+            }
+          ]
+        },
+        {
+          "headline": "气旋风暴“卡尼”在斯里兰卡以南海域形成",
+          "summary": "印度气象局确认，12 月 8 日傍晚原先的强低压已发展为气旋风暴“卡尼”，中心位于斯里兰卡汉班托塔西南偏南约 320 公里、马尔代夫马累以东约 780 公里。气象通报另对周边部分海域发出渔业作业警示，目前通报确认的是海上风暴形成，并非登陆。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "印度气象局 12 月 8 日晚间公报",
+              "url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/9f0404ca6fe2da22918d306ed22f340f.pdf"
+            },
+            {
+              "name": "印度气象局第 8 号国家气旋公报",
+              "url": "https://mausam.imd.gov.in/backend/assets/cyclone_pdf/8__National_Bulletin_No_8-08Dec2026_1130IST.pdf"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/ISS026-E-5396_-_View_of_Bay_of_Bengal.jpg",
+            "credit": "国际空间站拍摄的孟加拉湾资料照，非本次风暴云图：NASA/JSC / Wikimedia Commons，公有领域"
+          },
+          "glossary": [
+            {
+              "term": "气旋风暴",
+              "type": "term",
+              "explanation": "在印度气象局的分级中，它比强低压更强，但还未达到强气旋风暴等级。升为这一等级说明风速达到命名标准，不意味着风暴已经登陆。"
+            },
+            {
+              "term": "海上作业警示",
+              "type": "term",
+              "explanation": "这类提示按海域划分，帮助渔船决定是否出港或避开某片海面。即便气旋未登陆，近海也可能因强风和涌浪而不适合小船活动。"
+            }
+          ]
+        },
+        {
+          "headline": "英格兰调整学校检查：避开全国测验和圣诞节前一周",
+          "summary": "英国教育部和教育标准局 12 月 8 日宣布，英格兰学校检查将避开全国测验时段及圣诞节前一周，检查报告还将提示下一次检查的大致时间。新调整也要求检查时更注意学生需要和校情，用条件相近的学校作参考。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英国教育部、英格兰教育标准局",
+              "url": "https://www.gov.uk/government/news/government-and-ofsted-turn-page-to-new-era-of-school-accountability-and-improvement"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/St_Mary_Magdalene_Church_of_England_Primary_School.jpg/960px-St_Mary_Magdalene_Church_of_England_Primary_School.jpg",
+            "credit": "英格兰伍利奇一所小学资料照：Paul W / Wikimedia Commons，CC BY-SA 4.0"
+          },
+          "glossary": [
+            {
+              "term": "英格兰教育标准局（Ofsted）",
+              "type": "term",
+              "explanation": "它负责检查英格兰的学校、幼儿教育和部分儿童服务。其检查报告供家长和学校查阅，这套检查安排不直接适用于苏格兰、威尔士或北爱尔兰。"
+            },
+            {
+              "term": "学校检查报告卡",
+              "type": "term",
+              "explanation": "家长可用它了解学校不同方面的检查结果，而不用只看一个总评级。此次调整增加的是下次检查的大致时间，并不等于提前确定具体到访日。"
+            }
+          ]
+        },
+        {
+          "headline": "日本与联合国儿童基金会支持黎巴嫩基层诊所",
+          "summary": "日本政府通过日本国际协力机构与黎巴嫩公共卫生部、联合国儿童基金会于 12 月 8 日签署协议，为部分基层诊所修缮和添置诊疗设备提供资金。协议也将支持 30 个基层医疗中心开展社区预防保健，并改善孕产妇和儿童的转诊。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "联合国儿童基金会黎巴嫩办事处",
+              "url": "https://www.unicef.org/lebanon/press-releases/japan-supports-unicef-and-ministry-public-health-strengthening-primary-healthcare"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Beirut_Skyline_1.jpg",
+            "credit": "黎巴嫩贝鲁特资料照：Freedom's Falcon / Wikimedia Commons，CC BY-SA 3.0"
+          },
+          "glossary": [
+            {
+              "term": "基层医疗中心",
+              "type": "term",
+              "explanation": "居民可就近接受初步诊疗、常见病管理及预防保健。碰到基层设备或人手无法处理的情况，中心可协助转往具备相应服务的机构。"
+            },
+            {
+              "term": "AaSalameh 社区保健计划",
+              "type": "term",
+              "explanation": "这是黎巴嫩公共卫生部的社区保健项目，面向孕期、儿童早期及青少年等不同阶段提供服务。此次协议支持 30 个中心开展该计划，但不等于有 30 所诊所新建或全部修缮。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "辛达罗夫执黑赢下世界冠军赛第十二局，距夺冠还差半分",
+          "summary": "12月8日，乌兹别克斯坦棋手辛达罗夫在国际象棋世界冠军赛第十二局执黑，33回合战胜卫冕冠军古克什，以7比5领先。12月9日是休息日；第十三局定于10日，辛达罗夫执白，和棋即可夺冠。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "国际棋联第十二局赛果及第十三局赛程",
+              "url": "https://worldchampionship.fide.com/game13"
+            },
+            {
+              "name": "国际棋联赛制",
+              "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-schedule-format-and-prize-fund-confirmed/"
+            },
+            {
+              "name": "资料图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov_chess_player.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Javokhir_Sindarov_chess_player.jpg",
+            "credit": "辛达罗夫参加2023年世界快棋与超快棋锦标赛的资料照，非本场画面；Husniddin Ato，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "彼得罗夫防御",
+              "type": "term",
+              "explanation": "这是双方先走王前兵、再各出一匹马形成的一种开局，黑方以反攻白方的中心兵回应。辛达罗夫在本局用这个开局执黑取胜。"
+            },
+            {
+              "term": "夺冠分数线",
+              "type": "term",
+              "explanation": "本届最多进行十四局慢棋，赢一局得一分，和一局各得半分。先得七分半就夺冠，只有慢棋战成七比七才进入快棋加赛。"
+            }
+          ]
+        },
+        {
+          "headline": "NASA探测器发现太阳风气泡边缘的一条丝状结构",
+          "summary": "NASA于12月8日公布星际测绘与加速探测器首批六个月观测结果：新图显示，日球层边缘有一条此前仪器看不到的丝状结构。研究人员推测它可能由快慢太阳风交互形成的旋涡造成，下一步将追踪其位置变化，检验这个解释。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "NASA任务发现",
+              "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+            },
+            {
+              "name": "NASA科学可视化工作室图源",
+              "url": "https://science.nasa.gov/svs/filament-structure-found-at-solar-systems-edge-with-nasas-imap/"
+            },
+            {
+              "name": "NASA媒体使用指引",
+              "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+            }
+          ],
+          "image": {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005600/a005693/zirnstein_11-13-2026a_heliosphere.01500.jpg?w=1024&h=576&fit=clip",
+            "credit": "日球层丝状结构形成过程的模拟图，颜色表示等离子体温度，并非实拍；NASA科学可视化工作室。"
+          },
+          "glossary": [
+            {
+              "term": "日球层",
+              "type": "term",
+              "explanation": "太阳不断吹出带电粒子，太阳风在星际介质中撑出一个巨大的气泡。它的边缘形状由太阳风和外部星际介质共同决定，不等同于太阳引力所能影响的范围。"
+            },
+            {
+              "term": "高能中性原子",
+              "type": "term",
+              "explanation": "一些太阳风粒子在日球层边缘得到电子，成为不带电的高能原子。它们不像带电粒子那样会被磁场偏转，探测器可从来向反推边缘结构。"
+            }
+          ]
+        },
+        {
+          "headline": "好奇号在火星古沙丘岩层发现疑似结晶留下的痕迹",
+          "summary": "NASA团队12月8日报告，好奇号在夏普山原由沙丘形成的一层岩石中发现米粒大小的凸起薄片，推测其形状来自沉积物固结前长出的晶体。这为理解盖尔陨石坑从古湖走向更干旱环境的过程中何时仍有水提供了线索。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "喷气推进实验室年会报告与原图",
+              "url": "https://www.jpl.nasa.gov/news/nasas-mars-rovers-close-out-year-of-records-new-science/"
+            },
+            {
+              "name": "NASA好奇号任务",
+              "url": "https://science.nasa.gov/mission/msl-curiosity/"
+            },
+            {
+              "name": "喷气推进实验室图片政策",
+              "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+            }
+          ],
+          "image": {
+            "url": "https://d2pn8kiwq2w21t.cloudfront.net/images/e1a-PIA26806-Curiosity_Views_Crystal_Forms_at.width-1024.jpg",
+            "credit": "好奇号2026年9月12日拍摄的「Chiu Chiu」岩块，表面可见米粒大小的突起；NASA/JPL-Caltech/MSSS。"
+          },
+          "glossary": [
+            {
+              "term": "夏普山",
+              "type": "term",
+              "explanation": "它位于盖尔陨石坑内，好奇号沿山坡考察了不同时期形成的岩层。较低层部分来自古湖泥浆，目前考察的区域则保留了后来沙丘堆积的记录。"
+            },
+            {
+              "term": "晶体形状与水的线索",
+              "type": "term",
+              "explanation": "团队推测晶体矿物曾围绕沉积颗粒生长，岩石后来磨蚀，较硬的薄片才突出表面。地球干涸湖床下也会因水蒸发而留下类似形态，但火星上的形态本身并不等于发现现存液态水。"
+            }
+          ]
+        },
+        {
+          "headline": "巴恩斯砍下54分，追平猛龙队史单场得分纪录",
+          "summary": "NBA12月8日公布的赛后回顾显示，多伦多猛龙在当地7日以117比111击败夏洛特黄蜂。斯科蒂·巴恩斯拿到个人生涯新高54分，末节独得16分，追平弗雷德·范弗利特保持的猛龙队史纪录。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "NBA赛报",
+              "url": "https://www.nba.com/news/scottie-barnes-ties-raptors-record-with-career-high-54-points"
+            },
+            {
+              "name": "NBA官方技术统计",
+              "url": "https://www.nba.com/game/cha-vs-tor-0022601213"
+            },
+            {
+              "name": "资料图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Scottie_Barnes,_Wizards_vs_Raptors_on_October_12,_2021_(cropped).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Scottie_Barnes%2C_Wizards_vs_Raptors_on_October_12%2C_2021_%28cropped%29.jpg",
+            "credit": "巴恩斯在2021年猛龙对奇才比赛的资料照，非本场；All-Pro Reels，裁切版，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "队史单场得分纪录",
+              "type": "term",
+              "explanation": "这是球员代表同一支球队在一场比赛中得到的最高分，不是全联盟纪录。巴恩斯追平了范弗利特在2021年为猛龙创下的54分。"
+            },
+            {
+              "term": "末节得分",
+              "type": "term",
+              "explanation": "NBA常规时间分为四节，第四节是最后一节。巴恩斯在这场比赛末节拿到16分，约占他全场得分的三成。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "圣丹斯获奖纪录片聚焦马丁·路德·金的演讲撰稿人",
+          "summary": "Netflix于12月8日上线纪录片《最厉害的演讲撰稿人》（暂译），由克拉伦斯·B·琼斯回顾自己担任马丁·路德·金律师与演讲撰稿人时的经历。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "官方活动或片方公告",
+              "url": "https://www.netflix.com/tudum/articles/the-baddest-speechwriter-of-all-release-date-news"
+            },
+            {
+              "name": "图源及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Clarence_B._Jones_at_the_Commemoration_of_the_50th_Anniversary_of_the_%22I_Have_a_Dream%22_speech.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Clarence_B._Jones_at_the_Commemoration_of_the_50th_Anniversary_of_the_%22I_Have_a_Dream%22_speech.jpg",
+            "credit": "克拉伦斯·B·琼斯出席《我有一个梦想》演讲五十周年纪念活动的资料照；U.S. Mission Geneva / Eric Bridiers，美国联邦政府公有领域"
+          },
+          "glossary": [
+            {
+              "type": "term",
+              "term": "克拉伦斯·B·琼斯",
+              "explanation": "他是美国民权运动领袖马丁·路德·金的律师及演讲撰稿人。影片通过琼斯本人的叙述呈现这段合作。"
+            },
+            {
+              "type": "term",
+              "term": "《我有一个梦想》",
+              "explanation": "这是马丁·路德·金在1963年华盛顿大游行上发表的演讲。琼斯参与了演讲文字的准备，纪录片也回顾了他在民权运动中的其他工作。"
+            }
+          ]
+        },
+        {
+          "headline": "南非剧《归来》第二季上线，回到西开普省海边小镇",
+          "summary": "Netflix把12月8日列为南非剧《归来》（暂译，Tuiskoms）第二季的首播日。新一季共六集，故事继续发生在南非海滨小镇威尔德尼斯，两位主角的婚事因意外怀孕而改写。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "官方活动或片方公告",
+              "url": "https://about.netflix.com/en/news/tuiskoms-returns-season-2-trailer"
+            },
+            {
+              "name": "图源及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Wilderness_beach.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Wilderness_beach.jpg/960px-Wilderness_beach.jpg",
+            "credit": "南非威尔德尼斯海滩资料照；M.Uebel，作者释入公有领域"
+          },
+          "glossary": [
+            {
+              "type": "term",
+              "term": "威尔德尼斯",
+              "explanation": "这是南非西开普省的海滨小镇。剧集用它作为人物返乡、经营家庭关系的故事背景。"
+            },
+            {
+              "type": "term",
+              "term": "阿马莉亚·尤伊斯",
+              "explanation": "她在剧中饰演弗勒尔。她与阿尔芒·奥坎普饰演的维尔纳延续第一季的故事，两人本准备结婚。"
+            }
+          ]
+        },
+        {
+          "headline": "基思·厄本纽约节日专场安排同日播出",
+          "summary": "SiriusXM与Pandora把乡村音乐人基思·厄本的节日专场安排在12月8日的纽约汉默斯坦舞厅，曲目将包括他的作品和应节歌曲。SiriusXM也安排在当地同日播出全场。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "官方活动或片方公告",
+              "url": "https://investor.siriusxm.com/news-events/press-releases/detail/2322/keith-urban-to-bring-holiday-cheer-to-new-york-city-with"
+            },
+            {
+              "name": "图源及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Keith_Urban_2020.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Keith_Urban_2020.jpg",
+            "credit": "基思·厄本2020年资料照；Shawn Miller / Library of Congress Life，CC0"
+          },
+          "glossary": [
+            {
+              "type": "person",
+              "term": "基思·厄本",
+              "explanation": "他是获得格莱美奖的乡村音乐歌手。此次是以节日为主题的专场，并非发行新专辑。"
+            },
+            {
+              "type": "term",
+              "term": "SiriusXM",
+              "explanation": "这是一家北美广播及音频服务商。此次它与Pandora共同呈现演出，并为不能到场的听众安排广播。"
+            }
+          ]
+        },
+        {
+          "headline": "维多利亚·莫奈巡演来到洛杉矶地区",
+          "summary": "YouTube Theater的日程显示，歌手维多利亚·莫奈的Frequency of Love巡演于12月8日安排在加州英格尔伍德演出。这是该巡演的一站，不是新专辑发行。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "官方活动或片方公告",
+              "url": "https://www.youtubetheater.com/news/detail/victoria-monet-announces-frequency-of-love-tour-coming-to-youtube-theater-on-december-8"
+            },
+            {
+              "name": "图源及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Victoria_Mon%C3%A9t1.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Victoria_Mon%C3%A9t1.jpg",
+            "credit": "维多利亚·莫奈早年在Dangerous Woman Tour演出的资料照；Emma，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）"
+          },
+          "glossary": [
+            {
+              "type": "person",
+              "term": "维多利亚·莫奈",
+              "explanation": "她是以R&B为主要风格的美国歌手和词曲作者。她于2024年获得格莱美最佳新人奖。"
+            },
+            {
+              "type": "term",
+              "term": "YouTube Theater",
+              "explanation": "这是一家位于加州英格尔伍德的实体表演场馆。这里的购票公告指线下演出，并不表示YouTube网站同步直播。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "宫泽贤治《银河铁道之夜》推出插画英译本",
+          "summary": "Elsewhere Editions于12月8日在美国推出精装英译本，由Asa Yoneda、David Boyd合译，配Osamu Tsukasa的刮画插图。故事里，两个孩子坐上穿过星空的列车，沿途遇见守灯人、捕鸟人和遭遇海难的孩子。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Archipelago Books 出版资料",
+              "url": "https://archipelagobooks.org/book/night-on-the-galactic-railroad/"
+            },
+            {
+              "name": "New York Review Books 版本资料",
+              "url": "https://www.nyrb.com/products/night-on-the-galactic-railroad"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Miyazawa_Kenji_as_a_teacher_of_Hanamaki_Agricultural_School.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Miyazawa_Kenji_as_a_teacher_of_Hanamaki_Agricultural_School.jpg/960px-Miyazawa_Kenji_as_a_teacher_of_Hanamaki_Agricultural_School.jpg",
+            "credit": "宫泽贤治在花卷农学校任教时的资料照，摄影者不详；载于森荘己池《宫泽贤治》（小学馆，1943年），维基共享资源公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "宫泽贤治",
+              "type": "person",
+              "explanation": "他是日本岩手县出身的诗人、童话作家，曾在花卷农学校教书。铁路、星空和劳动都出现在这部作品里，乔万尼在上车前还在印刷所做工。"
+            },
+            {
+              "term": "刮画",
+              "type": "term",
+              "explanation": "插画家可以在深色表面刮开细线，露出下面浅色的底层。这个版本用这种反差描绘人物，以黑白线条衬出旅途的夜色。"
+            }
+          ]
+        },
+        {
+          "headline": "博尔赫斯纪念展在广州展出陈侗的手抄插图本",
+          "summary": "广州图书馆与阿根廷驻广州总领事馆合办的展览12月6日开放，12月8日当地公布了现场图文。展品包括陈侗手抄并绘图的《小径分岔的花园》，展期至2027年1月12日，周三闭馆。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "广州图书馆展览公告",
+              "url": "https://www.sina.cn/news/detail/5366579248237099.html"
+            },
+            {
+              "name": "阿根廷驻广州总领事馆",
+              "url": "https://cguan.cancilleria.gob.ar/es/%C2%A1llega-una-muestra-de-borges-la-biblioteca-de-guangzhou"
+            },
+            {
+              "name": "广州日报现场图文",
+              "url": "https://news.dayoo.com/guangzhou/202612/08/139995_55031704.htm"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Jorge_Luis_Borges.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Jorge_Luis_Borges.jpg/960px-Jorge_Luis_Borges.jpg",
+            "credit": "博尔赫斯历史肖像，非广州展览现场；Annemarie Heinrich／维基共享资源，公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "《小径分岔的花园》",
+              "type": "term",
+              "explanation": "这篇短篇以一名间谍的经历为线索，也写到一本尚未被读懂的书。迷宫在小说里关乎时间与选择，并不只是一张曲折的平面地图。"
+            },
+            {
+              "term": "陈侗",
+              "type": "person",
+              "explanation": "陈侗是广州艺术家，也是博尔赫斯书店的创办者。此次展出的手抄插图本把他对小说的阅读变成了能看到笔迹与图像的作品。"
+            }
+          ]
+        },
+        {
+          "headline": "四所中国高校的学生票选茅银辉译本《乡野医生》",
+          "summary": "波兰图书研究院12月7日报道，四所中国高校约70名波兰语专业学生先讨论再投票，选出茅银辉译的《乡野医生》。这项首次举办的学生票选，与由专家评审的易丽君翻译奖是两件事。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "波兰图书研究院",
+              "url": "https://www.instytutksiazki.pl/aktualnosci/nagroda-yi-lijun-glos-chinskich-studentow-dla-mao-yinhui/"
+            },
+            {
+              "name": "广东外语外贸大学",
+              "url": "https://news.gdufs.edu.cn/info/1002/97378.htm"
+            },
+            {
+              "name": "波兰文化中心评审奖章程",
+              "url": "https://instytutpolski.pl/beijing/pl/2026/07/14/rusza-nabor-do-ii-edycji-nagrody-translatorskiej-im-yi-lijun/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Tadeusz_Do%C5%82%C4%99ga-Mostowicz_%28-1938%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Tadeusz_Do%C5%82%C4%99ga-Mostowicz_%28-1938%29.jpg/960px-Tadeusz_Do%C5%82%C4%99ga-Mostowicz_%28-1938%29.jpg",
+            "credit": "《乡野医生》原作者塔德乌什·多文加-莫斯托维奇资料照，非颁奖现场；摄影者不详／维基共享资源，公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "易丽君",
+              "type": "person",
+              "explanation": "她将密茨凯维奇、托卡尔丘克等波兰作家的作品译成中文，也培养了多名波兰语翻译者。茅银辉是她的学生，两人曾合译姆罗热克的《大象》。"
+            },
+            {
+              "term": "学生票选",
+              "type": "term",
+              "explanation": "活动由四川外国语大学组织，北京外国语大学、上海外国语大学和浙江外国语学院的学生也参加。它让学生投票选喜欢的波兰文学中译本，不等同于使馆和文化中心设置的专家评审奖。"
+            }
+          ]
+        },
+        {
+          "headline": "克莱夫·巴克恐怖短篇集《午夜食人列车》在日本再版",
+          "summary": "日本河出书房新社12月8日推出《午夜食人列车》（暂译），沿用宫胁孝雄的日译，由岸本佐知子选入文库书系。同书系较早出版的汤婷婷《女勇士》已在12月7日加印。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "河出书房新社书讯",
+              "url": "https://prtimes.jp/main/html/rd/p/000001403.000012754.html"
+            },
+            {
+              "name": "日本国立国会图书馆前版资料",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001841791"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:CliveBarker.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/CliveBarker.jpg/960px-CliveBarker.jpg",
+            "credit": "克莱夫·巴克在西雅图公开活动上发言，2007年资料照；Steven Friederich／维基共享资源，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "克莱夫·巴克",
+              "type": "person",
+              "explanation": "巴克出生于英国利物浦，写小说，也参与电影创作。此书是他的恐怖小说系列《血之书》的一部分，收录的不只是标题里的列车故事。"
+            },
+            {
+              "term": "「海外文学的阁楼」",
+              "type": "term",
+              "explanation": "这是河出文库由柴田元幸与岸本佐知子共同策划的翻译文学系列，两人各选六册。汤婷婷的作品由柴田挑选，巴克这册是岸本所选。"
+            }
+          ]
+        },
+        {
+          "headline": "法国小说《失落命运调查局》推出美国英译精装版",
+          "summary": "圣马丁出版社12月8日发行加埃尔·诺昂小说《失落命运调查局》（暂译）的美国英译精装版。女主角在德国巴特阿罗尔森工作，从集中营遗留的物件追查物主，并试着把它们还给家属。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "麦克米伦／圣马丁出版社",
+              "url": "https://academic.macmillan.com/academictrade/9781250458292/thebureauofunknownfates/"
+            },
+            {
+              "name": "阿罗尔森档案馆",
+              "url": "https://arolsen-archives.org/en/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:ITS_Arolsen_main_building.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/ITS_Arolsen_main_building.jpg",
+            "credit": "德国巴特阿罗尔森国际寻人局办公楼，2009年资料照；ITS Arolsen／维基共享资源，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "国际寻人局",
+              "type": "org",
+              "explanation": "这是阿罗尔森档案馆的前身，战后曾协助查找失散或失踪的人。留下的档案及个人遗物，也让后人有机会查找亲属的踪迹。"
+            },
+            {
+              "term": "加埃尔·诺昂",
+              "type": "person",
+              "explanation": "她是法国小说家，此书是她第一部在美国出版的小说。她让一名档案工作人员沿着一件件遗物去追查个人生平，而不是仅用年表叙述战争。"
+            }
+          ]
+        },
+        {
+          "headline": "劳伦·阿林顿新书追踪罗斯福新政下工作的女性艺术家",
+          "summary": "美国圣马丁出版社12月8日推出劳伦·阿林顿的《面包队伍里的波希米亚人》（暂译）精装版。书从爱丽丝·尼尔等女性创作者的经历出发，写经济大萧条中的谋生与艺术实践。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "麦克米伦／圣马丁出版社",
+              "url": "https://academic.macmillan.com/academictrade/9781250286918/bohemiansonthebreadline/"
+            },
+            {
+              "name": "美国国会图书馆历史海报馆藏",
+              "url": "https://lccn.loc.gov/98518243"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Exhibition_of_posters_-_Federal_Art_Project_Works_Progress_Administration_LCCN98518243.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Exhibition_of_posters_-_Federal_Art_Project_Works_Progress_Administration_LCCN98518243.jpg/960px-Exhibition_of_posters_-_Federal_Art_Project_Works_Progress_Administration_LCCN98518243.jpg",
+            "credit": "美国联邦艺术计划的历史展览海报，并非本书封面；美国国会图书馆／WPA海报藏品，公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "联邦艺术计划",
+              "type": "org",
+              "explanation": "这是美国大萧条时期工务振兴署的项目之一，向艺术家提供受雇工作的机会。留下的作品包括壁画、版画和公开展览海报。"
+            },
+            {
+              "term": "爱丽丝·尼尔",
+              "type": "person",
+              "explanation": "尼尔是以人物肖像闻名的美国画家，书中写到她在纽约格林尼治村生活的岁月。她所熟悉的街坊和艺术家，是理解这些肖像及其社会背景的一条线索。"
+            }
+          ]
+        },
+        {
+          "headline": "浅野敦子预告江户按摩师阿梅系列第二部",
+          "summary": "德间书店12月8日宣布，浅野敦子的《为您按摩：寒空与暖阳》（暂译）日文文库版将于12月11日发售。故事里的盲人按摩师阿梅应邀替一名武士治手臂，却发现求医的原因另有隐情。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "德间书店发售公告",
+              "url": "https://prtimes.jp/main/html/rd/p/000001180.000016935.html"
+            },
+            {
+              "name": "德间书店书籍资料",
+              "url": "https://www.tokuma.jp/book/b10211723.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Anma_Tebiki_%281835%2C_introduction_page%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Anma_Tebiki_%281835%2C_introduction_page%29.jpg/960px-Anma_Tebiki_%281835%2C_introduction_page%29.jpg",
+            "credit": "日本旧籍《按摩手引》书页，并非小说封面；藤林良伯著／维基共享资源，公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "浅野敦子",
+              "type": "person",
+              "explanation": "她是日本小说家，写过以少年棒球为题材的《棒球伙伴》，也写历史小说。按摩师阿梅是她在2024年开始创作的系列人物。"
+            },
+            {
+              "term": "揉治疗",
+              "type": "term",
+              "explanation": "新闻里的日文指通过揉按来帮助缓解身体不适的工作，也是阿梅谋生的手艺。系列用不同来访者的症状展开故事，这次从一条急需恢复活动的手臂写起。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "2020 年 12 月，大提琴演奏者内莉·钦曼（Nelli Tsinman）在莫斯科的一场古典音乐会上演奏。",
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Woman_playing_cello_during_a_concert_in_Moscow_-_Performance-2_(50774567563).jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Woman_playing_cello_during_a_concert_in_Moscow_-_Performance-2_%2850774567563%29.jpg/960px-Woman_playing_cello_during_a_concert_in_Moscow_-_Performance-2_%2850774567563%29.jpg",
+            "credit": "资料照；Tatiana El-Bakri／维基共享资源；CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）。"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "2018 年，人工智能研究者蒂姆尼特·格布鲁（Timnit Gebru）在旧金山 TechCrunch Disrupt 大会登台发言。",
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2018_-_day_3_(29603362277).jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/TechCrunch_Disrupt_San_Francisco_2018_-_day_3_%2829603362277%29.jpg/960px-TechCrunch_Disrupt_San_Francisco_2018_-_day_3_%2829603362277%29.jpg",
+            "credit": "资料照；Kimberly White / Getty Images for TechCrunch（TechCrunch 发布）／维基共享资源；CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "乌干达马班巴湿地，一只成年鲸头鹳站在蕨丛后，露出宽大的鸟喙。",
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Adult_shoebill_mabamba.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Adult_shoebill_mabamba.jpg/960px-Adult_shoebill_mabamba.jpg",
+            "credit": "资料照；Tsarivan613／维基共享资源；CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "加拉帕戈斯群岛，一只海鬣蜥伏在岩石上，背部的一列棘刺清晰可见。",
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Marine_Iguana_On_Rock_In_Galapagos_Islands.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Marine_Iguana_On_Rock_In_Galapagos_Islands.jpg/960px-Marine_Iguana_On_Rock_In_Galapagos_Islands.jpg",
+            "credit": "资料照；Elizabeth Crapo／NOAA Corps／维基共享资源；CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "芬兰·图尔库",
+        "paragraphs": [
+          "奥拉河把图尔库老城和港口串在一起。在下游，走到岸边不必特意绕去找桥：一艘橙色小渡船在两岸之间来回。它叫Föri，1904年开始载客，今天仍然免费，行人和推着自行车的人都能上船。一个来回短得连船票都省了：几分钟内过河，船又掉头接下一拨人。它不是只在夏天供游客拍照的古董，而是城市交通的一段。",
+          "离河不远的室内市场1896年开门。鱼摊有鲜鱼、烟熏鱼和腌鱼，另一头有面包、奶酪和咖啡，日常采买和午饭能在同一屋檐下解决。市场官方在今年节前特意公布了假日营业安排；买的是同一摊的面包，选的时间却得换一换。进门先看鱼摊当天卖什么，再去找咖啡，比沿着街道逐家找店更像本地人的一趟短差。",
+          "到平安夜，旧大广场会换一种节奏。每年12月24日正午，圣诞和平宣言从布林卡拉宅邸阳台用芬兰语和瑞典语宣读。广场的圣诞摊市是节前几个周末才有的活动，宣言也只在平安夜宣读。把这一天同平常的市场与渡船放在一起看，会更容易分清图尔库怎样过节，又怎样过普通的星期二。"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Turku-ferry-F%C3%96RI-across-the-Aura-river.jpg/960px-Turku-ferry-F%C3%96RI-across-the-Aura-river.jpg",
+            "credit": "图尔库奥拉河上的Föri渡船，2015年资料照；Kotivalo／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Turku_market_hall_interior.jpg/960px-Turku_market_hall_interior.jpg",
+            "credit": "图尔库室内市场，2022年资料照；Ypsilon from Finland／维基共享资源，CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。"
+          }
+        ]
+      }
+    }
+  ]
+}
