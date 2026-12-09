@@ -1,0 +1,1130 @@
+{
+  "date": "2026-12-10",
+  "title": "2026年12月10日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "亚马孙雨林的绿底上，火烧过的地块正在连成片",
+        "interpretation": "这幅NASA于12月9日发布的卫星图，拍于10月23日，画面是巴西帕拉州桑塔伦东南。深褐色区域是近期烧过的地表，绿色是林地，较浅的棕色多为当时未被新火波及的牧场或农地；火头的红外信号被显示为橙色。\n\n把它和NASA同页的10月7日影像对照，不到三周，原先零散的深褐斑块已经扩大，有些连在了一起。细长的烟带只是画面中更容易看见的线索，林冠底下的火却不都能被自动系统识别。\n\n研究人员因此另外检查极轨卫星记录的红外数据，用地表覆盖图和已确认的火点来复核微弱热信号。这样的复查不是把每一个偏暖像素都当作火，而是帮助找出可能藏在树冠或浓烟下的候选火点。",
+        "image": {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261023.jpg?fit=clip&h=1400&w=768",
+          "credit": "Lauren Dauphin / NASA Earth Observatory；使用Landsat 9陆地成像仪数据制作的假彩色图。"
+        },
+        "sources": [
+          {
+            "name": "NASA地球观测站影像与解读",
+            "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "欧盟理事会批准与印度签署自贸协定，拟于12月16日签字",
+          "summary": "欧盟理事会12月9日授权签署欧盟与印度的自由贸易协定，并批准在正式生效前暂行适用，双方计划12月16日在布鲁塞尔签署。协定安排分阶段降低部分商品关税，但签署后仍须经欧洲议会同意等程序，暂行适用也须双方完成各自程序并互相通知。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "欧盟理事会",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Europa_building_Brussels_2026_01.jpg/960px-Europa_building_Brussels_2026_01.jpg",
+            "credit": "布鲁塞尔欧盟理事会所在地资料图：FrDr／Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "欧盟理事会",
+              "type": "org",
+              "explanation": "由欧盟成员国部长按议题组成，同欧洲议会一起参与欧盟决策。此次是它为欧盟一方授权签署，并非欧洲议会已完成审批。"
+            },
+            {
+              "term": "暂行适用",
+              "type": "term",
+              "explanation": "指双方按约定先执行协定的相关部分，不必等到整个协定正式生效。此次仍有条件，双方须分别完成所需程序并互相通知。"
+            }
+          ]
+        },
+        {
+          "headline": "沙特称利雅得一座高楼遇袭，13人受伤",
+          "summary": "沙特民防部门12月9日通报，利雅得一座高楼遇袭并受损，13人受伤；沙特方面指责也门胡塞组织。沙特官方通报确认的是建筑受损和人员受伤，责任归属为沙特方面的说法。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "沙特通讯社转发民防通报",
+              "url": "https://www.spa.gov.sa/en/w2746877"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Kingdom_Centre_Riyadh_2024.jpeg/960px-Kingdom_Centre_Riyadh_2024.jpeg",
+            "credit": "利雅得王国中心资料图，非事件现场：Hamza A. Durrani／Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "沙特民防部门",
+              "type": "org",
+              "explanation": "负责火灾、灾害和其他公共安全事件的应急救援。本文的伤者和建筑损坏情况来自该部门经沙特通讯社发布的通报。"
+            },
+            {
+              "term": "胡塞组织",
+              "type": "org",
+              "explanation": "又称安萨尔真主，是也门冲突的一方，总部位于也门首都萨那。沙特当局把这起事件归责于该组织，本文不把这一说法写成独立调查的结论。"
+            }
+          ]
+        },
+        {
+          "headline": "加拿大公布《北极星》外交政策框架，拟扩大对美以外经贸联系",
+          "summary": "加拿大12月9日发布二十多年来首份此类全球外交政策文件，提出分散对外伙伴关系、与可信伙伴合作建设关键产业能力，并围绕具体议题组织多国合作。政府重申未来十年非美国市场出口翻番的目标，文件公布并不代表该目标已经实现。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "加拿大全球事务部公告",
+              "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-launches-north-star-canadas-foreign-policy-to-strengthen-canadian-strategic-autonomy-and-national-resilience.html"
+            },
+            {
+              "name": "加拿大《北极星》全文",
+              "url": "https://international.canada.ca/en/global-affairs/corporate/reports/foreign-policy"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Foreign_Affairs_Building_of_Canada.jpg/330px-Foreign_Affairs_Building_of_Canada.jpg",
+            "credit": "加拿大外交部门办公楼资料图：Peregrine981／Wikimedia Commons，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "战略自主",
+              "type": "concept",
+              "explanation": "指一个国家在面临外部压力时仍能自己作政策选择。加拿大文件提出通过扩大伙伴范围、加强关键矿产和能源等领域合作来降低过度依赖。"
+            },
+            {
+              "term": "中等强国",
+              "type": "term",
+              "explanation": "外交讨论中常指具有一定国际影响力、但不具备超级大国能力的国家。加拿大这份文件提出按具体议题组成灵活的合作联盟，而不是把所有政策都绑在固定伙伴关系上。"
+            }
+          ]
+        },
+        {
+          "headline": "英国因外交部门人员涉嫌遭监视一案召见伊朗大使",
+          "summary": "英国外交部12月9日召见伊朗驻英大使；检方同日说，一名男子根据英国《国家安全法》被控为伊朗监视英国外交部人员。有关指控尚待法院审理，召见大使并不等于英国与伊朗中断外交关系。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英国外交部声明",
+              "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-an-individual-charged-for-surveillance-of-fcdo-staff-in-the-uk"
+            },
+            {
+              "name": "英国皇家检察署",
+              "url": "https://www.cps.gov.uk/national-news/news/man-charged-under-national-security-act-carrying-out-surveillance-iran"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Foreign_%26_Commonwealth_Office_%2815787730718%29.jpg/330px-Foreign_%26_Commonwealth_Office_%2815787730718%29.jpg",
+            "credit": "英国外交部主楼资料图：Foreign and Commonwealth Office／Wikimedia Commons，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "外交召见",
+              "type": "term",
+              "explanation": "一国政府可要求外国使节到场，向对方正式提出抗议、交涉或要求说明。它并不等于驱逐大使，也不会自动中断两国外交关系。"
+            },
+            {
+              "term": "英国《国家安全法》",
+              "type": "term",
+              "explanation": "英国于2023年通过该法，涉及间谍活动、外国干预和其他国家安全罪行。检方依据该法提出指控，但有罪与否仍须由法院裁定。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "美联储加息25个基点，联邦基金利率升至4.00%—4.25%",
+          "summary": "美联储12月9日一致通过加息25个基点，把联邦基金利率目标区间升至4.00%—4.25%。同日公布的最新预测显示，决策者对2027年末利率的预测中位数为4.6%，并非预先承诺。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美联储：议息声明",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2"
+            },
+            {
+              "name": "美联储：最新经济预测",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+            },
+            {
+              "name": "中国人民银行：第三季度货币政策执行报告（商务部转载原文）",
+              "url": "https://cif.mofcom.gov.cn/cif/html/upload/20261123141508627_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%AD%E5%9B%BD%E8%B4%A7%E5%B8%81%E6%94%BF%E7%AD%96%E6%89%A7%E8%A1%8C%E6%8A%A5%E5%91%8A.pdf"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_(26088200676).jpg/960px-Eccles_Building_(26088200676).jpg",
+            "credit": "美联储埃克尔斯大楼资料图；Britt Leckman／美联储理事会官方照片，美国公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "联邦基金利率",
+              "type": "term",
+              "explanation": "这是美国存款机构等在联邦基金市场借贷隔夜资金的利率。美联储公布的目标是一个区间，并不是对每笔短期交易规定同一个利率。"
+            },
+            {
+              "term": "利率点阵图",
+              "type": "concept",
+              "explanation": "每个点代表一名美联储决策者对某个年末合适政策利率的个人判断。中位数反映这些判断的中心位置；它与全体委员已经表决的当期利率不是一回事。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "人民银行的第三季度报告记录了公开市场主要操作期限从七天转向隔夜的安排。中国央行以逆回购向金融机构投放短期资金，而美联储公告给出银行间隔夜利率的目标区间，两者是不同制度下的短端利率工具。"
+            }
+          ]
+        },
+        {
+          "headline": "欧盟委员会提出供应链多元化方案，拟为关键品寻找替代来源",
+          "summary": "欧盟委员会12月9日公布供应链多元化方案，拟按风险和替代能力逐项评估关键物资与服务，措施包括支持新供应商及在适当时使用关税配额。官方材料以稀土和永磁体为例；这是政策提案，并非已经对中国商品加征新关税。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "欧盟委员会贸易与经济安全总司：方案概览",
+              "url": "https://policy.trade.ec.europa.eu/economic-security_en"
+            },
+            {
+              "name": "欧盟委员会：多元化工具说明",
+              "url": "https://policy.trade.ec.europa.eu/economic-security/factsheet-diversification-instrument_en"
+            },
+            {
+              "name": "商务部海外服务平台：中欧磋商成果清单",
+              "url": "https://fec.mofcom.gov.cn/article/xwdt/xwdtqtzx/xwfwydyl/202610/8509.html"
+            },
+            {
+              "name": "中国外交部：12月9日例行记者会",
+              "url": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261209_12076019.shtml"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2022.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Berlaymont_building_2022.jpg/960px-Berlaymont_building_2022.jpg",
+            "credit": "布鲁塞尔欧盟委员会总部资料图（2022年）；Euro Pictures，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "关税配额",
+              "type": "term",
+              "explanation": "同一商品可在规定数量内按较低税率进口，超出数量则按另一税率办理。它不等于禁止进口，这次方案也没有为某一商品宣布已经生效的配额。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中欧10月磋商联合声明提到，中方愿继续通过绿色通道为稀土及永磁体对欧出口许可审批提供便利。欧盟这次讨论的是在有供应风险时如何寻找替代来源，不能把它等同于取消现有的中国出口许可。"
+            }
+          ]
+        },
+        {
+          "headline": "加拿大央行再加息25个基点，隔夜利率目标升至2.75%",
+          "summary": "加拿大央行12月9日把隔夜利率目标提高25个基点至2.75%，继10月之后再度加息。央行称加拿大10月整体通胀为3.1%，剔除汽油为2.2%，并认为较高的生产和进口价格仍可能向消费端传递。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "加拿大央行：12月议息决定",
+              "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+            },
+            {
+              "name": "加拿大央行：记者会开场说明",
+              "url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/"
+            },
+            {
+              "name": "国家统计局：11月物价数据解读",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Bank_of_Canada_Facade.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bank_of_Canada_Facade.jpg/960px-Bank_of_Canada_Facade.jpg",
+            "credit": "加拿大央行渥太华总部立面资料图（2022年）；方畢可，CC0 1.0。"
+          },
+          "glossary": [
+            {
+              "term": "隔夜利率目标",
+              "type": "term",
+              "explanation": "加拿大央行以隔夜市场利率为政策锚，并通过存款利率和银行利率来运行其操作框架。这不是房贷报价，但它会影响银行的短期资金成本。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国国家统计局公布的11月居民消费价格同比上涨0.6%，其中汽油价格同比上涨23.7%。加拿大引述的是10月数据及剔除汽油的口径，不能把两国数字直接相减来判断当月通胀差距。"
+            }
+          ]
+        },
+        {
+          "headline": "美国商业原油库存一周增加236万桶，馏分油库存同步上升",
+          "summary": "美国能源信息署12月9日公布，截至12月4日当周，美国商业原油库存由4.222亿桶增至4.246亿桶。柴油及取暖油所在的馏分油库存也增加约589万桶。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "美国能源信息署：原油和成品油周度库存",
+              "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm"
+            },
+            {
+              "name": "中国国家发展改革委：11月26日成品油调价",
+              "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202611/t20261126_1409082.html"
+            },
+            {
+              "name": "中国国家发展改革委：成品油价格形成机制",
+              "url": "https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=19805"
+            },
+            {
+              "name": "配图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:OIL_STORAGE_TANKS_AND_PETRO-CHEMICAL_PLANT_-_NARA_-_546221.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/OIL_STORAGE_TANKS_AND_PETRO-CHEMICAL_PLANT_-_NARA_-_546221.jpg/960px-OIL_STORAGE_TANKS_AND_PETRO-CHEMICAL_PLANT_-_NARA_-_546221.jpg",
+            "credit": "美国路易斯安那州查尔斯湖石油储罐及石化工厂资料图（1972年）；Marc St. Gil／美国国家档案馆，美国公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "商业原油库存",
+              "type": "term",
+              "explanation": "美国能源信息署将商业原油库存与政府的战略石油储备分别列出。本次报道的是商业库存，其变化不等于美国原油总库存变化。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国国内汽柴油调价看国际原油价格在调价窗口内的平均变化，国家发展改革委11月26日公告比较的是两个调价日前各十个工作日的平均价格。美国周度库存只是影响国际油价的一项信息，不能直接拿来推算中国油站零售价。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "英伟达补交季度报告，财务内控整改尚未完成",
+          "summary": "英伟达于美国当地时间12月9日补交截至10月25日的季度报告，赶上延期后的申报期限。公司说已识别的财务报告内控缺陷未造成以往或当季合并财务报表错报，但整改效果仍待检验。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "英伟达季度报告原件",
+              "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf"
+            },
+            {
+              "name": "路透社：补交日期及延期",
+              "url": "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Nvidia_sign.jpg/960px-Nvidia_sign.jpg",
+            "credit": "英伟达圣克拉拉办公园区标牌（资料图）；Will Buckner / Wikimedia Commons，CC BY 2.0。"
+          },
+          "glossary": [
+            {
+              "term": "10-Q",
+              "type": "term",
+              "explanation": "美国上市公司的季度申报，除了财务数字，还包括管理层对经营情况及风险的说明。英伟达此次补交的是截至10月25日的财季报告，不是发布新一季业绩。"
+            },
+            {
+              "term": "财务报告内控重大缺陷",
+              "type": "term",
+              "explanation": "指企业的流程或监督机制可能无法及时预防或发现重大错报。它意味着产生错报的风险，并不等于已经发现财务数字有误。"
+            }
+          ]
+        },
+        {
+          "headline": "谷歌扩大企业版 Gemini 智能体供应，试行可定制帮手",
+          "summary": "谷歌12月9日宣布把企业版 Gemini 智能体推广至全球，并接入 Gmail 和表格等办公工具。面向重复工作的可定制小型智能体 minis 同日进入预览，可辅助准备周报等流程。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "谷歌官方公告",
+              "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+            },
+            {
+              "name": "Google Cloud 产品说明",
+              "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Googleplex_HQ.jpg/960px-Googleplex_HQ.jpg",
+            "credit": "谷歌办公园区（资料图）；The Pancake of Heaven! / Wikimedia Commons，CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "Google Workspace",
+              "type": "term",
+              "explanation": "这是谷歌的办公服务组合，包括邮件、文档、表格和日历。此次更新把智能体带进这些日常应用，而不是只让员工在独立聊天窗口里使用。"
+            },
+            {
+              "term": "minis",
+              "type": "term",
+              "explanation": "这是面向重复流程的专用小型智能体，可用自然语言定义工作内容。谷歌区分个人版和团队版，后者有单独的 Workspace 账号；目前发布的是预览版。"
+            }
+          ]
+        },
+        {
+          "headline": "面向 AI 智能体的搜索公司 Exa 获5亿美元融资",
+          "summary": "领投方 Menlo Ventures 12月9日宣布，面向 AI 智能体提供网络检索服务的 Exa 获得5亿美元 D 轮融资。Exa 的产品让软件查询网页并取回内容，而非要求用户亲自逐条点开结果。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "领投方 Menlo Ventures",
+              "url": "https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/"
+            },
+            {
+              "name": "Exa 检索接口文档",
+              "url": "https://docs.exa.ai/reference/search"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Search_interface_illustration.png/960px-Search_interface_illustration.png",
+            "credit": "网络检索示意图，非 Exa 产品界面；janjf93 / Wikimedia Commons，CC0 1.0。"
+          },
+          "glossary": [
+            {
+              "term": "D 轮融资",
+              "type": "term",
+              "explanation": "字母用来区分企业先后进行的股权融资轮次，D 轮通常排在 C 轮之后。5亿美元是本轮筹资额，不是 Exa 的营业收入。"
+            },
+            {
+              "term": "搜索 API",
+              "type": "term",
+              "explanation": "这种接口让应用直接提交查询，再以可供程序读取的格式获得网页结果。智能体可把这些新资料纳入回答或进一步查证，而不是只用模型训练时已有的知识。"
+            }
+          ]
+        },
+        {
+          "headline": "Si-Ware 推出用红外光谱识别材料的平台",
+          "summary": "Si-Ware 12月9日推出 Hyperception，把近红外、中红外传感器与模型结合，用来辨认材料和检测成分变化。公司列出的潜在用途包括再生塑料分拣，计划于2027年1月公开演示。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Si-Ware Systems 发布公告",
+              "url": "https://www.si-ware.com/our-news/si-ware-launches-hyperception-bringing-a-superhuman-sense-to-physical-ai"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Near_infrared_spectroscopy_equipment_in_a_lab_bench.jpg/960px-Near_infrared_spectroscopy_equipment_in_a_lab_bench.jpg",
+            "credit": "实验室近红外光谱设备（资料图，非发布产品）；Jba.batista / Wikimedia Commons，CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "红外光谱",
+              "type": "term",
+              "explanation": "不同材料对不同波长的红外光有不同的吸收或反射特征。光谱仪记录这些差异，用于辅助判断外观相似的样品可能由什么组成。"
+            },
+            {
+              "term": "材料分拣",
+              "type": "term",
+              "explanation": "回收环节要把不同类型的塑料分开，便于采用相应工艺处理。光谱是帮助识别材料的一类信号，但厂商列出这一场景，并不等于已经证明新平台在实际产线的表现。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "伊拉克公布家庭调查：约四分之三的儿童前一个月经历暴力管教",
+          "summary": "伊拉克政府和联合国儿童基金会12月9日公布全国住户调查，74%的1至14岁儿童在受访前一个月受到暴力管教，低于2018年的80.9%。20至24岁女性在18岁前结婚的比例由28%降到19%，3至4岁儿童参加学前教育的比例则由2.4%升到5%。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "联合国儿童基金会驻伊拉克办公室",
+              "url": "https://www.unicef.org/iraq/press-releases/government-iraq-and-unicef-release-key-findings-seventh-multiple-indicator-cluster"
+            },
+            {
+              "name": "联合国儿童基金会调查口径",
+              "url": "https://data.unicef.org/topic/child-protection/violence/violent-discipline/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Tigris%2C_Baghdad.jpg/960px-Tigris%2C_Baghdad.jpg",
+            "credit": "巴格达底格里斯河资料图：Kushared（Mohammed Sardar） / Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "多指标类集调查（MICS）",
+              "type": "term",
+              "explanation": "这是联合国儿童基金会推动的标准化家庭抽样调查，记录儿童教育、营养和保护等指标。它用问卷补足行政记录，并可在问题与统计口径一致时比较历年变化。"
+            },
+            {
+              "term": "暴力管教",
+              "type": "term",
+              "explanation": "在这类住户调查中，暴力管教包括对儿童使用身体惩罚或心理攻击。比例对应受访前一个月的经历，不是警方立案数，也不是儿童一生中所受侵害的比例。"
+            }
+          ]
+        },
+        {
+          "headline": "欧盟建议按年龄和风险开展心血管健康检查",
+          "summary": "欧盟理事会12月8日通过建议，鼓励成员国改善高风险人群获得筛查的机会，并建议35至64岁成人至少每5年接受一次检查，按个人风险及家族病史调整频率。这是给各国的政策建议，不是统一强制实施的欧盟法律。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "欧盟理事会",
+              "url": "https://www.consilium.europa.eu/it/press/press-releases/2026/12/08/council-recommends-regular-health-checks-to-prevent-deaths-from-heart-disease/"
+            },
+            {
+              "name": "世界心脏联盟12月9日回应",
+              "url": "https://world-heart-federation.org/news/the-world-heart-federation-welcomes-eu-recommendation-to-advance-cardiovascular-health-checks/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Blood_pressure_monitoring.jpg/960px-Blood_pressure_monitoring.jpg",
+            "credit": "医务人员测量血压资料图：rawpixel.com / Wikimedia Commons，CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）"
+          },
+          "glossary": [
+            {
+              "term": "心血管风险筛查",
+              "type": "term",
+              "explanation": "筛查是在尚未出现明显症状时发现血压、胆固醇和血糖等危险因素。结果需要结合病史等信息评估，发现风险不等于已经确诊心脏病。"
+            },
+            {
+              "term": "欧洲心脏健康计划",
+              "type": "concept",
+              "explanation": "这是欧盟委员会2025年提出的心血管健康行动框架，把预防、早发现和后续照护放在同一套政策中。本次成员国检查建议是其中一项措施，方案仍由各国医疗系统落实。"
+            }
+          ]
+        },
+        {
+          "headline": "英格兰同意推进儿童住宿照护改革，将建立从业标准",
+          "summary": "英国教育部12月9日同意推进一项独立评估的七项主要建议，计划为英格兰儿童住宿照护机构的员工及管理人员制定标准，完善培训与资质路径，并设立住宿照护创新中心。官方称英格兰住进此类机构的儿童数在2021年3月至2025年3月间增长27%。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "英国教育部",
+              "url": "https://www.gov.uk/government/news/government-to-reform-childrens-homes-to-improve-standards"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/DepartmentForEducationLondon.jpg/960px-DepartmentForEducationLondon.jpg",
+            "credit": "英国教育部伦敦办公楼资料图：Sebastiandoe5 / Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "儿童住宿照护机构",
+              "type": "term",
+              "explanation": "这里的儿童之家不是普通寄宿学校，而是为一部分暂时或长期无法安全留在家庭环境中的儿童提供居住和照护的机构。它与安排儿童进入另一个家庭生活的寄养不同。"
+            },
+            {
+              "term": "住宿照护创新中心",
+              "type": "org",
+              "explanation": "评估提出设立这一中心，以检验新的照护方式并向机构分享结果。政府同意推进该建议，不代表中心已经启用或新从业标准已经生效。"
+            }
+          ]
+        },
+        {
+          "headline": "加拿大公布哈利法克斯六处社区设施资金，覆盖球场、步道和操场",
+          "summary": "加拿大联邦政府12月9日公布约130万加元的社区设施投资，涉及哈利法克斯地区的六处公园和学校。部分项目已翻新，另有贝德福德公园一段石路拟改为无障碍步道，上萨克维尔公园全天候球场项目仍待签约。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "加拿大大西洋地区发展署",
+              "url": "https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/12/13-million-federal-investment-will-help-community-infrastructure-keep-pace-with-growth-in-halifax-regional-municipality.html"
+            },
+            {
+              "name": "加拿大联邦政府项目明细",
+              "url": "https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/12/13-million-federal-investment-will-help-community-infrastructure-keep-pace-with-growth-in-halifax-regional-municipality0.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/SackvilleRiver1.jpg/960px-SackvilleRiver1.jpg",
+            "credit": "哈利法克斯县萨克维尔河资料图，非施工地点照片：Verne Equinox / Wikimedia Commons，CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）"
+          },
+          "glossary": [
+            {
+              "term": "社区建设基金地方项目",
+              "type": "concept",
+              "explanation": "加拿大联邦基金设有针对地方项目的资金类别，支持社区建筑、公园、文体设施等项目。这次明细把已翻新、拟翻新及仍待签约项目列在一起，公告并不等于六处同时开工。"
+            },
+            {
+              "term": "无障碍步道",
+              "type": "term",
+              "explanation": "项目把一段石质道路改为混凝土步道，并升级长椅周围的铺面。这个设计不只改变路面外观，也为轮椅等助行设备预留更易使用的通行和停留空间。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "钱德拉确认早期宇宙一对超大质量黑洞，相距约570光年",
+          "summary": "NASA于12月9日公布针对MG B2016+112的新观测：宇宙约20亿岁时，这个系统里已有两个正在增长的超大质量黑洞，相距约570光年，是在相当遥远距离上已确认的最紧密一对。南京大学研究者Jianghao Huyan共同领衔的光学分析估计，两者各至少有一千万个太阳的质量。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "NASA钱德拉任务公告",
+              "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+            },
+            {
+              "name": "钱德拉X射线中心观测资料",
+              "url": "https://www.chandra.harvard.edu/photo/2026/doubleagn/"
+            }
+          ],
+          "image": {
+            "url": "https://www.chandra.harvard.edu/photo/2026/doubleagn/doubleagn_unlabeled.jpg",
+            "credit": "主图为画家示意，附观测图；X射线：NASA/CXC/SAO/D. Schwartz等；红外：NASA/ESA/STScI/亚利桑那大学；绘图：NASA/CXC/SAO/M. Weiss；处理：NASA/CXC/SAO/N. Wolk。"
+          },
+          "glossary": [
+            {
+              "term": "引力透镜",
+              "type": "concept",
+              "explanation": "前景大质量天体会弯曲来自更远处的光线，让同一光源形成多个放大的像。研究团队借这个天然放大镜，才得以分辨这对在普通观测中难以拆开的黑洞。"
+            },
+            {
+              "term": "钱德拉X射线天文台",
+              "type": "org",
+              "explanation": "这是NASA的太空X射线望远镜，能观测黑洞周围受热物质发出的高能辐射。比早期更深的观测帮助团队排除了第二处信号仅是已知黑洞喷流的解释。"
+            }
+          ]
+        },
+        {
+          "headline": "文班亚马首节拿下20分，马刺与凯尔特人会师NBA杯决赛",
+          "summary": "当地时间12月8日，马刺在NBA杯半决赛以109比91击败灰熊，文班亚马得到35分、14个篮板；同日凯尔特人以111比97淘汰老鹰。决赛定于当地时间12月11日在印第安纳波利斯举行。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "NBA半决赛官方战报",
+              "url": "https://www.nba.com/news/emirates-nba-cup-live-updates-semifinals-december-8"
+            },
+            {
+              "name": "NBA官方马刺对灰熊技术统计",
+              "url": "https://statsdmz.nba.com/pdfs/20261208/20261208_SASMEM.pdf"
+            },
+            {
+              "name": "资料照与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg/960px-Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg",
+            "credit": "文班亚马参加2025年NBA杯的资料照，非本场画面；FireBirdFilm / Wikimedia Commons，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "NBA杯",
+              "type": "term",
+              "explanation": "NBA杯是联盟在常规赛赛季内举办的赛事，从分组赛进入单场淘汰阶段。决赛单独决定杯赛冠军，不等同于赛季末的NBA总决赛。"
+            },
+            {
+              "term": "文班亚马",
+              "type": "person",
+              "explanation": "这名法国球员效力于圣安东尼奥马刺。他半决赛仅第一节就得到20分，马刺也连续第二年打进这项杯赛的决赛。"
+            }
+          ]
+        },
+        {
+          "headline": "NASA公开欧罗巴快船飞掠后拍下的地球新影像",
+          "summary": "NASA于12月9日公开欧罗巴快船12月3日飞掠地球时取得的图像，红外仪器拍到南美洲一侧的地球，飞掠后的导航相机还回望拍下一弯新月形地球。探测器预计2030年4月进入木星轨道。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "NASA喷气推进实验室任务公告",
+              "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/"
+            },
+            {
+              "name": "NASA喷气推进实验室红外图说明",
+              "url": "https://www.jpl.nasa.gov/images/pia26821-nasas-europa-clipper-captures-earth-in-infrared-during-flyby/"
+            }
+          ],
+          "image": {
+            "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/PIA26821.png",
+            "credit": "欧罗巴快船12月3日飞掠所摄，地球热红外合成图；NASA/JPL-Caltech/ASU。"
+          },
+          "glossary": [
+            {
+              "term": "星敏感器",
+              "type": "term",
+              "explanation": "这种导航相机借已知恒星的位置判断航天器朝向，并非通常用来拍摄行星的科学相机。飞掠后的回望成像，检验了这套导航设备能否兼做观测。"
+            },
+            {
+              "term": "欧罗巴热辐射成像系统",
+              "type": "term",
+              "explanation": "简称E-THEMIS，用红外波段记录物体发出的热辐射。抵达木星系统后，它将寻找木卫二冰面上偏暖的区域，帮助判断浅层水可能出现在哪里。"
+            }
+          ]
+        },
+        {
+          "headline": "NASA的南极高空气球完成准备，将测量系外行星昼夜温差",
+          "summary": "NASA于12月9日确认，负责观测系外行星大气的EXCITE气球载荷已准备就绪，计划在2026至2027年南半球夏季从南极麦克默多站附近升空。团队将尝试连续观测一颗行星绕恒星运转，比较它朝向恒星和背向恒星两面的热辐射。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "NASA气球任务公告",
+              "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/"
+            }
+          ],
+          "image": {
+            "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a015000/a015098/EXCITE_Goddard_June11_SW_001.jpg",
+            "credit": "2026年6月EXCITE载荷在戈达德中心集成测试设施内的资料照，非南极起飞画面；NASA/Scott Wiessinger。"
+          },
+          "glossary": [
+            {
+              "term": "热木星",
+              "type": "term",
+              "explanation": "这类气态巨行星离母恒星很近，常在短短几天内绕行一周。EXCITE打算研究的行星受到潮汐锁定，同一面长期朝着恒星。"
+            },
+            {
+              "term": "轨道相位分辨光谱",
+              "type": "term",
+              "explanation": "研究者比较行星公转到不同位置时的红外光谱，区分朝向恒星与背向恒星一侧的辐射。由此可以推断热量怎样在行星大气中分布。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "《麦克斯顿庄园》最终季上线，首发两集",
+          "summary": "Prime Video于12月9日上线德语剧《麦克斯顿庄园》第三季前两集，最终季共六集，将更至12月23日。故事改编自莫娜·卡斯滕系列第三部小说，露比和詹姆斯要为露比洗清遭停学的指控。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "亚马逊 Prime Video",
+              "url": "https://www.aboutamazon.com/news/entertainment/maxton-hall-prime-video"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Damian_Hardung.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Damian_Hardung.jpg/960px-Damian_Hardung.jpg",
+            "credit": "达米安·哈东出席2016年格里默奖颁奖活动的资料照；9EkieraM1／维基共享资源；CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "person",
+              "term": "莫娜·卡斯滕",
+              "explanation": "她是这部剧的原著小说作者。最终季取材自她的系列第三部《Save Us》，不是另行创作的续篇。"
+            },
+            {
+              "type": "person",
+              "term": "达米安·哈东",
+              "explanation": "他在三季剧中饰演詹姆斯。最终季由他与饰演露比的哈丽雅特·赫比希-马滕继续担任主演。"
+            }
+          ]
+        },
+        {
+          "headline": "波兰剧《暴动》上线，从三种视角重看1989年的监狱风波",
+          "summary": "Netflix于12月9日推出六集波兰剧《暴动》（暂译），灵感来自1989年的真实事件。剧集通过一名囚犯、一名年轻政治人物和一名监狱心理工作者的视角叙事。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Netflix 波兰剧公告",
+              "url": "https://about.netflix.com/en/news/hope-is-the-most-dangerous-weapon-you-can-give-to-prisoners-the-prison-drama-riot-starring-borys-szyc-and-filip-plawiak-premieres-december-9-only-on-netflix"
+            },
+            {
+              "name": "Netflix 节目页",
+              "url": "https://www.netflix.com/title/81756630"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Borys_Szyc_%289063656977%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Borys_Szyc_%289063656977%29.jpg/960px-Borys_Szyc_%289063656977%29.jpg",
+            "credit": "鲍里斯·席茨2013年资料照；Ja Fryta／维基共享资源；CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "person",
+              "term": "鲍里斯·席茨",
+              "explanation": "他是该剧两位主要演员之一，与菲利普·普瓦维亚克共同出演。两人所扮演的人物曾同住一间牢房，后来处在冲突的不同一边。"
+            },
+            {
+              "type": "concept",
+              "term": "取材自真实事件",
+              "explanation": "片方将本剧归为以现实事件为灵感的剧情剧。角色视角和对白服务于戏剧叙事，并非当事人访谈或完整纪实记录。"
+            }
+          ]
+        },
+        {
+          "headline": "摇滚名人堂2026年入选仪式录播上线",
+          "summary": "Disney+与Hulu从12月9日起播出2026年摇滚名人堂入选仪式录播。仪式已于11月14日在洛杉矶录制，本届表演者类别入选者包括菲尔·柯林斯、绿洲乐队和武当帮。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Disney+ 播出公告",
+              "url": "https://www.disneyplus.com/explore/articles/rock-and-roll-hall-of-fame-2026"
+            },
+            {
+              "name": "摇滚名人堂入选名单",
+              "url": "https://rockhall.com/2026-inductees/"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Phil_Collins_-_Royal_Albert_Hall_-_Wednesday_7th_June_2017_PhilCollinsRAH070617-3_%2835215802836%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Phil_Collins_-_Royal_Albert_Hall_-_Wednesday_7th_June_2017_PhilCollinsRAH070617-3_%2835215802836%29.jpg/960px-Phil_Collins_-_Royal_Albert_Hall_-_Wednesday_7th_June_2017_PhilCollinsRAH070617-3_%2835215802836%29.jpg",
+            "credit": "菲尔·柯林斯2017年在伦敦皇家阿尔伯特音乐厅演出的资料照；Raph_PH／维基共享资源；CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "org",
+              "term": "摇滚名人堂",
+              "explanation": "它按届公布入选者，另设音乐影响力等不同类别。这次消息是典礼录播上线，入选名单并非当天才首次公布。"
+            },
+            {
+              "type": "person",
+              "term": "菲尔·柯林斯",
+              "explanation": "他曾是创世纪乐队的鼓手并后来担任主唱，也有个人音乐事业。本届名人堂将他以个人表演者身份列入名单。"
+            }
+          ]
+        },
+        {
+          "headline": "德语医疗剧《柏林急诊室》第二季定于明年2月开播",
+          "summary": "Apple TV公布德语医疗剧《柏林急诊室》（暂译）第二季将于2027年2月24日开播，共八集，周更至4月14日。新一季从医院被收购写起，急诊团队面临部门去留的问题。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Apple TV 片方公告",
+              "url": "https://www.apple.com/tv-pr/news/2026/12/apple-tvs-award-winning-medical-drama-berlin-er-returns-for-season-two-on-february-24/"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:MKr22916_Teo_Yoo_%28Past_Lives%2C_Berlinale_2023%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/MKr22916_Teo_Yoo_%28Past_Lives%2C_Berlinale_2023%29.jpg/960px-MKr22916_Teo_Yoo_%28Past_Lives%2C_Berlinale_2023%29.jpg",
+            "credit": "刘台午于2023年柏林电影节介绍电影《过往人生》的资料照，非本剧画面；Martin Kraft／维基共享资源；CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "person",
+              "term": "塞缪尔·杰斐逊",
+              "explanation": "他曾是急诊医生，后来成为编剧。他和维克托·雅科夫列斯基共同创作了这部剧。"
+            },
+            {
+              "type": "org",
+              "term": "德国电视二台",
+              "explanation": "该机构的简称是ZDF，是这部剧的合作方之一。剧集由Violet Pictures和Real Film Berlin为ZDF与Apple TV制作。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "洛丽·摩尔将任2027年布克奖评委主席，参评出版截止提前",
+          "summary": "布克奖基金会12月9日公布，《美国鸟人》作者洛丽·摩尔将担任2027年评委主席。参评作品在英国或爱尔兰的出版截止日提前到7月31日，长名单定在7月27日公布，主办方希望读者能在9月短名单揭晓前读到作品。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "布克奖基金会",
+              "url": "https://thebookerprizes.com/media-centre/press-releases/lorrie-moore-announced-as-chair-of-judges-for-the-booker-prize-2027"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Lorrie_Moore.JPG"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Lorrie_Moore.JPG",
+            "credit": "洛丽·摩尔资料照；Zane Williams／维基共享资源，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "洛丽·摩尔",
+              "type": "person",
+              "explanation": "美国小说家，以短篇小说闻名，兼写长篇和随笔。《美国鸟人》是她的短篇小说集之一。"
+            },
+            {
+              "term": "布克奖",
+              "type": "award",
+              "explanation": "这项布克奖面向用英语原创、在英国或爱尔兰出版的长篇幅虚构作品，作者国籍不限。国际布克奖另设，评选译为英文的作品。"
+            }
+          ]
+        },
+        {
+          "headline": "筒井康隆时隔三年多推出新小说集，收录50篇极短篇",
+          "summary": "新潮社12月9日公开筒井康隆小说集《斜睨的天使》（暂译）的封面，纸本和电子版定于12月16日在日本推出。全书收录50篇极短小说，其中一篇写一只小妖精突然出现在电影拍摄现场。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "新潮社封面公告",
+              "url": "https://prtimes.jp/main/html/rd/p/000003458.000047877.html"
+            },
+            {
+              "name": "新潮社版本资料",
+              "url": "https://www.shinchosha.co.jp/book/314538/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Kitazawa_Foreign_Bookstore%2C_at_Kanda-Jinbocho.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Kitazawa_Foreign_Bookstore%2C_at_Kanda-Jinbocho.jpg/960px-Kitazawa_Foreign_Bookstore%2C_at_Kanda-Jinbocho.jpg",
+            "credit": "东京神保町书店资料照，非新书封面；Lombroso／维基共享资源，公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "筒井康隆",
+              "type": "person",
+              "explanation": "他是《穿越时空的少女》和《红辣椒》的原著作者，以科幻和实验小说知名。上一部小说集《谢幕》（暂译）出版于三年多前。"
+            },
+            {
+              "term": "极短篇小说",
+              "type": "term",
+              "explanation": "极短篇把故事压缩到很小的篇幅，往往只围绕一个角色、一幕或一个设想展开。这本书的篇目各自独立，有幻想题材也有历史背景。"
+            }
+          ]
+        },
+        {
+          "headline": "洪福田的章回体台语小说获台北国际书展大奖",
+          "summary": "台北书展基金会12月9日公布2027台北国际书展大奖，洪福田《神仙府绮异志：封城榜》获儿童及青少年类三个首奖之一。全书结合台南府城传说和神怪故事，附华文译本与版画风格插图。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "台北书展基金会获奖公告",
+              "url": "https://www.tibe.org.tw/tw/news_detail/19/1929"
+            },
+            {
+              "name": "台北国际书展评审说明",
+              "url": "https://announce.tibe.org.tw/tw/news_detail/19/1927"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Jilong_Road_square_of_TWTC_Exhibition_Hall_20090617.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Jilong_Road_square_of_TWTC_Exhibition_Hall_20090617.jpg/960px-Jilong_Road_square_of_TWTC_Exhibition_Hall_20090617.jpg",
+            "credit": "台北世贸展览馆外的资料照，非本届颁奖现场；Tianmu peter／维基共享资源，CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "台北国际书展大奖",
+              "type": "award",
+              "explanation": "它与书展相连，但公布结果不等于书展开幕。2027届分小说、非小说和儿童及青少年三类，每类设三个首奖。"
+            },
+            {
+              "term": "章回体",
+              "type": "term",
+              "explanation": "章回体把长篇叙事分为一回一回，读者可以按回追看人物和事件。这本书沿用这种结构写台语神怪故事。"
+            }
+          ]
+        },
+        {
+          "headline": "澳大利亚公布布莱克—贝克特写作资助，两部亚洲题材手稿获支持",
+          "summary": "澳大利亚作家协会12月9日公布，Sharmila Jayasinghe凭探索南亚母系亲族关系的手稿获首奖。Nam Le凭以20世纪70年代柬埔寨乡村为背景的小说手稿获第二名。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "澳大利亚作家协会",
+              "url": "https://www.asauthors.org.au/news/2026-blake-beckett-trust-scholarship-winner-announced/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:State_Library_of_New_South_Wales_on_Macquarie_Street.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/State_Library_of_New_South_Wales_on_Macquarie_Street.jpg/960px-State_Library_of_New_South_Wales_on_Macquarie_Street.jpg",
+            "credit": "新南威尔士州立图书馆资料照，非颁奖地点；Bidgee／维基共享资源，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "布莱克—贝克特写作资助",
+              "type": "award",
+              "explanation": "这笔资助为作者继续写作留出时间，不是已经签约出版的通知。本届首奖和第二名分别获得3.5万和1.5万澳元。"
+            },
+            {
+              "term": "Nam Le",
+              "type": "person",
+              "explanation": "他是短篇集《船》和英文诗集《写一首越南诗的36种方式》（暂译）的作者。这次获资助的是一部长篇小说手稿，不是上述旧作。"
+            }
+          ]
+        },
+        {
+          "headline": "中山七里的有声推理《与火对话的人》纸本获加印",
+          "summary": "NHK出版12月8日宣布加印中山七里《与火对话的人》（暂译）的纸本版。该书11月25日在日本推出纸本，此前5月已先以有声书发行。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "NHK出版",
+              "url": "https://prtimes.jp/main/html/rd/p/000001397.000018219.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:NHK_Broadcasting_Center.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/NHK_Broadcasting_Center.jpg/960px-NHK_Broadcasting_Center.jpg",
+            "credit": "日本广播协会东京设施资料照，非出版社办公地点；Syced／维基共享资源，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "中山七里",
+              "type": "person",
+              "explanation": "这位日本推理作家写过《再见了，德彪西》等小说。《与火对话的人》是他第一部先做成有声书再推出纸本的作品。"
+            },
+            {
+              "term": "有声先行",
+              "type": "term",
+              "explanation": "传统有声版往往在纸本出版后制作，有声先行则把收听当成首发途径。此书的录音和纸本相隔约半年，12月的消息只是纸本加印。"
+            }
+          ]
+        },
+        {
+          "headline": "日向夏推出《药师少女的独语》系列小说《亡妃的秘宝》",
+          "summary": "Imagica Infos于12月9日在日本推出日向夏的《亡妃的秘宝》（暂译），小说以她为剧场版所写的故事原案为基础，加入电影未采用的段落。书末还收录新角色的原案草图与制作笔记。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Imagica Infos 出版公告",
+              "url": "https://prtimes.jp/main/html/rd/p/000001861.000007785.html"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Hyakumi-Dansu_at_Saga_Prefectural_Museum.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hyakumi-Dansu_at_Saga_Prefectural_Museum.jpg/960px-Hyakumi-Dansu_at_Saga_Prefectural_Museum.jpg",
+            "credit": "日本佐贺县立博物馆收藏的药材柜，题材资料图，非作品场景；Pekachu／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "日向夏",
+              "type": "person",
+              "explanation": "日向夏是《药师少女的独语》小说的原作者，也为这次剧场版提供故事原案。此次推出的是另一本小说，不是正篇的常规卷号。"
+            },
+            {
+              "term": "故事原案",
+              "type": "term",
+              "explanation": "故事原案提供基本剧情和设定，并不等于成片剧本。小说可沿用原案展开，因此不必和电影保留同一批情节。"
+            }
+          ]
+        },
+        {
+          "headline": "诗人刘川将到贵州安顺谈保罗·策兰",
+          "summary": "贵州文学院12月8日发布预告，诗人、译者刘川将于12月12日在安顺学院的“精读堂”谈保罗·策兰的诗与思想。活动由安顺学院人文学院承办，面向文学爱好者。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "贵州文学院公告（贵州省作家协会发布）",
+              "url": "https://www.gzszjxh.cn/article/50gRj/"
+            },
+            {
+              "name": "配图与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Grave-Paul-Celan.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Grave-Paul-Celan.jpg/960px-Grave-Paul-Celan.jpg",
+            "credit": "法国蒂艾墓园中的策兰墓，资料照；Martin Ottmann／维基共享资源，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "刘川",
+              "type": "person",
+              "explanation": "刘川是诗人、译者和《诗潮》主编，已出版五部诗集。这一场的身份是讲者，并非发布自己的新书。"
+            },
+            {
+              "term": "保罗·策兰",
+              "type": "person",
+              "explanation": "策兰以德语写诗，代表作有《死亡赋格》。他也从事翻译，中文读者接触其作品时常会看到不同的译本。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "2016年11月，作曲家索菲娅·古拜杜丽娜（Sofia Gubaidulina）在鞑靼斯坦的一次会面中留影。",
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Sofia_Gubaidulina_%282016-11-03%29.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Sofia_Gubaidulina_%282016-11-03%29.jpg/960px-Sofia_Gubaidulina_%282016-11-03%29.jpg",
+            "credit": "索菲娅·古拜杜丽娜2016年资料照；Mikhail Kozlovsky／鞑靼斯坦共和国官网（共享资源中的裁切版）／维基共享资源；CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "2015年，多哈钻石联赛前的一场互动活动上，美国短跑运动员艾莉森·菲利克斯（Allyson Felix）出席。",
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Allyson_Felix_%2817870740351%29.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Allyson_Felix_%2817870740351%29.jpg/960px-Allyson_Felix_%2817870740351%29.jpg",
+            "credit": "艾莉森·菲利克斯2015年资料照；Doha Stadium Plus Qatar／维基共享资源；CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "2026年2月，在摩洛哥拍到的一只耳廓狐（Vulpes zerda），一对大耳朵格外醒目。",
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:Vulpes_zerda_615513692.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Vulpes_zerda_615513692.jpg/960px-Vulpes_zerda_615513692.jpg",
+            "credit": "摩洛哥耳廓狐资料照；Horatiu Stefanie／维基共享资源；CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "2026年9月，成都大熊猫繁育研究基地拍到的小熊猫。",
+          "source": {
+            "name": "维基共享资源：原图与授权",
+            "url": "https://commons.wikimedia.org/wiki/File:20260906_Red_Panda_at_Chengdu_Research_Base_of_Giant_Panda_Breeding_image_24.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/20260906_Red_Panda_at_Chengdu_Research_Base_of_Giant_Panda_Breeding_image_24.jpg/960px-20260906_Red_Panda_at_Chengdu_Research_Base_of_Giant_Panda_Breeding_image_24.jpg",
+            "credit": "成都大熊猫繁育研究基地小熊猫资料照；TarnishedPath／维基共享资源；CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "冰岛·雷克雅未克",
+        "paragraphs": [
+          "在雷克雅未克西区，周一到周五早晨六点半，不必等到天亮，霍夫斯瓦拉街上的社区泳池就开门了。Vesturbæjarlaug自1961年起服务这个街区，里面不是只有一处泡汤的池子：二十五米的露天泳池供人游来回，旁边有儿童池和五座热水池。想自己游几趟的人和带孩子来玩水的人，走进的是同一个入口。",
+          "进更衣室前要先脱掉户外鞋。衣物和贵重物品放进柜子，毛巾可以留在淋浴区边的架上。市府的指引把顺序写得很清楚：先不穿泳衣用肥皂洗净，再穿泳衣，最后下水；有需要的人也可以使用独立的更衣设施。这样做不光是礼节，市府也把它和保持池水清洁、减少氯的用量联系在一起。",
+          "热水池又是一种用法。关于冰岛公共泳池的研究记录过清早泡池的人：有人聊一会儿，也有人只是安静坐着。到了学年，从八月下旬到六月，场馆部分水域还可能留给学校游泳课和训练。冰岛在2025年列入联合国教科文组织非遗名录的不是这家泳池本身，而是这种把锻炼、休息和见面放进日常生活的公共泳池文化。"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Ice_Vesturbaejarlaug_20-09-08.JPG/960px-Ice_Vesturbaejarlaug_20-09-08.JPG",
+            "credit": "Vesturbæjarlaug 社区泳池入口，2008年资料照；Jabbi／维基共享资源，公有领域。"
+          }
+        ]
+      }
+    }
+  ]
+}
