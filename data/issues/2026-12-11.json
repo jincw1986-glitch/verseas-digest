@@ -1,0 +1,1202 @@
+{
+  "date": "2026-12-11",
+  "title": "2026年12月11日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "把银河中心拼成一张照片，里面有约三亿颗恒星",
+        "interpretation": "NASA 在12月10日的每日天文图片中选了罗曼太空望远镜拍摄的银河中心。它不是当天才拍到的：原始成果在12月7日随首批七幅图公开，完整分辨率的拼接图约有三亿颗恒星。手机上看见的是缩小的版本，亮点越细密，越不容易一颗颗分清。\n\n图中有些区域的星点像铺在一层雾里，另一些位置却暗下来。天文学家观测银河中心时，最大的障碍之一是夹在我们与远方恒星之间的尘埃。罗曼使用近红外观测，可以透过部分可见光难以穿透的尘埃。\n\n这幅图由二十八块视场拼成，采集这批画面约用了十小时。它也预演了一项后续巡天：望远镜会多次看向相同地方，逐次比较恒星亮度。有的短暂变化可能来自引力让光线偏折，研究人员可以借此寻找没有被直接拍到的行星。",
+        "image": {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1024&fit=clip",
+          "credit": "影像：NASA、STScI、Caltech/IPAC；处理：Alyssa Pagan、Joseph DePasquale、Robert Hurt、Dario Fadda、Maxime Rizzo。NASA发布图缩小显示。"
+        },
+        "sources": [
+          {
+            "name": "NASA每日天文图片",
+            "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
+          },
+          {
+            "name": "NASA罗曼任务团队图注与拍摄说明",
+            "url": "https://science.nasa.gov/asset/roman/galactic-center/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "以色列议会批准新政府，艾森科特宣誓就任总理",
+          "summary": "以色列议会12月10日通过对新政府的信任投票，加迪·艾森科特随后宣誓就任总理，接替本雅明·内塔尼亚胡。10月选举没有给任一阵营单独多数，此次投票将新组建的政府正式带入执政。",
+          "sources": [
+            {
+              "name": "美联社现场报道",
+              "url": "https://apnews.com/article/1c3b9f1c064a12c1201854726bd83789"
+            },
+            {
+              "name": "以色列总统府组阁程序说明",
+              "url": "https://www.president.gov.il/en/gadi-eisenkot-mk-informs-president-herzog-he-has-succeeded-in-forming-a-government/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gadi_Eisenkot_%28R_H_3639%29.jpg/960px-Gadi_Eisenkot_%28R_H_3639%29.jpg",
+            "credit": "加迪·艾森科特议员旧照，非宣誓现场；Ronen Horesh／以色列议会档案馆／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "加迪·艾森科特",
+              "type": "person",
+              "explanation": "他领导以色列直道党，曾任军队总参谋长。总统赫尔佐格在10月选举后授权他组阁。"
+            },
+            {
+              "term": "信任投票",
+              "type": "concept",
+              "explanation": "以色列组阁人把政府提交议会，由议员表决是否支持。组阁人向总统报告已有组阁方案，只是投票前的一步，并不等于已就任。"
+            }
+          ],
+          "importance": "major"
+        },
+        {
+          "headline": "基辅部分城区供水供电受扰，联合国报告关注冬季民用基础设施",
+          "summary": "基辅市长与当地供电企业报告，俄方12月10日对乌克兰多地的袭击后，基辅部分区域供水中断并出现停电。联合国人权办公室前一天发布的报告指出，乌克兰近半年的平民伤害程度为2022年以来最高，今冬部分供电中断比往年出现得更早、范围也更广。",
+          "sources": [
+            {
+              "name": "路透社引述基辅市长和当地供电企业",
+              "url": "https://www.reuters.com/world/russian-ballistic-missiles-attack-kyiv-hit-infrastructure-target-mayor-says-2026-12-10/"
+            },
+            {
+              "name": "联合国人权办公室报告摘要",
+              "url": "https://ukraine.un.org/en/327337-ukraine-civilian-harm-highest-2022-new-un-human-rights-report-finds"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/St.Sophia_Cathedral%2C_Kyiv%2C_Ukraine.jpg/960px-St.Sophia_Cathedral%2C_Kyiv%2C_Ukraine.jpg",
+            "credit": "基辅圣索菲亚大教堂城市资料照，非涉事建筑或现场；Ivan Sedlovskyi，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "联合国人权办公室",
+              "type": "org",
+              "explanation": "这个机构通过访谈、公开信息与其他资料核实平民受影响的情况。本次报告覆盖2026年6月1日至11月30日，因此不包含12月10日的最新事态。"
+            },
+            {
+              "term": "供电与供水",
+              "type": "concept",
+              "explanation": "一些供水设施依赖电力驱动泵站，基础设施受损可能同时影响多项城市服务。这里分别引用供水与供电通报，不把供水中断归为已确认的单一技术原因。"
+            }
+          ],
+          "importance": "notable"
+        },
+        {
+          "headline": "欧盟七年预算谈判推迟至明年1月下半月",
+          "summary": "欧洲理事会12月10日宣布，西班牙看守政府表示无法在本月承诺达成协议，欧盟原定12月17日至18日讨论的2028—2034年预算将改到2027年1月下半月。路透社引述欧盟官员称，与预算谈判挂钩的对乌克兰450亿欧元贷款决定也将延后。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "欧洲理事会",
+              "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/eu-postpones-clash-over-2028-2034-budget-until-jan-spain-unable-negotiate-2026-12-10/"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Europa_building.jpg",
+            "credit": "布鲁塞尔欧洲大厦资料照；Samynandpartners / Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "多年期财政框架",
+              "type": "term",
+              "explanation": "它给欧盟下一轮七年公共开支设定上限和分项结构，不是某一年的详细预算。此轮谈判关系到农业、地区发展等项目能否在2028年按期衔接。"
+            },
+            {
+              "term": "欧洲理事会",
+              "type": "term",
+              "explanation": "它召集欧盟成员国领导人，确定欧盟的总体方向，不等同于由部长出席的欧盟理事会。预算议程虽延期，原定12月16日与印度总理的晚宴仍保留。"
+            }
+          ]
+        },
+        {
+          "headline": "安哥拉执政党选定内政部长领衔2027年大选",
+          "summary": "安哥拉人民解放运动12月10日宣布，现任内政部长曼努埃尔·奥门将领衔该党参加2027年大选，并作为该党的总统候选人。奥门曾任罗安达省省长；此次公布的是党内提名，不是选举结果。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "安哥拉人民解放运动",
+              "url": "https://www.mpla.ao/2026/12/10/bureau-politico-do-mpla-designa-manuel-homem-cabeca-de-lista-as-eleicoes-gerais-de-2027/"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/africa/angola-ruling-party-names-interior-minister-candidate-presidential-election-2026-12-10/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Assembleia_Nacional_de_Angola%2C_Luanda.jpg/960px-Assembleia_Nacional_de_Angola%2C_Luanda.jpg",
+            "credit": "罗安达安哥拉国民议会资料照；Israel Campos / VOA Português / Wikimedia Commons，公有领域（美国联邦政府作品）"
+          },
+          "glossary": [
+            {
+              "term": "安哥拉人民解放运动（MPLA）",
+              "type": "term",
+              "explanation": "该党自1975年安哥拉脱离葡萄牙独立以来一直执政。此次由该党宣布本党领衔人选，并非由全国选民投票决定。"
+            },
+            {
+              "term": "全国候选名单领衔人",
+              "type": "term",
+              "explanation": "安哥拉宪法规定，大选中得票最多的政党或联盟，其全国名单首位候选人当选总统。这就是政党选定名单领衔人同时确定总统候选人的原因。"
+            }
+          ]
+        },
+        {
+          "headline": "南非法官皮莱在奥斯陆领取诺贝尔和平奖",
+          "summary": "南非法官、前联合国人权事务高级专员纳维·皮莱12月10日在奥斯陆市政厅领取2026年诺贝尔和平奖。她在演讲中回顾了为反种族隔离人士辩护的经历，强调受害者参与司法程序和获得赔偿的重要性。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "挪威诺贝尔委员会",
+              "url": "https://www.nobelpeaceprize.org/press/events/nobel-peace-prize-award-ceremony?instance=0"
+            },
+            {
+              "name": "诺贝尔奖官方典礼录像",
+              "url": "https://www.youtube.com/watch?v=PVT3_kIAjeA"
+            },
+            {
+              "name": "南非Eyewitness News（演讲全文）",
+              "url": "https://www.ewn.co.za/2026/12/10/full-speech-navi-pillays-nobel-peace-prize-speech"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Arrigo_Musti_and_Navanethem_%22Navi%22_Pillay%2C_2026_Nobel_Peace_Prize_laureate%2C_at_the_handover_of_the_portrait_of_Robert_H._Jackson%2C_Nuremberg_Forum_2024.jpg",
+            "credit": "皮莱与艺术家阿里戈·穆斯蒂在纽伦堡论坛资料照（2024）；Fsnj / Wikimedia Commons，CC0 1.0"
+          },
+          "glossary": [
+            {
+              "term": "国际刑事法院（ICC）",
+              "type": "term",
+              "explanation": "这是设在海牙的常设法院，追究个人对种族灭绝罪、反人类罪等严重国际罪行的刑事责任。皮莱是首批法官之一，在演讲中谈到受害者参与程序、获得法律代理和赔偿的权利。"
+            },
+            {
+              "term": "联合国人权事务高级专员",
+              "type": "term",
+              "explanation": "这是负责在全球推动和保护人权的联合国高级职务。皮莱曾担任这一职务，与她在国际法院和刑事法院担任法官的经历不同。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "美股三大指数收跌约3%，标普500近95%的成分股下跌",
+          "summary": "美国12月10日收盘，标普500指数跌2.9%，道琼斯工业平均指数跌3.1%，纳斯达克综合指数跌3.0%。跌势不只集中在科技股，标普500近95%的成分股收跌。",
+          "sources": [
+            {
+              "name": "美联社收盘行情汇总",
+              "url": "https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8"
+            },
+            {
+              "name": "圣路易斯联储FRED：标普500每日收盘系列",
+              "url": "https://fred.stlouisfed.org/series/SP500"
+            },
+            {
+              "name": "中证指数公司：沪深300两日行情",
+              "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20261209&endDate=20261210"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/New_York_Stock_Exchange_August_2017_04.jpg/960px-New_York_Stock_Exchange_August_2017_04.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "credit": "纽约证券交易所外观，2017年资料图。Arild Vågen / Wikimedia Commons，CC BY-SA 4.0；https://creativecommons.org/licenses/by-sa/4.0/。"
+          },
+          "glossary": [
+            {
+              "term": "成分股",
+              "type": "term",
+              "explanation": "构成一个股票指数的股票叫成分股，不同股票对指数的影响取决于权重。下跌的成分股接近95%，说明这一天的跌势不像是少数权重股单独造成的。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "按各自市场12月10日本地收盘、对比上一个交易日的价格指数，沪深300上涨0.53%，标普500下跌2.9%，方向相反、相差约3.4个百分点。两地收市时间和样本不同，这一日的差值不能用来断定因果。"
+            }
+          ],
+          "importance": "notable"
+        },
+        {
+          "headline": "美国11月CPI同比上涨3.7%，汽油降价拉低当月指数",
+          "importance": "notable",
+          "summary": "美国劳工统计局12月10日公布，11月消费者价格指数同比上涨3.7%，经季节调整后环比下降0.1%，其中汽油价格环比下降8.6%。剔除食品和能源的核心CPI仍环比上涨0.2%、同比上涨2.9%。",
+          "sources": [
+            {
+              "name": "美国劳工统计局",
+              "url": "https://www.bls.gov/news.release/cpi.htm"
+            },
+            {
+              "name": "国家统计局",
+              "url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261209_1966047.html"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:Federal_Reserve.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Federal_Reserve.jpg",
+            "credit": "资料图：华盛顿美联储埃克尔斯大楼，Dan Smith（Rdsmith4）摄，CC BY-SA 2.5（https://creativecommons.org/licenses/by-sa/2.5/）。"
+          },
+          "glossary": [
+            {
+              "term": "核心CPI",
+              "type": "term",
+              "explanation": "它剔除容易受天气、供应和能源市场波动影响的食品与能源价格。总指数环比下跌而核心指数上升，说明油价大跌并未带动大多数其他价格一起下跌。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国11月居民消费价格同比涨0.6%，核心同比涨0.8%，美国同比分别是3.7%与2.9%。比较采用同月同比口径；两国住房与商品权重不同，不能将差距归到同一个分项。"
+            }
+          ]
+        },
+        {
+          "headline": "日本11月企业商品价格同比上涨7.7%，涨幅再扩大",
+          "importance": "routine",
+          "summary": "日本银行12月10日公布，11月国内企业商品价格初值同比上涨7.7%，高于修正后的10月7.4%；环比上涨0.6%。同期进口价格按交易合同币种计环比上涨2.1%，按日元计则上涨2.7%。",
+          "sources": [
+            {
+              "name": "日本银行（11月企业商品价格指数）",
+              "url": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf"
+            },
+            {
+              "name": "国家统计局",
+              "url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261209_1966047.html"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:Kao_Corporation_Kawasaki_factory.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Kao_Corporation_Kawasaki_factory.jpg",
+            "credit": "资料图：日本花王川崎工厂，インターネット川崎ガイド 摄，CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "企业商品价格指数",
+              "type": "term",
+              "explanation": "日本银行的国内指数衡量企业在日本国内交易商品时的价格，不是居民结账时付的零售价。进口价格另列，日元计价和合同币种计价的区别有助于看出汇率如何改变进口成本。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国同月工业生产者出厂价格同比涨5.3%、环比跌0.3%，而日本国内企业商品价格同比涨7.7%、环比涨0.6%。两者都观察产业链前端价格，但行业篮子与交易环节并不完全相同。"
+            }
+          ]
+        },
+        {
+          "headline": "瑞士央行维持零利率，预测明年平均通胀0.9%",
+          "importance": "routine",
+          "summary": "瑞士央行12月10日维持政策利率在0%，预计瑞士2026年平均通胀0.7%、2027年和2028年各为0.9%。央行预计近期偏高的能源通胀将在未来几个季度回落，但强调能源价格仍不确定。",
+          "sources": [
+            {
+              "name": "瑞士央行（12月货币政策评估）",
+              "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
+            },
+            {
+              "name": "中国人民银行（货币政策执行报告）",
+              "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125227/125957/f5c4690f2cbd40918bf24c2d39ac58af/2025091218344076234/2025081517321679368.pdf"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:Schweizerische_Nationalbank_Bern.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Schweizerische_Nationalbank_Bern.jpg/960px-Schweizerische_Nationalbank_Bern.jpg",
+            "credit": "资料图：伯尔尼联邦广场的瑞士央行，Baikonur 摄，CC BY-SA 2.0 DE（https://creativecommons.org/licenses/by-sa/2.0/de/）。"
+          },
+          "glossary": [
+            {
+              "term": "有条件通胀预测",
+              "type": "concept",
+              "explanation": "这份预测假定政策利率在整个预测期维持0%，而不是承诺未来都不调息。若能源价格或外部需求偏离央行假设，未来公布的预测也可能改变。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国人民银行把公开市场7天期逆回购利率作为短期政策利率，这与瑞士央行直接设定政策利率的操作框架不同。它不是居民存款利率，也不应拿中国贷款市场报价利率与瑞士央行的0%直接比较。"
+            }
+          ]
+        },
+        {
+          "headline": "美国初请失业金人数回升至19.3万，四周均值仍降",
+          "importance": "routine",
+          "summary": "美国劳工部12月10日公布，截至12月5日当周，季调后的初次申领失业金人数比前一周增加1.2万至19.3万；四周均值却降至19.175万。截至11月28日当周，季调后的续领人数减至166.1万。",
+          "sources": [
+            {
+              "name": "美国劳工部（失业保险周报）",
+              "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261767.pdf"
+            },
+            {
+              "name": "国家统计局（10月就业）",
+              "url": "https://www.stats.gov.cn/sj/sjjd/202611/t20261116_1965869.html"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:DOL_Exterior_(30086642434).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/DOL_Exterior_%2830086642434%29.jpg/960px-DOL_Exterior_%2830086642434%29.jpg",
+            "credit": "资料图：美国劳工部总部，美国劳工部 Shawn T Moore 摄，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/），按比例缩小。"
+          },
+          "glossary": [
+            {
+              "term": "四周移动平均",
+              "type": "term",
+              "explanation": "它把最近四周的首次申请人数取平均，减少节假日或单周集中申领造成的起伏。新的一周虽高于前一周，但如果比被移出的那一周低，平均值仍可下降。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国未见与这份美国周报同口径的全国季调首次申领数据。中国国家统计局公布的10月城镇调查失业率为5.1%，是住户调查所得的月度比率，并非失业待遇申领人数。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "黄仁勋提出新供货模式：面向区域云商保留整套系统所有权",
+          "summary": "英伟达首席执行官黄仁勋于 12 月 10 日出席美国众议院情报委员会闭门听证；他在公开可查的书面陈述中说，公司计划向区域云商供应整套 AI 系统并保留所有权，要求披露最终用户、在必要时取得美国出口许可。按这项方案，面向区域云商的新一代 Vera Rubin 系统拟只按新模式提供，这是企业的计划，并非美国颁布新的出口规则。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "黄仁勋 12 月 10 日之书面陈述（由媒体刊载）",
+              "url": "https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf"
+            },
+            {
+              "name": "美国众议院情报委员会：听证安排",
+              "url": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
+            },
+            {
+              "name": "美联社：当天听证报道",
+              "url": "https://apnews.com/article/80e060ae08258803638e588ab1c1a921"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Nvidia_Tesla_A100.png/960px-Nvidia_Tesla_A100.png",
+            "credit": "英伟达 A100 资料图，非 Vera Rubin；Nvidia／维基共享资源；CC BY-SA 4.0（https://commons.wikimedia.org/wiki/File:Nvidia_Tesla_A100.png）。"
+          },
+          "glossary": [
+            {
+              "term": "区域云商",
+              "type": "concept",
+              "explanation": "主要在特定区域向客户提供云端算力的服务商，可能从设备厂取得服务器后再向第三方提供使用权。设备供应商与最终用算力的人之间因此可能隔着一层运营商，新方案要求披露后者。"
+            },
+            {
+              "term": "保留系统所有权",
+              "type": "concept",
+              "explanation": "供应商让运营商使用设备，却不把设备产权转给运营商。黄仁勋表示，这可让英伟达在系统使用期内掌握设备所在位置及使用者信息；它不能替代法定出口许可。"
+            }
+          ]
+        },
+        {
+          "headline": "谷歌推出两款 Gemini 转写模型，分别处理实时和长录音",
+          "summary": "谷歌 12 月 10 日发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1，分别用于边听边转和处理已有录音。谷歌称后者支持最长 8 小时连续录音并可标出词语时间点，适用于长会议、播客和字幕制作。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "谷歌官方发布",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Google_Bay_View_complex.jpg/960px-Google_Bay_View_complex.jpg",
+            "credit": "谷歌 Bay View 园区资料照；Dicklyon／维基共享资源；CC BY-SA 4.0（https://commons.wikimedia.org/wiki/File:Google_Bay_View_complex.jpg）。"
+          },
+          "glossary": [
+            {
+              "term": "流式转写",
+              "type": "concept",
+              "explanation": "录音尚未结束，系统就一边收到声音一边输出字幕或文字，可用于通话和现场字幕。相对地，批量转写从既有的录音文件开始，不必等待人说完每句话才接收下一段。"
+            },
+            {
+              "term": "词级时间戳",
+              "type": "concept",
+              "explanation": "给转写文本中的词语标出它们在录音中出现的时间。制作者可据此把字幕对齐声音，读者也可用它跳回原音核对文字。"
+            }
+          ]
+        },
+        {
+          "headline": "英国 AI 安全研究所发布三份研发安全实践草案",
+          "summary": "英国 AI 安全研究所公开三份前沿 AI 技术实践草案，涉及高风险内部使用的监测、AI 加速自身领域研发的信息披露，以及高风险活动的风险记录。研究所将继续征求开发商、政府和独立专家意见；草案不是新增强制法规。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英国 AI 安全研究所",
+              "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Buildings_in_Whitehall_%288592185905%29.jpg/960px-Buildings_in_Whitehall_%288592185905%29.jpg",
+            "credit": "伦敦白厅街景资料照，非研究所办公地点；Garry Knight／维基共享资源；CC BY 2.0（https://commons.wikimedia.org/wiki/File:Buildings_in_Whitehall_(8592185905).jpg）。"
+          },
+          "glossary": [
+            {
+              "term": "内部部署监测",
+              "type": "concept",
+              "explanation": "模型在实验室或公司内部使用时，也可能执行会给组织带来风险的操作。草案要求开发方能说明：如果出现有害活动，监测能及时发现，人员也能及时干预。"
+            },
+            {
+              "term": "风险记录",
+              "type": "concept",
+              "explanation": "在决定是否开展风险较高的工作前，记录可能的后果、已有防护和仍无法排除的风险。这样后续审核时可以追溯决策依据，而不只是看到一份通过或不通过的结论。"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic 的 Claude Duet 结束预览，取消候补名单",
+          "summary": "Anthropic 12 月 10 日宣布，工作助理 Claude Duet 结束研究预览，向 150 多个国家和地区的 Pro、Max、Ultra 和 Team 订户开放，无须排候补名单，欧洲经济区、英国和瑞士暂未开放。它可根据用户连接的邮件和日历主动准备简报或草稿，发送仍由用户掌控。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Anthropic 产品公告",
+              "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/960px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg",
+            "credit": "Anthropic 旧金山办公室访问资料照，非此次发布；英国科技创新与技术部／维基共享资源；CC BY 2.0（https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg）。"
+          },
+          "glossary": [
+            {
+              "term": "主动式助理",
+              "type": "concept",
+              "explanation": "普通聊天助手往往等用户发来问题再回答，主动式助理可定时检查用户已连接的资料，整理提醒或准备草稿。它能读取什么取决于用户连接了哪些服务及给出的权限。"
+            },
+            {
+              "term": "云端工作环境",
+              "type": "concept",
+              "explanation": "助理的浏览器和计算环境远程运行，不依赖用户本机持续开着。用户离开时仍可继续处理任务，但这与授权它对外发消息是两回事。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "联合国机构预计南苏丹明年青黄不接时约 870 万人面临急性粮食危机",
+          "summary": "联合国粮农组织、儿童基金会和世界粮食计划署 12 月 10 日发布评估，预计南苏丹 2027 年 4 至 7 月将有约 870 万人面临危机级或更严重的急性粮食不安全，占纳入分析人口的 58%。这一规模比对 2026 年同期的预测多约 90 万人，干旱、冲突和援助减少都在加重压力。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "粮农组织、联合国儿童基金会、世界粮食计划署",
+              "url": "https://www.unicef.org/press-releases/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Market_sellers_inside_UN_House_IDP_camp%2C_Juba%2C_South_Sudan_%2812317200115%29.jpg/960px-Market_sellers_inside_UN_House_IDP_camp%2C_Juba%2C_South_Sudan_%2812317200115%29.jpg",
+            "credit": "南苏丹朱巴市场资料照：Oxfam East Africa / Wikimedia Commons，CC BY 2.0"
+          },
+          "glossary": [
+            {
+              "term": "急性粮食不安全分级（IPC）",
+              "type": "term",
+              "explanation": "IPC 把短期粮食压力分为五级，从最低到灾难或饥荒。第三级意味着一些家庭已有食物缺口，或不得不出售生产资料等来维持基本饮食，并不等于全国进入饥荒。"
+            },
+            {
+              "term": "青黄不接期",
+              "type": "term",
+              "explanation": "这是上一季的粮食储备渐少、下一季粮食还没收获的时段。此次 870 万人是对这一时段的估计，不是 12 月 10 日已经逐户确认的人数。"
+            }
+          ]
+        },
+        {
+          "headline": "尼泊尔试行一年级入学衔接，前 90 个教学日加配支持",
+          "summary": "尼泊尔政府与英国、联合国儿童基金会等伙伴于 12 月 10 日启动 SCALE 项目，在马德什和蓝毗尼两省的部分地区先行实施，预计直接惠及约 4 万名儿童。项目把学前课程编成教师可直接使用的游戏活动，并为一年级至少前 90 个教学日配套教学支持。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "联合国儿童基金会尼泊尔办事处",
+              "url": "https://www.unicef.org/nepal/press-releases/nepal-launches-scale-innovative-partnership-improve-early-childhood-education-and"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Nepalese_school.jpg/960px-Nepalese_school.jpg",
+            "credit": "尼泊尔博克拉师生资料照：Dmitry A. Mottl / Wikimedia Commons，CC BY-SA 3.0"
+          },
+          "glossary": [
+            {
+              "term": "入学准备度",
+              "type": "term",
+              "explanation": "它描述孩子能否适应小学阶段的学习和集体生活，不只是会不会认字和数数。这个项目既安排学前活动，也让一年级教师能按儿童的起点提供不同帮助。"
+            },
+            {
+              "term": "教学日",
+              "type": "term",
+              "explanation": "它按实际安排上课的日子计算，不把所有周末和假期都算进去。因此这里的至少 90 个教学日不能直接理解成入学后的三个自然月。"
+            }
+          ]
+        },
+        {
+          "headline": "西藏日喀则电子边境管理区通行证恢复签发",
+          "summary": "国家移民管理局公告，自 12 月 10 日零时起，恢复签发前往西藏自治区日喀则市的电子边境管理区通行证。此次变化是恢复签发，并非取消相关区域的通行证要求。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "国家移民管理局",
+              "url": "https://www.nia.gov.cn/n741440/n741542/c1830815/content.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/TIB-shigatse-tashilhunpo-pano.jpg/960px-TIB-shigatse-tashilhunpo-pano.jpg",
+            "credit": "日喀则扎什伦布寺资料照：Bgabel / Wikimedia Commons，CC BY-SA 3.0"
+          },
+          "glossary": [
+            {
+              "term": "边境管理区通行证",
+              "type": "term",
+              "explanation": "这是用于进入指定边境管理区的证件，不是用于跨越国境的护照或签证。是否需要办理，取决于行程是否进入需查验通行证的指定区域。"
+            },
+            {
+              "term": "恢复签发",
+              "type": "term",
+              "explanation": "恢复的是对该目的地签发电子通行证的业务。公告没有宣布将此前未获签发的申请自动批准，也没有改变准入范围。"
+            }
+          ]
+        },
+        {
+          "headline": "东京将讨论地震损失估算的首次修订方向",
+          "summary": "东京都 12 月 10 日宣布，将于 16 日召开防灾会议地震分会，讨论地震损失估算首次修订的方向草案。此次会议是形成中间整理的一步，不是公布新版损失数字，也不是发布地震预报。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "东京都政府",
+              "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121007"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tokyo_Metropolitan_Government_Shinjuku.jpg/960px-Tokyo_Metropolitan_Government_Shinjuku.jpg",
+            "credit": "东京都厅资料照：Mattias Hill / Wikimedia Commons，CC BY-SA 3.0"
+          },
+          "glossary": [
+            {
+              "term": "地震损失估算",
+              "type": "term",
+              "explanation": "它以假设的地震情景为起点，推估建筑、人员或城市设施可能受到的影响。其用途是准备避难与救援，不能告诉居民地震何时发生。"
+            },
+            {
+              "term": "首次修订方向草案",
+              "type": "term",
+              "explanation": "它是会议拟审议的工作文件，主要确定往哪些方面重新评估。此次公告没有发布修订完成的风险地图或损失统计。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "辛达罗夫第十三局战平古克什，首次夺得国际象棋世界冠军",
+          "summary": "12月10日，乌兹别克斯坦棋手辛达罗夫在瑞士日内瓦一带与印度卫冕冠军古克什战平，以7.5比5.5夺得冠军。现年21岁的辛达罗夫成为国际棋联认定的第19位世界冠军，原定第十四局不再举行。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "国际棋联赛后短片",
+              "url": "https://www.youtube.com/watch?v=Ss6zY0O4pgE"
+            },
+            {
+              "name": "路透社赛果",
+              "url": "https://www.reuters.com/world/chess-uzbekistans-sindarov-beats-gukesh-become-19th-world-champion-2026-12-10/"
+            },
+            {
+              "name": "照片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_(1).jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg",
+            "credit": "辛达罗夫在2026年国际象棋奥林匹克团体赛的资料照，非本场；TheBoburshokh，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "提前夺冠",
+              "type": "term",
+              "explanation": "本届慢棋最多下14局，先拿7.5分者夺冠。辛达罗夫在第十三局取得和棋的半分后已达这一分数，无须再下最后一局。"
+            },
+            {
+              "term": "挑战者资格",
+              "type": "term",
+              "explanation": "辛达罗夫在2026年候选人赛夺冠，从而获得对阵卫冕冠军古克什的资格。候选人赛选出挑战者，本身并不授予世界冠军头衔。"
+            }
+          ]
+        },
+        {
+          "headline": "欧日水星任务确认两艘探测器分离，将各自绕水星运行",
+          "summary": "欧洲航天局与日本宇宙航空研究开发机构12月10日确认，贝皮科伦坡任务的两颗探测器已成功分离，成为首次在水星同时部署两艘轨道探测器的任务。地面先后收到两颗探测器的信号，科学任务计划于2027年4月开始。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "欧洲航天局正式结果",
+              "url": "https://www.esa.int/es/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+            },
+            {
+              "name": "欧洲航天局任务更新",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+            },
+            {
+              "name": "照片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:BepiColombo_stack_ESA380728.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/BepiColombo_stack_ESA380728.jpg/960px-BepiColombo_stack_ESA380728.jpg",
+            "credit": "2017年发射前组合体资料照，不是实际分离画面；ESA–C. Carreau，CC BY-SA 3.0 IGO（https://creativecommons.org/licenses/by-sa/3.0/igo/）。"
+          },
+          "glossary": [
+            {
+              "term": "水星行星轨道器",
+              "type": "term",
+              "explanation": "欧洲航天局研制的MPO将从较低轨道研究水星表面、成分和内部结构。它和日方探测器共用一段飞行旅程，分开后才各自进入任务阶段。"
+            },
+            {
+              "term": "水星磁层轨道器",
+              "type": "term",
+              "explanation": "日本研制的Mio重点研究水星磁场及其与太阳风的相互作用。两台探测器位于不同高度，可把各自观测到的现象放在一起比较。"
+            }
+          ]
+        },
+        {
+          "headline": "2.7亿多年前的头骨，为陆地动物听见空气振动提供早期证据",
+          "summary": "史密森学会12月10日公布，研究人员扫描了一件2.7亿多年前的早期爬行动物近亲Araeoscelis头骨。它的一块耳骨尚大，却已不再完全与头骨连成一体；团队据此判断，这类动物可能已有感知空气声波的早期结构。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "史密森学会研究发布",
+              "url": "https://www.si.edu/newsdesk/releases/smithsonian-scientists-discover-earliest-fossil-evidence-airborne-hearing-among"
+            },
+            {
+              "name": "史密森学会研究解读",
+              "url": "https://www.smithsonianmag.com/smithsonian-institution/a-small-smushed-reptile-skull-from-more-than-270-million-years-ago-could-hold-the-earliest-evidence-of-an-eardrum-among-land-animals-180990013/"
+            },
+            {
+              "name": "照片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Araeoscelis_casei.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Araeoscelis_casei.jpg/960px-Araeoscelis_casei.jpg",
+            "credit": "耶鲁皮博迪博物馆所藏同属动物的骨骼模型，并非本次研究头骨；Skye McDavid，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "空气传声",
+              "type": "term",
+              "explanation": "声音可以通过空气振动传到耳部，也可以沿地面或骨骼传播。化石中可活动的耳骨为感知前一种振动提供线索，却不能直接告诉我们这只动物到底能听到多高或多轻的声音。"
+            },
+            {
+              "term": "显微CT",
+              "type": "term",
+              "explanation": "显微CT从不同角度拍摄X射线图，再重建样品内部的三维结构。它可帮助研究者区分被压扁的头骨、耳部骨骼和周围岩石，不必先拆解化石。"
+            }
+          ]
+        },
+        {
+          "headline": "恒星尚未诞生，天文学家已在冷云核中发现苯甲腈",
+          "summary": "《自然·天文学》12月9日发表研究，团队在正缓慢聚集物质的冷云核L1544中探测到苯甲腈的无线电谱线。这表明至少有些含苯环的分子能在恒星正式形成之前存在，不必等到新生恒星把周围物质加热。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "《自然·天文学》论文",
+              "url": "https://www.nature.com/articles/s41550-026-03023-0"
+            },
+            {
+              "name": "论文全文",
+              "url": "https://www.nature.com/articles/s41550-026-03023-0.pdf"
+            },
+            {
+              "name": "望远镜照片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Green_Bank_Telescope_NRAO.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Green_Bank_Telescope_NRAO.jpg/960px-Green_Bank_Telescope_NRAO.jpg",
+            "credit": "参与观测的格林班克射电望远镜资料照，非L1544天体影像；NRAO/AUI/NSF，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "前恒星云核",
+              "type": "term",
+              "explanation": "分子云中积聚较多气体和尘埃的冷区域，若在引力下进一步收缩，就可能形成恒星。处于这一阶段的云核内部还没有点亮的恒星。"
+            },
+            {
+              "term": "苯甲腈",
+              "type": "term",
+              "explanation": "苯甲腈是苯环连接一个氰基的有机分子。它有可辨认的射电谱线，所以即使没有拍到分子，天文学家也能从不同频率的信号中找到它。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "《American Pie》创作者唐·麦克莱恩去世，享年81岁",
+          "summary": "美国创作歌手唐·麦克莱恩12月10日去世，享年81岁。1971年推出的《American Pie》是他最为人熟悉的作品，他也创作并演唱了写给梵高的《Vincent》。",
+          "sources": [
+            {
+              "name": "美联社报道及相关确认",
+              "url": "https://apnews.com/article/095dd9178ebf867f1994e44b65100dfa"
+            },
+            {
+              "name": "路透社引述艺人账号公告",
+              "url": "https://www.reuters.com/world/us/don-mclean-american-pie-singer-dies-81-2026-12-10/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Don_McLean.jpg/960px-Don_McLean.jpg",
+            "credit": "唐·麦克莱恩演出资料照；Vertigogen／维基共享资源，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "唐·麦克莱恩",
+              "type": "person",
+              "explanation": "美国创作歌手，作品横跨民谣和流行音乐。《American Pie》和《Vincent》都出自1971年的同名专辑。"
+            },
+            {
+              "term": "《American Pie》",
+              "type": "term",
+              "explanation": "这首歌由1959年巴迪·霍利去世引出，对美国流行音乐和社会变迁留下了许多开放的解释。它在美国公告牌单曲榜获得过冠军。"
+            }
+          ],
+          "importance": "notable"
+        },
+        {
+          "headline": "柏林电影节公布13部新片与剧集，披头士题材剧集将全球首映",
+          "summary": "柏林国际电影节12月10日公布2027年官方片单的第二批作品，共13部影片与剧集。安东尼·霍普金斯出演的《The Housekeeper》和讲述披头士汉堡岁月的《Hamburg Days》都将在电影节全球首映。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "柏林国际电影节",
+              "url": "https://www.berlinale.de/en/2027/news-press-releases/279369.html"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:MKr354228_Berlinale_Palast.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/MKr354228_Berlinale_Palast.jpg/960px-MKr354228_Berlinale_Palast.jpg",
+            "credit": "柏林电影宫2024年资料照；Martin Kraft（https://photo.martinkraft.com）／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "org",
+              "term": "Berlinale Special",
+              "explanation": "这是柏林电影节的特别展映系列，涵盖特别晚会、特别展映及剧集。入选这类单元并不代表角逐主竞赛的金熊奖。"
+            },
+            {
+              "type": "term",
+              "term": "《Hamburg Days》",
+              "explanation": "剧集写的是披头士成名前在德国汉堡磨练技艺、形成乐队风格的几年。导演克里斯蒂安·施沃霍夫曾执导《王冠》部分剧集。"
+            }
+          ]
+        },
+        {
+          "headline": "《吉伊卡哇》首部长片入选鹿特丹国际电影节",
+          "summary": "东宝12月10日宣布，7月在日本上映的《吉伊卡哇：人鱼岛的秘密》（暂译）入选2027年第56届鹿特丹国际电影节Limelight展映单元，首次参加海外电影节。电影节会期为1月28日至2月7日。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "东宝电影版官网",
+              "url": "https://chiikawa.toho-movie.jp/news/page/n_261210.html"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Rotterdam_de_doelen.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Rotterdam_de_doelen.jpg/960px-Rotterdam_de_doelen.jpg",
+            "credit": "鹿特丹电影节场馆之一德杜伦资料照，非影片剧照；F. Eveleens／维基共享资源，CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "term",
+              "term": "Limelight单元",
+              "explanation": "鹿特丹国际电影节用这一单元展映各地的受关注作品与获奖片。它不同于主竞赛，入选不等于获奖。"
+            },
+            {
+              "type": "person",
+              "term": "ナガノ（Nagano）",
+              "explanation": "这位日本漫画家创作了原著《ちいかわ》，也为电影写了剧本。长片把漫画里的小动物角色带到一座神秘岛屿。"
+            }
+          ]
+        },
+        {
+          "headline": "NHK将播出台北小巨蛋音乐特别节目，樱坂46确认登场",
+          "summary": "日本女团樱坂46于12月10日确认，组合将亮相NHK综合频道的《MUSIC EXPO 2026 in TAIPEI ARENA》。节目安排在12月11日日本时间22:30播出，即北京时间21:30。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "樱坂46官方网站",
+              "url": "https://sakurazaka46.com/s/s46/news/detail/M02260?ima=0000"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Taipei_Arena_20230529.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Taipei_Arena_20230529.jpg/960px-Taipei_Arena_20230529.jpg",
+            "credit": "台北小巨蛋2023年资料照；Yu tptw／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "org",
+              "term": "樱坂46",
+              "explanation": "日本女子偶像团体樱坂46的前身是榉坂46，2020年以现名展开活动。旧团名资料仍可在官方网站的档案入口查到。"
+            },
+            {
+              "type": "org",
+              "term": "NHK综合频道",
+              "explanation": "这是日本公共广播机构NHK的综合电视频道，播出新闻、电视剧和综艺等。公告所列是日本电视播出时间，不等于其他地区同步开放在线观看。"
+            }
+          ]
+        },
+        {
+          "headline": "黛安娜·克劳尔日本巡演以东京加场收官",
+          "summary": "按主办方日程，加拿大爵士歌手兼钢琴家黛安娜·克劳尔的日本巡演最后一站为12月10日东京Kanadevia Hall加场。巡演从名古屋开始，经大阪后在东京安排了三场演出。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "UDO音乐事务所",
+              "url": "https://www.udo.jp/news/dianakrall26_livereport"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Diana_Krall_at_Apollo_40th_anniversary_843978.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Diana_Krall_at_Apollo_40th_anniversary_843978.jpg/960px-Diana_Krall_at_Apollo_40th_anniversary_843978.jpg",
+            "credit": "黛安娜·克劳尔2009年演出资料照；NASA／Bill Ingalls，维基共享资源，美国公有领域。"
+          },
+          "glossary": [
+            {
+              "type": "person",
+              "term": "黛安娜·克劳尔",
+              "explanation": "她是加拿大爵士歌手兼钢琴家，巡演演出时边弹边唱。她的专辑《The Look of Love》在2026年迎来发行25周年。"
+            },
+            {
+              "type": "term",
+              "term": "爵士钢琴三重奏",
+              "explanation": "这轮巡演由钢琴兼人声、贝斯和鼓组成，贝斯手为塞巴斯蒂安·斯坦伯格，鼓手为马特·张伯伦。与更大的伴奏编制相比，观众更容易听出三件乐器之间的呼应。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "马尔克斯百年诞辰将推出三部日文平装本，首部为《霍乱时期的爱情》",
+          "summary": "日本新潮社12月10日宣布，将从2027年2月27日起连续三个月推出加西亚·马尔克斯作品的日文文库本，首部是木村荣一译《霍乱时期的爱情》。后两部是《苦妓回忆录》和《我们八月见》。",
+          "sources": [
+            {
+              "name": "新潮社出版公告",
+              "url": "https://prtimes.jp/main/html/rd/p/000003477.000047877.html"
+            },
+            {
+              "name": "新潮社马尔克斯书目",
+              "url": "https://www.shinchosha.co.jp/writer/341/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Gabriel_Garcia_Marquez2_%282009%29.jpg/960px-Gabriel_Garcia_Marquez2_%282009%29.jpg",
+            "credit": "马尔克斯2009年在瓜达拉哈拉，原图衍生裁切版；瓜达拉哈拉国际电影节／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "加夫列尔·加西亚·马尔克斯",
+              "type": "person",
+              "explanation": "这位哥伦比亚作家于1982年获得诺贝尔文学奖。2027年3月6日是他诞辰一百周年。"
+            },
+            {
+              "term": "文库本",
+              "type": "term",
+              "explanation": "日本出版业的文库本通常是便携的小开本平装书。新潮社此前已将《百年孤独》收入文库，这次的首部是另一部长篇。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "波兰作家罗瑞茨基获莱比锡欧洲理解图书奖",
+          "summary": "莱比锡书展12月9日宣布，将2027年欧洲理解图书奖授予托马什·罗瑞茨基，获奖作是散文集《火的考验：欧洲地图的错觉》（暂译）。评委提到他在书中追索欧洲的啤酒、葡萄酒与伏特加地带，并穿插家族记忆，颁奖拟于明年3月17日举行。",
+          "sources": [
+            {
+              "name": "莱比锡书展奖项公告",
+              "url": "https://www.leipziger-buchmesse.de/de/pressemitteilungen/tomasz-roycki-erhaelt-leipziger-buchpreis-zur-europaeischen-verstaendigung-2027"
+            },
+            {
+              "name": "香港中文大学出版社作者诗集",
+              "url": "https://cup.cuhk.edu.hk/index.php?product_id=2770&route=product%2Fproduct"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/RK2309_6II7525_Tomasz_R%C3%B3%C5%BCycki.jpg/960px-RK2309_6II7525_Tomasz_R%C3%B3%C5%BCycki.jpg",
+            "credit": "罗瑞茨基2023年在弗罗茨瓦夫参加作家活动，非颁奖现场；Rafał Komorowski／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "莱比锡欧洲理解图书奖",
+              "type": "award",
+              "explanation": "这个奖自1994年起颁发，奖金为两万欧元。它不是同一书展期间另设的莱比锡书展奖。"
+            },
+            {
+              "term": "托马什·罗瑞茨基",
+              "type": "person",
+              "explanation": "他是波兰诗人、小说家和散文作家，出生于奥波莱。香港中文大学出版社出版过他的中英双语诗选《被遗忘的地图》。"
+            }
+          ],
+          "importance": "notable"
+        },
+        {
+          "headline": "茅银辉的《乡野医生》译本再获第二届易丽君翻译奖",
+          "summary": "广东外语外贸大学12月9日通报，茅银辉凭波兰小说《乡野医生》的中译本获第二届易丽君翻译奖，颁奖已在12月7日举行。这是评审奖，和此前中国高校学生把同一译本选为最受欢迎作品是两项不同结果。",
+          "sources": [
+            {
+              "name": "广东外语外贸大学获奖通报",
+              "url": "https://www.gdufs.edu.cn/info/1106/271086.htm"
+            },
+            {
+              "name": "波兰图书协会学生票选公告",
+              "url": "https://www.instytutksiazki.pl/aktualnosci/nagroda-yi-lijun-glos-chinskich-studentow-dla-mao-yinhui/"
+            },
+            {
+              "name": "广东外语外贸大学译者访谈",
+              "url": "https://news.gdufs.edu.cn/info/1002/97378.htm"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Tadeusz_Do%C5%82%C4%99ga-Mostowicz_%28-1938%29.jpg/960px-Tadeusz_Do%C5%82%C4%99ga-Mostowicz_%28-1938%29.jpg",
+            "credit": "《乡野医生》原作者塔德乌什·多文加-莫斯托维奇资料照，非颁奖现场；摄影者不详／维基共享资源，公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "易丽君翻译奖",
+              "type": "award",
+              "explanation": "奖项以波兰文学翻译家易丽君命名，表彰波兰文学的中文译介。学生推选活动另设，不能用学生票数解释评审授奖。"
+            },
+            {
+              "term": "茅银辉",
+              "type": "person",
+              "explanation": "她在广东外语外贸大学从事波兰语教学和文学翻译，曾师从易丽君。两人曾合作翻译波兰作家姆罗热克的《大象》。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "柚木麻子《黄油》英国版累计突破一百万册",
+          "summary": "河出书房新社12月9日公布，柚木麻子小说《黄油》的英国版累计突破一百万册，已超过日语原版的累计数量。英国版数据也包括海外流通，不能把这项数字当成英国境内零售销量。",
+          "sources": [
+            {
+              "name": "河出书房新社发布数据",
+              "url": "https://prtimes.jp/main/html/rd/p/000001409.000012754.html/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Asako_Yuzuki_EIBF_2025_04.jpg/960px-Asako_Yuzuki_EIBF_2025_04.jpg",
+            "credit": "柚木麻子资料照，非此次公告现场；Lloyd Tudor／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "柚木麻子",
+              "type": "person",
+              "explanation": "日本小说家，《黄油》日文原版于2017年出版。这部作品以记者与一名在押女性展开的接触为故事主线。"
+            },
+            {
+              "term": "英国版",
+              "type": "term",
+              "explanation": "这里是按出版版本而非购买地点统计。由英国出版商供应到其他国家或地区的同版本图书，也可能计入该版本的累计数量。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "科威特小说《书籍审查官的图书馆》出版日译本",
+          "summary": "东京创元社12月10日刊行科威特作家布赛娜·伊萨的小说《书籍审查官的图书馆》（暂译）日译本，由佐田千织翻译。主人公是新上任的审查员，他开始亲自阅读可能被自己禁掉的书。",
+          "sources": [
+            {
+              "name": "东京创元社新书目录",
+              "url": "https://www.tsogen.co.jp/np/monthly/202612"
+            },
+            {
+              "name": "东京创元社解读",
+              "url": "https://note.com/tokyosogensha/n/ndb589d4a718e?magazine_key=me65d010d4aec"
+            },
+            {
+              "name": "东京创元社该版详情",
+              "url": "https://www.tsogen.co.jp/np/isbn/9784488016982"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kuwait_Towers_%284730605035%29.jpg/960px-Kuwait_Towers_%284730605035%29.jpg",
+            "credit": "科威特城地标资料照，非小说场景；Courtney Collison／维基共享资源，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "布赛娜·伊萨",
+              "type": "person",
+              "explanation": "她是来自科威特的阿拉伯语小说家。这部小说的英译本曾进入2024年美国国家图书奖翻译文学类决选。"
+            },
+            {
+              "term": "东京创元社",
+              "type": "org",
+              "explanation": "这家日本出版社出版推理、幻想与其他文学作品。这次出版的版本是日语译本，并非之前入围美国国家图书奖的英译本。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "导演王正方为回忆录《咆哮在风起的时代》亲笔题名",
+          "summary": "联经出版12月10日发布导演王正方的回忆录访谈。谈到封面时，他说整齐的楷书不符合自己笔下那一代年轻人当时的状态，最终由他亲手写下书名。",
+          "sources": [
+            {
+              "name": "联经出版访谈",
+              "url": "https://reading.udn.com/read/amp/story/11762/9902825"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/SPOT-Taipei_view1_2019.jpg/960px-SPOT-Taipei_view1_2019.jpg",
+            "credit": "台北光点电影院资料图，非访谈现场；Wpcpey／维基共享资源，CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "王正方",
+              "type": "person",
+              "explanation": "王正方以电影导演和演员身份为人所知。这本书回望他早年赴美求学和参与社会运动的经历。"
+            },
+            {
+              "term": "封面题字",
+              "type": "term",
+              "explanation": "这里指封面上手写的书名，并不是给某一册读者的签名。出版社的访谈记录了作者为什么改用自己的字迹。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "《奥拉岛谋杀案》推出日文平装本，剧作家按五幕讲述案情",
+          "summary": "东京创元社12月10日刊行阿历克斯·迈克利迪斯长篇《奥拉岛谋杀案》的日文平装译本，由池田真纪子翻译。小说写七人来到希腊小岛后遇到一起命案，由剧作家按五幕讲述。",
+          "sources": [
+            {
+              "name": "东京创元社出版公告",
+              "url": "https://prtimes.jp/main/html/rd/p/000000296.000009527.html/"
+            },
+            {
+              "name": "东京创元社当月书目",
+              "url": "https://www.tsogen.co.jp/np/monthly/202612"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Hydra_island%2C_Greece.jpg/960px-Hydra_island%2C_Greece.jpg",
+            "credit": "希腊伊兹拉岛港口资料图，非小说中的岛屿；Νικόλαος Κυριακάκης／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "阿历克斯·迈克利迪斯",
+              "type": "person",
+              "explanation": "他也写了心理悬疑小说《沉默的病人》。这次发行的是他另一部长篇的日译本，不是新创作的原著。"
+            },
+            {
+              "term": "五幕结构",
+              "type": "concept",
+              "explanation": "把故事分为五个段落，以不同层次推进冲突，是戏剧叙事的一种安排。小说借剧作家叙述者的身份，把这种安排带进案件讲述。"
+            }
+          ],
+          "importance": "routine"
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "2026年5月，法国演员阿黛尔·艾克萨勒霍布洛斯出席戛纳电影节《Garance》拍照会。",
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:Ad%C3%A8le_Exarchopoulos_at_the_2026_Cannes_Film_Festival.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ad%C3%A8le_Exarchopoulos_at_the_2026_Cannes_Film_Festival.jpg/960px-Ad%C3%A8le_Exarchopoulos_at_the_2026_Cannes_Film_Festival.jpg",
+            "credit": "2026年戛纳资料照；Gabriel Hutchinson／WikiPortraits／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "2026年5月，日本演员冈本多绪在戛纳电影节公开活动中留影。",
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:Okamoto_Tao_at_2026_Cannes_Film_Festival_02.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Okamoto_Tao_at_2026_Cannes_Film_Festival_02.jpg/960px-Okamoto_Tao_at_2026_Cannes_Film_Festival_02.jpg",
+            "credit": "2026年戛纳资料照；John Sears／WikiPortraits／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "2026年7月，一只北极海鹦出现在爱尔兰大萨尔蒂岛。",
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:Atlantic_Puffin%2C_Jul_2026%2C_Great_Saltee_Island%2C_Ireland.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Atlantic_Puffin%2C_Jul_2026%2C_Great_Saltee_Island%2C_Ireland.jpg/960px-Atlantic_Puffin%2C_Jul_2026%2C_Great_Saltee_Island%2C_Ireland.jpg",
+            "credit": "大萨尔蒂岛北极海鹦；YuchengGao／维基共享资源，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "2026年10月，在广岛市安佐动物公园拍到的一只欧亚水獭。",
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:Lutra_lutra_chinensis_in_asa_zoo.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lutra_lutra_chinensis_in_asa_zoo.jpg/960px-Lutra_lutra_chinensis_in_asa_zoo.jpg",
+            "credit": "安佐动物公园欧亚水獭；Misei sen／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "马来西亚槟城·乔治市",
+        "paragraphs": [
+          "乔治市老城的日子，可以从一顿早餐读起。槟榔路拐进 Chowrasta 街就是当地的早市，马来语里叫 Pasar Chowrasta。这里不是只供游人转一圈的古迹。早市的有盖部分卖鲜货，街边商铺也连成一片；槟城旅游资料把它和附近的甘榜街市场分别标在地图上，两处都还在卖本地食材。今天，老城的商业日常依然沿着这些短街展开。",
+          "走进市场，生鲜之外还有成排的腌渍水果。酸甜果脯是这座市场出名的货品，有人买来当零嘴，也有人顺手带回家；它们和需要当天处理的菜、鱼摆在同一个买卖圈里。老市场的建筑改建过不止一次，买菜的动线却没有只留在楼内，出了门仍能沿街看见小铺接着做生意。",
+          "吃早餐则可以走进街边的 kopitiam，也就是本地咖啡店。乔治市的传统行业记录提到，一些店有大理石面桌和弯木椅，早餐会配烤面包、咖椰酱与半熟蛋；靠近槟榔路一带，也能在同一份记录里找到在上世纪已经开业的老咖啡店。咖椰用来抹面包，不是咖啡的调味料。这里的老城不止是保存着店屋的外墙，也保存了把早餐摆在街坊眼前的做法。"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Chowrasta_Market_in_George_Town%2C_Penang_-_November_2024.jpg/960px-Chowrasta_Market_in_George_Town%2C_Penang_-_November_2024.jpg",
+            "credit": "2024年乔治市 Chowrasta 市场外观；HundenvonPenang／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          }
+        ]
+      }
+    }
+  ]
+}
