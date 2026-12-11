@@ -1,0 +1,1231 @@
+{
+  "date": "2026-12-12",
+  "title": "2026年12月12日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "东南亚的渔火，照亮了太空中的一张夜景",
+        "interpretation": "2026年11月28日，国际空间站飞过地球上空，宇航员卢克·德莱尼用长曝光拍下东南亚的夜色。NASA 于12月9日发布这幅照片，并在图注中说明，画面中的灯光来自城市和海上的渔船。拍摄日不是照片的发布日期。\n\n白天看地形，可以先认海岸线；夜里，灯光反而成了重要线索。岸上的道路和居民区可以把亮点连起来，海面上也会出现人工灯光。渔船为吸引渔获而点灯，NASA 的另一组空间站摄影记录解释过泰国近海渔船聚集时怎样形成成片绿光；这幅照片没有逐艘标注，不能仅凭颜色辨认每艘船。\n\n长曝光把较暗的光积累到一张照片里，让平常短时间内不容易看清的亮点显出来。它既能记录城市夜间的形状，也提醒我们海面并不总是照片里那片漆黑的背景。对照不同日期、角度和条件的夜景，才能判断灯光的分布是否发生了变化。",
+        "image": {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg?w=1024",
+          "credit": "NASA／Luke Delaney，国际空间站拍摄；NASA 发布的缩小图。"
+        },
+        "sources": [
+          {
+            "name": "NASA：拍摄与发布说明",
+            "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/"
+          },
+          {
+            "name": "NASA：宇航员 Don Pettit 对渔船夜间灯光的摄影记录",
+            "url": "https://science.nasa.gov/svs/astronaut-don-pettits-photos-from-space/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "俄乌领导人表态支持节日短暂停火安排",
+          "summary": "12月11日，美方称俄方同意在跨年和东正教圣诞期间分别短暂停火，克里姆林宫确认俄方提出了节日停火安排，乌克兰总统泽连斯基也表示支持。停火尚未开始，双方是否就具体适用范围和执行办法达成一致仍待确认。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/78b77d819e3b19773f01337bd4335d73"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Independence_Square_in_Kyiv.png",
+            "credit": "基辅独立广场资料照；Malformationn / Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "临时停火",
+              "type": "term",
+              "explanation": "冲突方在约定范围和时间内中止交战，不代表已经结束战争。此次安排只覆盖两个短暂窗口，并非长期和平协议。"
+            },
+            {
+              "term": "东正教圣诞节",
+              "type": "term",
+              "explanation": "部分东正教会仍按儒略历纪念圣诞节，对应公历1月7日。俄方所提第二段停火窗口覆盖这一节日。"
+            }
+          ]
+        },
+        {
+          "headline": "美国众议院通过决议，要求停止参与对伊朗的敌对行动",
+          "summary": "美国众议院12月10日以213票赞成、208票反对通过一项共同决议，要求在未获国会授权时结束美军对伊朗的敌对行动。表决时有4名共和党议员投赞成票；这只是众议院表决，不等于参议院已同意或美军已停止行动。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美国众议院书记官：表决结果",
+              "url": "https://clerk.house.gov/Votes/2026354"
+            },
+            {
+              "name": "美国国会记录：12月10日纪要",
+              "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/pdf/CREC-2026-12-10-dailydigest.pdf#page=3"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/960px-United_States_Capitol_-_west_front.jpg",
+            "credit": "美国国会大厦西立面资料照，非表决现场；美国国会大厦建筑师办公室；维基共享资源，公共领域。"
+          },
+          "glossary": [
+            {
+              "term": "共同决议",
+              "explanation": "这项措施按共同决议提出，需要参众两院分别审议。只有众议院投票通过，不能视为两院已作出决定。",
+              "type": "term"
+            },
+            {
+              "term": "战争权力决议",
+              "explanation": "美国国会1973年通过的这部法律规定了总统动用武装力量与国会授权之间的程序。这次众议院表决援引了其中第5(c)条。",
+              "type": "term"
+            }
+          ]
+        },
+        {
+          "headline": "气旋卡尼穿越马尔代夫，随后减弱",
+          "summary": "印度气象局确认，强气旋风暴卡尼12月11日从马尔代夫中部卡杜附近穿越群岛，进入西侧洋面后减弱为气旋风暴。马尔代夫政府此前已宣布全国进入灾害状态，警告暴雨、高浪和风暴潮风险。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "印度气象局",
+              "url": "https://internal.imd.gov.in/press_release/20261211_pr_5572.pdf"
+            },
+            {
+              "name": "马尔代夫总统府",
+              "url": "https://presidency.gov.mv/Press/Article/37854"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Maldives_tropical_island_%28Unsplash%29.jpg/960px-Maldives_tropical_island_%28Unsplash%29.jpg",
+            "credit": "马尔代夫库达胡瓦杜岛资料照，非气旋现场；Ishan @seefromthesky / Wikimedia Commons，CC0 1.0"
+          },
+          "glossary": [
+            {
+              "term": "强气旋风暴",
+              "type": "term",
+              "explanation": "印度气象局按最大持续风速为北印度洋热带气旋分级，「强气旋风暴」高于「气旋风暴」。卡尼穿过马尔代夫群岛后降了一级，但降级不等于海况立即恢复。"
+            },
+            {
+              "term": "风暴潮",
+              "type": "term",
+              "explanation": "气旋强风和低气压会把沿岸海水推高，使实际水位超过当时的正常潮位。对马尔代夫这类低海拔岛屿，即使没有极端降雨也可能海水倒灌。"
+            }
+          ]
+        },
+        {
+          "headline": "南非呼吁G20成员质疑美国将其排除在峰会之外",
+          "summary": "南非外长拉莫拉12月11日呼吁将赴美国佛罗里达州出席峰会的G20成员，就美国不邀南非参会一事向主办方提出质疑。南非仍是G20成员；这次争议关乎峰会参会资格，并非该国退出G20。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/south-africa-us-g20-florida-1e85ef3f087556f665283860eb938e9e"
+            },
+            {
+              "name": "南非国际关系与合作部（记者会公告）",
+              "url": "https://dirco.gov.za/minister-lamola-to-brief-the-media-on-international-developments-2/"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ronald_Lamola_%282024%29_%28cropped%29.jpg",
+            "credit": "拉莫拉在开普敦资料照（2024年，裁剪版）；Russell Watkins / FCDO / Wikimedia Commons，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）"
+          },
+          "glossary": [
+            {
+              "term": "二十国集团（G20）",
+              "type": "term",
+              "explanation": "这是主要经济体讨论全球经济和发展政策的合作论坛，南非是创始成员。非洲联盟也以地区组织身份加入，与南非的国家席位并不相同。"
+            },
+            {
+              "term": "G20轮值主席国",
+              "type": "term",
+              "explanation": "主席国负责安排当年的会议议程和峰会。2025年由南非担任，2026年轮到美国；主办方不发参会邀请不等于取消会籍。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "美股周五小幅反弹，标普500全周仍跌3.2%",
+          "importance": "notable",
+          "summary": "12月11日，标普500收涨0.3%、纳斯达克综合指数涨1.1%，道琼斯指数跌0.3%。周五反弹未能收复本周跌幅，标普500全周下跌3.2%，纳斯达克综合指数下跌2.5%。",
+          "sources": [
+            {
+              "name": "美联社（12月11日收盘与周度统计）",
+              "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+            },
+            {
+              "name": "上海证券交易所（12月7日至11日市场运行）",
+              "url": "https://www.sse.com.cn/aboutus/mediacenter/conference/c/10840556/files/ec1a2394d70745ccb69961d6e5d2b836.pdf"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:NASDAQ_studio.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/NASDAQ_studio.jpg",
+            "credit": "资料图：纽约时代广场纳斯达克演播室，Luis Villa del Campo 摄，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "单日涨跌和周涨跌",
+              "type": "concept",
+              "explanation": "单日收益比较相邻交易日的结束价格，周度收益则比较本周和上周最后一个交易日的收盘。前几日跌幅较大时，周五上涨也可能改变不了全周下跌。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "同为12月7日至11日交易周，上交所报告上证综指上涨0.29%，而标普500下跌3.2%。两者都是用当地收盘价计算的周度价格变动，但行业构成和交易时区不同，不是同一时点、同一篮子的比较。"
+            }
+          ]
+        },
+        {
+          "headline": "英国10月经济环比持平，服务业下降抵消生产与建筑增长",
+          "importance": "routine",
+          "summary": "英国国家统计局12月11日公布，10月实际GDP环比持平，9月为增长0.2%。10月生产与建筑分别增长0.3%和0.7%，服务业却下降0.1%；截至10月的三个月较此前三个月仍增长0.6%。",
+          "sources": [
+            {
+              "name": "英国国家统计局（10月GDP）",
+              "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
+            },
+            {
+              "name": "国家统计局（中国10月服务业生产）",
+              "url": "https://www.stats.gov.cn/sj/sjjd/202611/t20261116_1965869.html"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:City_of_London_skyline.Reza_01.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/City_of_London_skyline.Reza_01.jpg",
+            "credit": "资料图：伦敦金融城天际线，M R Karim Reza 摄，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "月度实际GDP",
+              "type": "term",
+              "explanation": "实际GDP剔除了价格涨跌，英国另作季节调整以便把相邻月份相比。三个月变化率看较长一段时间，所以可能在单月持平时仍显示增长。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国国家统计局并未公布与英国同口径的10月月度GDP环比。中国10月服务业生产指数同比增长4.6%，只宜作为同月的部门背景，不可与英国服务业环比下降0.1%直接比较。"
+            }
+          ]
+        },
+        {
+          "headline": "德国11月通胀终值降至2.6%，能源同比仍涨9.6%",
+          "importance": "routine",
+          "summary": "德国联邦统计局12月10日确认，11月德国CPI同比上涨2.6%，低于10月的2.8%，环比下跌0.5%。能源价格同比上涨9.6%，涨幅低于10月的12.7%，但仍是主要推高因素。",
+          "sources": [
+            {
+              "name": "德国联邦统计局（11月CPI终值）",
+              "url": "https://www.destatis.de/EN/Press/2026/12/PE26_429_611.html"
+            },
+            {
+              "name": "国家统计局（中国11月CPI）",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:Skyline_Berlin.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Skyline_Berlin.jpg/960px-Skyline_Berlin.jpg",
+            "credit": "资料图：柏林天际线，Axel Kuhlmann（abbilder）摄，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/），按比例缩小。"
+          },
+          "glossary": [
+            {
+              "term": "同比通胀回落",
+              "type": "concept",
+              "explanation": "同比仍为正表示整体价格高于上年同月，回落只表示上涨速度较上一个读数减慢。德国11月环比下跌，回答的是与10月相比的另一件事。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "同为11月本国CPI同比，德国为2.6%，中国为0.6%；与上月相比，则分别下降0.5%和0.2%。两国使用不同消费篮子与能源权重，只比较同期方向和总指数增幅。"
+            }
+          ]
+        },
+        {
+          "headline": "新西兰11月制造业PMI降至54.1，仍处扩张区间",
+          "importance": "routine",
+          "summary": "新西兰商业组织BusinessNZ与新西兰银行12月11日公布，11月制造业表现指数为54.1，低于10月的54.7，但仍高于50。调查覆盖的各制造业分行业指数均处于扩张区间。",
+          "sources": [
+            {
+              "name": "BNZ与BusinessNZ（11月制造业调查）",
+              "url": "https://businessnz.org.nz/wp-content/uploads/public/2026/November/BNZ-BusinessNZ-PMI-November-2026.pdf"
+            },
+            {
+              "name": "国家统计局（中国11月制造业PMI）",
+              "url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:Glenbrook_steel_mill_2026_PA02.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Glenbrook_steel_mill_2026_PA02.jpg/960px-Glenbrook_steel_mill_2026_PA02.jpg",
+            "credit": "资料图：新西兰格伦布鲁克钢厂，Paora 摄，CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/），按比例缩小。"
+          },
+          "glossary": [
+            {
+              "term": "制造业扩散指数",
+              "type": "term",
+              "explanation": "该指数用企业报告情况改善、不变或恶化的比例来概括变化方向，50是扩张和收缩的分界。54.1不是制造业产量增加4.1%。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "同为11月制造业调查，中国官方PMI由49.3升至49.4，仍低于50；新西兰由54.7降到54.1，仍高于50。两套调查的样本和权重不完全相同，可以比较各自方向，不能将4.7点差值看作实际产出增长率之差。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "OpenAI 发布 GPT‑6.3 Astra，开始推出音视频理解功能",
+          "summary": "OpenAI 12 月 11 日发布 GPT‑6.3 Astra，开始在 ChatGPT 和 Codex 推出直接理解音频和视频的能力，也通过 API 提供。公司称，新模型的 API 单价维持上一版水平。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "OpenAI 产品公告",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+            },
+            {
+              "name": "OpenAI 系统卡",
+              "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/960px-1515_Third_Street.jpg",
+            "credit": "OpenAI 当时位于旧金山的总部旧址资料照；Coolcaesar／维基共享资源；CC BY 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "音视频理解",
+              "type": "concept",
+              "explanation": "模型直接处理录音里的声音及视频中的动作，不只读取自动转写或几张截图。它因此可以回答声音与画面怎样对应，但仍可能误判。"
+            },
+            {
+              "term": "API",
+              "type": "concept",
+              "explanation": "应用程序接口让开发者把模型接入自己的软件，不需要终端用户在 ChatGPT 网页里操作。OpenAI 对 API 的计费按模型处理的输入、缓存输入和输出分别计算。"
+            }
+          ]
+        },
+        {
+          "headline": "Nscale缩减美国算力项目现场施工，称融资落实后复工",
+          "summary": "Nscale在12月9日表示，西弗吉尼亚州 Monarch 计算园区将分阶段缩减现场施工，直到落实项目融资；12月10日又声明不会出售该地块。公司预计2027年第一季度完成融资，这不是已确定的复工日期。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "WSAZ刊载Nscale施工声明",
+              "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+            },
+            {
+              "name": "WCHS刊载Nscale关于不出售地块的声明",
+              "url": "https://wchsnetwork.com/2026/12/10/nscales-construction-pause-has-impact-from-mason-county-to-wall-street/"
+            },
+            {
+              "name": "Nscale项目官网",
+              "url": "https://www.nscale.com/ai-infrastructure/monarch"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_%2822370909788%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/960px-Datacenter_Server_Racks_%2822370909788%29.jpg",
+            "credit": "数据中心服务器机架资料照，非 Monarch 工地；Carl Lender；维基共享资源，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "Monarch 计算园区",
+              "explanation": "这是Nscale在美国西弗吉尼亚州梅森县开发的算力项目。公司说现场作业按阶段缩减，并不是在公告当天完全停工。",
+              "type": "term"
+            },
+            {
+              "term": "项目融资",
+              "explanation": "这是为建设具体设施筹措资金，能否落实影响施工能否按计划推进。企业对融资完成季度的预期不等于资金已经到位。",
+              "type": "term"
+            }
+          ]
+        },
+        {
+          "headline": "宇树公开 G1 人形机器人全身遥操作项目",
+          "summary": "中国宇树机器人 12 月 10 日在官方代码库公开 UnifoLM Decoupled WBT，为 29 自由度的 G1 人形机器人提供全身遥操作方案。项目将下半身与腰部的平衡、行走控制和双臂外部控制分开，也提供仿真支持。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "宇树机器人官方代码库",
+              "url": "https://github.com/unitreerobotics/unifolm-decoupled-wbt"
+            },
+            {
+              "name": "宇树官方项目列表及更新日期",
+              "url": "https://github.com/orgs/unitreerobotics/repositories"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Unitree_G1.jpg/960px-Unitree_G1.jpg",
+            "credit": "2024 年展会的宇树 G1 资料照，非本次演示；Sayanesy／维基共享资源；CC0 1.0。"
+          },
+          "glossary": [
+            {
+              "term": "全身遥操作",
+              "type": "concept",
+              "explanation": "操作者通过外部设备控制机器人的动作，而不必站在机器人旁边直接操纵关节。该方案把走路和平衡与双臂操作分开，让操作者不必逐个控制下肢关节。"
+            },
+            {
+              "term": "自由度",
+              "type": "concept",
+              "explanation": "自由度指系统可独立改变的运动方向或转动方式，不等于动作数量。多个自由度配合，机器人才能在保持平衡的同时改变手臂或躯干姿态。"
+            }
+          ]
+        },
+        {
+          "headline": "英飞凌联手印度 CUMI，拟在印度建设碳化硅衬底晶圆厂",
+          "summary": "英飞凌和印度材料企业 CUMI 12 月 10 日宣布合作，拟投资约 1.41 亿美元，由 CUMI 建设、持有并运营印度的碳化硅衬底晶圆厂，英飞凌提供技术并将成为主要客户之一。项目正在申报印度政府的半导体计划资金，并非已投产。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英飞凌官方公告",
+              "url": "https://www.infineon.com/press-release/2026/infpr202612-040"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Campeon_Headquarters_of_Infineon_Technologies_AG.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Campeon_Headquarters_of_Infineon_Technologies_AG.jpg/960px-Campeon_Headquarters_of_Infineon_Technologies_AG.jpg",
+            "credit": "英飞凌德国总部资料照，非拟建工厂；Mucber／维基共享资源；CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "碳化硅衬底",
+              "type": "concept",
+              "explanation": "衬底是制造半导体器件时使用的基础晶圆，不等于成品芯片。碳化硅适用于一些需要承受较高电压或温度的功率器件。"
+            },
+            {
+              "term": "功率半导体",
+              "type": "concept",
+              "explanation": "这类器件负责开关、调节或转换电能，而不是像处理器那样运行程序。电动车的电驱系统和数据中心的电源设备都可用到功率器件。"
+            }
+          ]
+        },
+        {
+          "headline": "苹果 HomeView 更新，加入第三方语音对话应用支持",
+          "summary": "苹果 12 月 10 日发布 HomeView 27.3，连接运行 iOS 27.3 或更新版本的 iPhone 后，受支持的第三方语音对话应用可自动出现在 HomeView 上。更新还加入按家庭共享儿童账户年龄自动调整的 Siri AI 内容限制。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Apple 开发者发布记录",
+              "url": "https://developer.apple.com/news/releases/release-20261210a/"
+            },
+            {
+              "name": "Apple 支持：更新说明",
+              "url": "https://support.apple.com/en-kw/127196"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Apple_Park_aerial_view%2C_June_2024.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Apple_Park_aerial_view%2C_June_2024.jpg/960px-Apple_Park_aerial_view%2C_June_2024.jpg",
+            "credit": "苹果园区资料照，非 HomeView 产品图；Nils Huenerfuerst／维基共享资源；CC0 1.0。"
+          },
+          "glossary": [
+            {
+              "term": "HomeView",
+              "type": "concept",
+              "explanation": "这是苹果带屏幕的家用设备，可用于家庭配件控制、通话和看视频。新版本让受支持的语音对话应用也可从屏幕访问。"
+            },
+            {
+              "term": "家庭共享",
+              "type": "concept",
+              "explanation": "这是苹果把多个家庭成员账户组织在一起的机制，每个人仍保留自己的账户。此次更新利用儿童账户的年龄设置相应的 Siri AI 内容限制，家长仍可通过屏幕使用时间或家庭 App 调整。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "世卫组织：高收入国家人均公共卫生支出超过低收入国家 300 倍",
+          "summary": "世卫组织 12 月 11 日发布报告：2024 年高收入国家政府人均卫生支出约 2,814 美元，低收入国家约 9 美元。低收入国家家庭自付费用接近全部医疗开支的一半，较富裕国家约为五分之一。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "世界卫生组织",
+              "url": "https://www.who.int/news/item/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/WHO_Headquarter_in_Geneva.jpg/960px-WHO_Headquarter_in_Geneva.jpg",
+            "credit": "世卫组织日内瓦总部资料照：TMorata / Wikimedia Commons，CC BY 4.0"
+          },
+          "glossary": [
+            {
+              "term": "政府人均卫生支出",
+              "type": "term",
+              "explanation": "把政府用于卫生服务、公共卫生等的开支按人口折算，便于比较不同规模的国家。它不等于卫生总支出，也不是每个居民领到的医疗补贴。"
+            },
+            {
+              "term": "家庭自付费用",
+              "type": "term",
+              "explanation": "是居民看病、买药时自行负担、未由医保或公共资金支付的费用。自付占比高并不表示家庭支付了更多美元，却可能意味着一次就医更考验家庭预算。"
+            }
+          ]
+        },
+        {
+          "headline": "英格兰青年服务站增至 180 个，索尔福德新站由足球俱乐部慈善机构运营",
+          "summary": "英国政府 12 月 11 日宣布，索尔福德新站开设后，英格兰已有 180 个青年服务站，达到 360 个规划目标的一半。新站由当地足球俱乐部慈善机构承办，汇集就业、住房及心理支持。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英国就业和养老金部",
+              "url": "https://www.gov.uk/government/news/national-rollout-of-youth-hubs-to-help-young-people-into-work-reaches-halfway-point-with-new-opening-in-salford"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Salford_Quays%2C_Media_City%2C_Lowry_Theatre%2C_Imperial_War_Museum_and_Hovis_Factory.jpg/960px-Salford_Quays%2C_Media_City%2C_Lowry_Theatre%2C_Imperial_War_Museum_and_Hovis_Factory.jpg",
+            "credit": "索尔福德码头资料照：Gidzy / Wikimedia Commons，CC BY 2.0"
+          },
+          "glossary": [
+            {
+              "term": "青年服务站（Youth Hub）",
+              "type": "term",
+              "explanation": "英国在图书馆、足球俱乐部等青年常去的地方设置这类站点。服务可包括修改简历、面试练习，以及遇到住房或心理健康问题时对接相应机构。"
+            },
+            {
+              "term": "未就业、未受教育或培训（NEET）",
+              "type": "term",
+              "explanation": "这一统计概念指同时没有工作、没有在校学习也没有参加培训的人。它包括部分没有主动找工作的人，因此和青年失业人数不是同一个口径。"
+            }
+          ]
+        },
+        {
+          "headline": "东京六名小学生用《我的世界》造出未来城市，获东京湾特别奖",
+          "summary": "东京都 12 月 11 日公布东京湾 eSG 奖：六名小学生组队，用教育版《我的世界》制作了《守护大家的未来智慧城市》（暂译）。作品把技术便利与自然环境放在一起考虑，强调儿童和老人都能安心生活。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "东京都政府",
+              "url": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/12/2026121108"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Tokyo_Bay_and_Rainbow_Bridge_from_Odaiba.jpg/960px-Tokyo_Bay_and_Rainbow_Bridge_from_Odaiba.jpg",
+            "credit": "台场望东京湾和彩虹桥资料照，非参赛画面：Stéfan Le Dû / Wikimedia Commons，CC BY-SA 2.0"
+          },
+          "glossary": [
+            {
+              "term": "东京湾 eSG 奖",
+              "type": "term",
+              "explanation": "这是东京都从游戏作品大赛东京赛区选出的特别奖，用来听取儿童对未来城市的设想。它独立于全国赛晋级，获奖也不意味着模型已经成为实际施工方案。"
+            },
+            {
+              "term": "教育版《我的世界》",
+              "type": "term",
+              "explanation": "它是面向教学使用的游戏版本，可让学生在方块世界里协作建模、展示方案。比赛评的是虚拟作品所呈现的想法，不是现实工程的造价或施工进度。"
+            }
+          ]
+        },
+        {
+          "headline": "长三角部分加开列车 12 月 11 日起陆续运行",
+          "summary": "铁路 12306 公布的上海局增开安排自 12 月 11 日起陆续执行，其中 11 至 13 日加开上海虹桥至温州南 G7565 次及返程 G7564 次，13 日另有上海虹桥至泗阳 G9452 次。增开不是每天都运行，具体请看车站公告。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "中国铁路 12306",
+              "url": "https://www.12306.cn/mormhweb/zxdt_news/202612/t20261210_46732.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/CRH2A-2186_at_Shanghaihongqiao_Railway_Station_20250802.jpg/960px-CRH2A-2186_at_Shanghaihongqiao_Railway_Station_20250802.jpg",
+            "credit": "上海虹桥站动车组资料照，非公告指定班次：4084470 0.smil / Wikimedia Commons，CC BY 4.0"
+          },
+          "glossary": [
+            {
+              "term": "增开列车",
+              "type": "term",
+              "explanation": "铁路可以在原有列车之外，按指定日期添加运力。增开公告不等于调整所有常态班次，也不能用整个公告的日期范围代替单趟列车的运行日。"
+            },
+            {
+              "term": "车次",
+              "type": "term",
+              "explanation": "车次是铁路用来识别某趟列车运行安排的编号，同一路段的两个方向可以用不同编号。查票时要同时核对方向、日期和站名，例如上海虹桥站并非上海站。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "马利宁在重庆夺花滑大奖赛总决赛男单四连冠",
+          "summary": "12月11日，美国选手马利宁在重庆以298.23分夺金。虽然自由滑开局摔倒，他的勾手四周跳接两个阿克塞尔三周跳仍拿到29.26分；意大利选手格拉斯尔和法国选手艾莫分获银、铜牌。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "国际滑联官方评分表",
+              "url": "https://results.isu.org/results/season2627/gpf2026/FSKMSINGLES-----------FNL-000100--_JudgesDetailsperSkater.pdf"
+            },
+            {
+              "name": "国际滑联赛后视频",
+              "url": "https://www.youtube.com/watch?v=dhzHbmEp-FM"
+            },
+            {
+              "name": "照片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Ilia_Malinin_(USA)_2026.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Ilia_Malinin_%28USA%29_2026.jpg",
+            "credit": "马利宁2026年美国锦标赛资料照，非重庆现场；原摄影SpiritedMichelle，Leonprimer裁切，CC BY 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "跳跃连续动作",
+              "type": "term",
+              "explanation": "国际滑联的评分表把连续衔接的多个跳跃列为一个技术动作。29.26分是整组动作的得分，不是其中一个四周跳的得分。"
+            },
+            {
+              "term": "大奖赛总决赛",
+              "type": "term",
+              "explanation": "花滑大奖赛先设六场分站，选手靠分站成绩取得总决赛资格。男单总成绩由短节目和自由滑相加；总决赛冠军不等于世锦赛冠军。"
+            }
+          ]
+        },
+        {
+          "headline": "哥白尼气候通报：11月全球气温首次单月超工业化前基准2℃",
+          "summary": "哥白尼气候变化服务最新通报显示，2026年11月全球平均地表气温为14.53℃，比1850至1900年同期高2.05℃，也是该数据中有记录以来最热的11月。这是单月纪录，不代表长期气候升温已达到2℃。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "哥白尼气候变化服务通报",
+              "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+            },
+            {
+              "name": "完整温度数据与地图",
+              "url": "https://climate.copernicus.eu/surface-air-temperature-november-2026"
+            }
+          ],
+          "image": {
+            "url": "https://climate.copernicus.eu/sites/default/files/2026-12/C3S_Bulletin_temp_202611_Fig3a_map_temperature_anomalies_global_0.png",
+            "credit": "哥白尼气候变化服务／欧洲中期天气预报中心（C3S/ECMWF），ERA5：图中距平以1991至2020年11月为基准，不是正文的工业化前基准。 转载依据：https://climate.copernicus.eu/disclaimer-and-privacy。"
+          },
+          "glossary": [
+            {
+              "term": "工业化前气温基准",
+              "type": "term",
+              "explanation": "气候报告常把1850至1900年的平均气温作为工业化前的参考。比较11月时应和该基准期的11月比，不是和基准期全年均温比。"
+            },
+            {
+              "term": "单月距平与长期升温",
+              "type": "term",
+              "explanation": "距平是观测值与所选基准的差。一个月的距平会被厄尔尼诺等短期因素抬高或压低；评估长期变暖则需要多年平均。"
+            }
+          ]
+        },
+        {
+          "headline": "NASA：月球较老的熔岩平原上，露出地面的石块总体更少",
+          "summary": "NASA于当地12月10日解读一项新研究：月球勘测轨道器的温度资料与撞击坑年代图显示，月球正面的熔岩平原越古老，露出的石块往往越少。约35亿年前或更老的地面降幅尤其明显，团队认为这可能留下了古老撞击历史的线索。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "NASA研究说明",
+              "url": "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/"
+            },
+            {
+              "name": "《地球物理研究快报》论文",
+              "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122906"
+            },
+            {
+              "name": "月球正面资料图",
+              "url": "https://commons.wikimedia.org/wiki/File:Moon_nearside_LRO.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Moon_nearside_LRO.jpg",
+            "credit": "NASA月球勘测轨道器的月球正面公版影像；暗色区包括古熔岩平原，不是本研究岩块分布图。"
+          },
+          "glossary": [
+            {
+              "term": "月海",
+              "type": "term",
+              "explanation": "月海是从地球上看去较暗的大片平原，主要由古代熔岩冷却形成，并不是海洋。研究比较的是月球正面不同月海地表的岩块丰度。"
+            },
+            {
+              "term": "用表面温度估计岩块",
+              "type": "term",
+              "explanation": "夜间裸露大岩块通常比细碎月壤保温更久，因此热红外观测能用来估计岩块丰度。该方法了解的是地表露出的石块，不是把埋在下面的岩层直接数出来。"
+            }
+          ]
+        },
+        {
+          "headline": "双子座流星雨迎来观测窗口，预计北京时间14日夜间达极大",
+          "summary": "NASA和国际流星组织提示，双子座流星雨在12月中旬迎来观测窗口。日本国立天文台预估极大约在北京时间12月14日22时；新月刚过，月光干扰较小，实际可见数量仍取决于云量、光污染及观测地点。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "NASA观测指南",
+              "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+            },
+            {
+              "name": "国际流星组织年历",
+              "url": "https://www.imo.net/calendar/"
+            },
+            {
+              "name": "日本国立天文台观测资料",
+              "url": "https://www.nao.ac.jp/contents/astro/sky/2026/12/2026geminids-factsheet.pdf"
+            }
+          ],
+          "image": {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/geminids_main.jpg?fit=clip&h=576&w=768",
+            "credit": "2014年双子座流星雨叠加资料图，非今年观测结果；NASA/MSFC/Danielle Moser。"
+          },
+          "glossary": [
+            {
+              "term": "辐射点",
+              "type": "term",
+              "explanation": "同一场流星雨的轨迹朝反方向延长，看上去会汇聚于天空的一点，称辐射点。流星可以出现在天空多处，不必一直盯着这个点。"
+            },
+            {
+              "term": "流星雨极大",
+              "type": "term",
+              "explanation": "极大是模型预估流星活动最强的时段，不是只持续一分钟的事件。观测者也可在邻近夜晚尝试，实际条件往往比追逐一个整点重要。"
+            }
+          ]
+        },
+        {
+          "headline": "帕尔梅拉斯击败托卢卡，将在洲际杯挑战赛迎战马梅洛迪日落",
+          "summary": "国际足联洲际杯美洲德比12月9日在卡塔尔举行，巴西帕尔梅拉斯凭拉蒙·索萨的制胜球以2比1击败墨西哥托卢卡。帕尔梅拉斯将于12月12日对阵南非马梅洛迪日落，胜者再与巴黎圣日耳曼争夺洲际杯。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "国际足联官方赛报",
+              "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/palmeiras-toluca-highlights-report"
+            },
+            {
+              "name": "国际足联赛程",
+              "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/match-schedule-announced-qatar-2026"
+            },
+            {
+              "name": "照片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Allianz_Parque_2025.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Allianz_Parque_2025.jpg/960px-Allianz_Parque_2025.jpg",
+            "credit": "巴西帕尔梅拉斯主场资料照，非本次卡塔尔赛地；Leonef，CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "美洲德比",
+              "type": "term",
+              "explanation": "本届美洲德比由南美解放者杯冠军帕尔梅拉斯和中北美及加勒比地区冠军托卢卡交手。胜者进入下一轮，并非直接获得洲际杯总冠军。"
+            },
+            {
+              "term": "国际足联挑战杯",
+              "type": "term",
+              "explanation": "挑战杯是本届洲际杯通往总决赛的一场淘汰赛。赢家将与直接进入总决赛的欧冠冠军巴黎圣日耳曼交手。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "《药屋少女的呢喃》首部剧场版《亡妃秘宝》在日本上映",
+          "summary": "东宝12月11日在日本发行《药屋少女的呢喃》首部剧场版《亡妃秘宝》（暂译）。猫猫与壬氏离开后宫前往南方水城，调查一位已故妃嫔留下的谜团。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "东宝／动画官方",
+              "url": "https://kusuriyanohitorigoto.jp/news/2520/"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Maomao_cosplay_at_Comic_World_Taiwan-Kaohsiung_49.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Maomao_cosplay_at_Comic_World_Taiwan-Kaohsiung_49.jpg/960px-Maomao_cosplay_at_Comic_World_Taiwan-Kaohsiung_49.jpg",
+            "credit": "高雄漫展猫猫角色扮演资料照，非剧照；Benlisquare／维基共享资源；CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "person",
+              "term": "猫猫",
+              "explanation": "她熟悉药材和毒物，常凭观察与药理知识破解宫中疑案。电影让她离开熟悉的后宫，在南方水城展开调查。"
+            },
+            {
+              "type": "person",
+              "term": "日向夏",
+              "explanation": "她是《药屋少女的呢喃》原著小说作者。东宝还将她列为本次剧场版的原案作者。"
+            }
+          ]
+        },
+        {
+          "headline": "Netflix上线冲浪题材动画《In Waves》",
+          "summary": "动画电影《In Waves》12月11日在Netflix上线，法国不在此次上线范围内。电影改编自AJ Dungo的自传性图像回忆录，讲述滑板少年AJ与冲浪爱好者克里斯汀相识、共同面对变故的故事。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Netflix",
+              "url": "https://www.netflix.com/tudum/articles/in-waves-release-date-cast-photos"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Stephanie_Hsu_at_the_2024_Toronto_International_Film_Festival.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Stephanie_Hsu_at_the_2024_Toronto_International_Film_Festival.jpg/960px-Stephanie_Hsu_at_the_2024_Toronto_International_Film_Festival.jpg",
+            "credit": "配音演员许玮伦在2024年多伦多电影节的资料照；John Sears／维基共享资源；CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "person",
+              "term": "AJ Dungo",
+              "explanation": "他既是原著《In Waves》的作者，也是故事主角AJ的现实原型。图像回忆录把私人记忆与冲浪文化交织在一起。"
+            },
+            {
+              "type": "person",
+              "term": "许玮伦",
+              "explanation": "她为影片中的克里斯汀配音，威尔·夏普为AJ配音。克里斯汀是把AJ带入冲浪世界的人。"
+            }
+          ]
+        },
+        {
+          "headline": "贾斯汀·汀布莱克四集纪录片在Apple TV首播",
+          "summary": "《TIMBERLAKE》12月11日在Apple TV上线前两集，余下两集安排于12月18日和23日发布。导演费舍·史蒂文斯用未公开影像及亲友、合作者的访谈回顾歌手三十年的职业经历。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Apple TV",
+              "url": "https://www.apple.com/tv-pr/news/2026/11/apple-tv-announces-new-four-part-documentary-event-timberlake-directed-by-academy-award-winner-fisher-stevens/"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Justin_Timberlake_2014_February_3.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Justin_Timberlake_2014_February_3.jpg/960px-Justin_Timberlake_2014_February_3.jpg",
+            "credit": "贾斯汀·汀布莱克2014年巡演资料照；karina3094／维基共享资源；CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "person",
+              "term": "费舍·史蒂文斯",
+              "explanation": "他执导这部四集纪录片，也执导过纪录剧集《贝克汉姆》。而他参与制作的纪录片《海豚湾》获得过奥斯卡最佳纪录长片奖。"
+            },
+            {
+              "type": "person",
+              "term": "贾斯汀·汀布莱克",
+              "explanation": "他曾是男团超级男孩（NSYNC）的成员，后来以个人歌手身份发行唱片。此次他亲自接受采访，回顾职业起伏和幕后的经历。"
+            }
+          ]
+        },
+        {
+          "headline": "瑞克·韦克曼发行四曲圣诞唱片《Silent Night》",
+          "summary": "前卫摇滚键盘手瑞克·韦克曼的《Silent Night》12月11日发行，收录四首传统圣诞曲的键盘编曲。曾出演《星际迷航》的威廉·夏特纳客串最后一曲。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Rick Wakeman／Bandcamp",
+              "url": "https://rickwakeman.bandcamp.com/album/silent-night"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Rick_Wakeman_2017.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Rick_Wakeman_2017.jpg/960px-Rick_Wakeman_2017.jpg",
+            "credit": "瑞克·韦克曼2017年演出资料照；Stéphane Gallay／维基共享资源；CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "person",
+              "term": "瑞克·韦克曼",
+              "explanation": "他曾担任英国前卫摇滚乐队Yes的键盘手，以交响化编曲闻名。这次他将类似的编曲思路用在几首传统圣诞曲里。"
+            },
+            {
+              "type": "term",
+              "term": "单面刻纹黑胶",
+              "explanation": "这张12英寸唱片只有A面收录音乐，四首歌都在这一面。B面的刻纹用于装饰，不能当作音轨播放。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "巴勒斯坦小说《没有寄往加沙的邮件》获马哈福兹文学奖",
+          "summary": "开罗美国大学出版社公布，巴勒斯坦作家穆罕默德·杰拜蒂凭《没有寄往加沙的邮件》（暂译）获得2026年马哈福兹文学奖。评委从六部入围小说中选出该作，获奖者获5000美元，作品将由该社的 Hoopoe 品牌译成英语出版。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "开罗美国大学出版社：获奖公告",
+              "url": "https://aucpress.com/the-naguib-mahfouz-medal-for-literature-award-ceremony-2026/"
+            },
+            {
+              "name": "开罗美国大学出版社：本届颁奖活动",
+              "url": "https://aucpress.com/events/the-naguib-mahfouz-medal-for-literature-award-ceremony-2026/"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Necip_Mahfuz.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Necip_Mahfuz.jpg/1280px-Necip_Mahfuz.jpg",
+            "credit": "1990年代马哈福兹资料照，经裁切，非本届作者；Misr2009；维基共享资源，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "纳吉布·马哈福兹",
+              "explanation": "这位埃及作家于1988年获得诺贝尔文学奖。同名国际文学奖创设于1996年，面向近两年以阿拉伯语出版的当代小说。",
+              "type": "person"
+            },
+            {
+              "term": "Hoopoe",
+              "explanation": "这是开罗美国大学出版社旗下的小说出版品牌。奖项包含翻译出版，因此读者今后可经由英语版读到这部阿拉伯语小说。",
+              "type": "org"
+            }
+          ]
+        },
+        {
+          "headline": "保罗·霍华德获爱尔兰年度图书总奖",
+          "summary": "爱尔兰图书奖主办方12月11日公布，保罗·霍华德的《国家再度统一》（暂译）从六部入围作中胜出，获得2026年年度图书总奖。小说以一个筹备爱尔兰统一的虚构政府部门为背景。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "爱尔兰图书奖：年度总奖公告",
+              "url": "https://www.irishbookawards.ie/news/an-post-irish-book-of-the-year-2026-winner/"
+            },
+            {
+              "name": "爱尔兰图书奖：各类别名单",
+              "url": "https://www.irishbookawards.ie/news/winners-2026/"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Ha%27Penny_Bridge_in_Dublin%2C_Ireland.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ha%27Penny_Bridge_in_Dublin%2C_Ireland.jpg/960px-Ha%27Penny_Bridge_in_Dublin%2C_Ireland.jpg",
+            "credit": "爱尔兰都柏林半便士桥资料照，非颁奖现场；Chris Rycroft；维基共享资源，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "保罗·霍华德",
+              "explanation": "他是爱尔兰作家、记者和编剧，以虚构的都柏林橄榄球迷罗斯·奥卡罗尔-凯利系列闻名。这次获奖的是另一部独立小说。",
+              "type": "person"
+            },
+            {
+              "term": "年度图书总奖",
+              "explanation": "六部候选作先在各自类别获胜，评委随后从中选出年度总奖。本书先获通俗小说奖，玛吉·奥法雷尔的《土地》则是另一类别的获奖作。",
+              "type": "term"
+            }
+          ]
+        },
+        {
+          "headline": "第176届芥川奖公布五部候选作品",
+          "summary": "日本文学振兴会12月11日公布第176届芥川奖入围名单，有贺未来、村云菜月等五位作者入围。评选会将于2027年1月20日在东京举行。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "日本文学振兴会：候选名单",
+              "url": "https://www.bungakushinko.or.jp/award/akutagawa/index.html"
+            },
+            {
+              "name": "文艺春秋：入围及评选日程",
+              "url": "https://prtimes.jp/main/html/rd/p/000001211.000043732.html"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Akutagawa_Ry%C5%ABnosuke.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Akutagawa_Ry%C5%ABnosuke.jpg/1280px-Akutagawa_Ry%C5%ABnosuke.jpg",
+            "credit": "芥川龙之介生前肖像，原摄影者不详，出自《芥川竜之介集》，非入围者；维基共享资源，公共领域。"
+          },
+          "glossary": [
+            {
+              "term": "芥川奖",
+              "explanation": "奖项以作家芥川龙之介命名，主要面向新人或较新锐的纯文学作家。候选只是进入评选，并不等于获奖。",
+              "type": "term"
+            },
+            {
+              "term": "《文学界》",
+              "explanation": "这是文艺春秋出版的文学杂志。本届小池水音和日比野コレコ的两篇入围小说均刊载于其12月号。",
+              "type": "org"
+            }
+          ]
+        },
+        {
+          "headline": "泉镜花《小春的狐狸》推出全新插图版",
+          "summary": "立东舍12月11日在日本推出泉镜花小说《小春的狐狸》（暂译）的新绘版。故事从叙述者请一位当地女子引路进山采蘑菇写起，插画师しきみ为本版新画了全部插图。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "立东舍：书页与插画创作过程",
+              "url": "https://rittorsha.jp/s/otome/3126317415.html"
+            },
+            {
+              "name": "出版方：12月11日发售公告",
+              "url": "https://prtimes.jp/main/html/rd/p/000007907.000005875.html"
+            },
+            {
+              "name": "青空文库：日文原作",
+              "url": "https://www.aozora.gr.jp/cards/000050/files/3551_12122.html"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Kyoka_Izumi.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kyoka_Izumi.jpg/1280px-Kyoka_Izumi.jpg",
+            "credit": "泉镜花生前肖像，原摄影者不详，资料来自《現代小説全集》第二卷；维基共享资源，公共领域。"
+          },
+          "glossary": [
+            {
+              "term": "泉镜花",
+              "explanation": "日本小说家，作品常在具体日常景物中写出怪异和幻想。《高野圣》也以山路上的际遇展开。",
+              "type": "person"
+            },
+            {
+              "term": "しきみ",
+              "explanation": "日本插画师，也做过游戏人物设计。立东舍公开了她为本书作画的过程，比如借松枝遮住人物的脸、用扬起的袖子表现她穿行林间。",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "headline": "浅野敦子推出江户时代小说系列第二部",
+          "summary": "德间书店12月11日在日本发行浅野敦子的《替您揉一揉：寒空与向阳处》（暂译）。以擅长按摩的阿梅为主角的江户时代故事来到第二部，出版社同时开放了试读。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "德间书店：新刊及试读",
+              "url": "https://prtimes.jp/main/html/rd/p/000001180.000016935.html"
+            },
+            {
+              "name": "德间书店：本书书目",
+              "url": "https://www.tokuma.jp/book/b10211723.html"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Nihonbashi_LCCN2008660239.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Nihonbashi_LCCN2008660239.jpg/960px-Nihonbashi_LCCN2008660239.jpg",
+            "credit": "歌川广重画日本桥，美国国会图书馆收藏，江户题材资料图，非书封；维基共享资源，公共领域。"
+          },
+          "glossary": [
+            {
+              "term": "浅野敦子",
+              "explanation": "她曾凭以少年棒球为题材的《Battery》获野间儿童文艺奖。此次出版的是成人也可读的江户时代系列新作，不是那套棒球故事的续篇。",
+              "type": "person"
+            },
+            {
+              "term": "揉み師",
+              "explanation": "日语指以手法按揉身体的人，是阿梅在故事中接触不同街坊的身份。出版简介以她的手艺为入口，小说的重点并不只是身体上的酸痛。",
+              "type": "term"
+            }
+          ]
+        },
+        {
+          "headline": "小野不由美《十二国记》上线第三批日文电子书",
+          "summary": "新潮社自12月11日起上线《十二国记》第三批日文电子书，包含《白银之墟 玄之月》四卷和《幽冥之岸》。其中《幽冥之岸》的日文纸书已于9月发行，这次新增的是电子版。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "新潮社：分批电子化安排",
+              "url": "https://prtimes.jp/main/html/rd/p/000003177.000047877.html"
+            },
+            {
+              "name": "新潮社：《幽冥之岸》电子书",
+              "url": "https://ebook.shinchosha.co.jp/book/E067611/"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:National_Diet_Library_Japan.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/National_Diet_Library_Japan.jpg/960px-National_Diet_Library_Japan.jpg",
+            "credit": "日本国立国会图书馆东京本馆资料照，非本书封面；っ；维基共享资源，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "小野不由美",
+              "explanation": "她从1991年开始出版《十二国记》，是这套架空幻想小说的作者。《幽冥之岸》是系列相隔七年出版的新作，收录四篇。",
+              "type": "person"
+            },
+            {
+              "term": "《白银之墟 玄之月》",
+              "explanation": "这是系列中围绕戴国展开的长篇，纸本分成四册。此次四册一起进入第三批电子书，并非在四册之外又写了一部续篇。",
+              "type": "term"
+            }
+          ]
+        },
+        {
+          "headline": "吉田笃弘的蓝墨水故事推出文库第三卷",
+          "summary": "德间书店12月11日在日本发行吉田笃弘《世界依然在转动》第三卷（暂译）。主角继续寻找名为“第六种蓝”的墨水，文库版另收一篇为此次出版写作的外传。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "德间书店：书目",
+              "url": "https://www.tokuma.jp/book/b10211719.html"
+            },
+            {
+              "name": "德间书店：新刊与文库特典",
+              "url": "https://prtimes.jp/main/html/rd/p/000001180.000016935.html"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Passage_by_All_Reviews.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Passage_by_All_Reviews.jpg/960px-Passage_by_All_Reviews.jpg",
+            "credit": "东京神保町共享书店资料照，非本书陈列；Fred Cherrygarden；维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "吉田笃弘",
+              "explanation": "日本作家，也参与书籍设计。出版社把这套作品与他此前的《月亮与咖啡》系列并列介绍，本卷的封面画也出自作者。",
+              "type": "person"
+            },
+            {
+              "term": "外传",
+              "explanation": "外传借用主故事的人物或世界，却另外讲一段情节。此次外传是文库版新增内容，不能把整个第三卷都当成第一次发表。",
+              "type": "term"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "法国演员夏洛特·甘斯布，2026年5月摄于戛纳电影节。",
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:Charlotte_Gainsbourg_at_the_2026_Cannes_Film_Festival_02.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Charlotte_Gainsbourg_at_the_2026_Cannes_Film_Festival_02.jpg/960px-Charlotte_Gainsbourg_at_the_2026_Cannes_Film_Festival_02.jpg",
+            "credit": "Gabriel Hutchinson／WikiPortraits；维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "美国演员朱丽安·摩尔，2026年5月摄于戛纳电影节。",
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:Julianne_Moore_at_the_2026_Cannes_Film_Festival-65600.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Julianne_Moore_at_the_2026_Cannes_Film_Festival-65600.jpg/960px-Julianne_Moore_at_the_2026_Cannes_Film_Festival-65600.jpg",
+            "credit": "Harald Krichel／WikiPortraits；维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "一只绿鹮站在巴西潘塔纳尔湿地的水域交汇州立公园。照片摄于2024年8月。",
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:180_Green_ibis_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/180_Green_ibis_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/960px-180_Green_ibis_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+            "credit": "Giles Laurent（https://gileslaurent.com/）；维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "2026年11月，坦桑尼亚北塞伦盖蒂，一只母水羚向右走过，另一只在后方望着它。",
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:Female_Waterbuck_Walking_Serengeti_Nov26_A7CR_16793.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Female_Waterbuck_Walking_Serengeti_Nov26_A7CR_16793.jpg/960px-Female_Waterbuck_Walking_Serengeti_Nov26_A7CR_16793.jpg",
+            "credit": "TA Gonsalves（Tagooty）；维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "瑞典瓦德斯泰纳｜图书馆的合唱与散步地图",
+        "paragraphs": [
+          "瓦德斯泰纳坐落在瑞典韦特恩湖畔。12月12日，当地市立图书馆会把阅览空间让出一会儿，请文化学校的合唱团来唱露西亚节歌曲。从当地上午十点半起，居民可以带亲友免费来听。这不是修道院教堂隔天的演出，而是图书馆为社区安排的一场合唱。林雪平大学整理的节俗资料记载，一些幼儿园、学校和工作场所也会组织自己的歌队。",
+          "唱完后分咖啡和甜面包，是瑞典一些露西亚活动里的习惯。节令甜面包叫 lussekatt，常用藏红花调味，烤出金黄的颜色；一种常见造型是把面团两头朝相反方向卷成一个 S 形，卷心可以点上葡萄干。有的配方不放藏红花。这说的是节日期间可见的食物，不是图书馆公布的招待菜单。",
+          "过了这个周末，图书馆还有另一件事可做：领一张纸本文学地图。市政府把儿童文学和成人文学做成两条可以并行走的路线，游客中心和修道院教堂也能领到。儿童线路写着，1925年夏天，十七岁的阿斯特丽德·林格伦和朋友徒步来到这里。她当时还没创造长袜子皮皮，已经把沿途见闻写成通讯，刊在故乡的报纸上。合唱有开场时间，带着这张地图散步，则可以挑自己方便的一天。"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Vadstena_klosterkyrka.JPG/1280px-Vadstena_klosterkyrka.JPG",
+            "credit": "瓦德斯泰纳修道院教堂内部，2007年资料照，非图书馆活动现场；Artifex。活动和文学地图见 https://www.vadstena.se/litteraturkarta/；维基共享资源，公共领域。"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2005_baking_of_saffron_buns_04.jpg/960px-2005_baking_of_saffron_buns_04.jpg",
+            "credit": "节令面包制作资料照，非瓦德斯泰纳现场；Tomhe（Tomas Hellberg）；维基共享资源，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          }
+        ]
+      }
+    }
+  ]
+}
