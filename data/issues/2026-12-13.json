@@ -1,0 +1,1270 @@
+{
+  "date": "2026-12-13",
+  "title": "2026年12月13日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "赤道两侧，风暴朝相反方向旋转",
+        "interpretation": "这张图拍于2026年12月10日，由美国国家海洋和大气管理局 NOAA-20 卫星的可见光和红外成像辐射计取得。NASA 地球观测站于12月11日将它选为每日图像。画面上方可辨认印度半岛南端，两个白色云旋一北一南。\n\n赤道北边的卡尼逆时针转，南边的贝特朗顺时针转。地球自转使移动的空气在两半球向不同方向偏转，造成这种看似镜像的形态。NASA 估算拍摄前后两个风暴中心相距约1200公里。\n\n这幅图保留了卫星在主要一趟过境之前和之后相邻两趟的部分画面。云系在一幅图中相邻，不等于卫星一次扫过了画面所有位置，也不代表南北两个风暴强度相同。",
+        "image": {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones%2C-opposite-spin/twincyclones_vir_20261210_lrg.jpg?fit=clip&w=1280",
+          "credit": "NASA Earth Observatory／Michala Garrison，使用 NOAA-20 的 VIIRS 数据；卫星影像。"
+        },
+        "sources": [
+          {
+            "name": "NASA 地球观测站：原图、拍摄时间与署名",
+            "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "比利时国王接受政府辞职，内阁转为看守",
+          "summary": "比利时五党执政联盟没能就明年预算达成一致，首相德韦弗12月12日代表政府请辞，国王菲利普接受辞呈并委托现政府处理日常事务。比利时政府与法国能源集团ENGIE同日确认，未能如期就比利时核电业务收购敲定框架条款，但保留意向书。",
+          "sources": [
+            {
+              "name": "路透社：引述比利时王宫声明",
+              "url": "https://www.reuters.com/world/europe/belgian-government-collapses-premier-de-wever-resigns-2026-12-12/"
+            },
+            {
+              "name": "美联社：引述王宫声明",
+              "url": "https://apnews.com/article/7387c2c0395712eb8b83150719cc2684"
+            },
+            {
+              "name": "比利时政府与ENGIE联合公告",
+              "url": "https://newsroom.engie.com/download-pdf/6b1d870bedc46595c10f2409"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Belgian_Prime_Minister_Bart_De_Wever_%28March_2025%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Belgian_Prime_Minister_Bart_De_Wever_%28March_2025%29.jpg/960px-Belgian_Prime_Minister_Bart_De_Wever_%28March_2025%29.jpg",
+            "credit": "德韦弗2025年资料照；Dati Bendo／© European Union, 2026；维基共享资源，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "看守政府",
+              "type": "concept",
+              "explanation": "比利时在内阁辞职后可由现政府继续处理日常事务，维持公共行政运作。国王已经接受辞呈，但这并不等于新一届政府已经组建。"
+            },
+            {
+              "term": "核电业务收购意向书",
+              "type": "term",
+              "explanation": "比利时政府和ENGIE今年4月签署意向书，研究政府可能接手集团在比利时的核电业务。联合公告说，原定12月12日达成的框架条款未完成，意向书原则上有效至2027年6月30日。"
+            }
+          ],
+          "importance": "major"
+        },
+        {
+          "headline": "塞尔维亚巴里奇工厂爆炸，政府宣布全国哀悼三天",
+          "summary": "塞尔维亚政府12月12日通报，贝尔格莱德郊区巴里奇一座工厂发生爆炸，已造成11人死亡，1,772人到医院求医。政府宣布12月13日至15日为全国哀悼日，救援人员继续搜寻受损住宅。",
+          "importance": "major",
+          "sources": [
+            {
+              "name": "塞尔维亚政府（伤亡通报）",
+              "url": "https://www.srbija.gov.rs/vest/en/291774/11-people-killed-in-explosion-in-baric.php"
+            },
+            {
+              "name": "塞尔维亚内政部（救援通报）",
+              "url": "https://www.srbija.gov.rs/vest/en/291813/protection-rescue-measures-to-save-lives-priority-in-baric.php"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Sava_by_Bari%C4%8D_IMG_0801.jpg/960px-Sava_by_Bari%C4%8D_IMG_0801.jpg",
+            "credit": "巴里奇附近萨瓦河资料照（2015），非事故现场；Bjoertvedt / Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "巴里奇",
+              "type": "term",
+              "explanation": "巴里奇位于塞尔维亚首都贝尔格莱德西南，行政上属于奥布雷诺瓦茨。此次爆炸影响不只限于厂区，附近住宅也受损。"
+            },
+            {
+              "term": "到医院求医人数",
+              "type": "term",
+              "explanation": "这一数字统计到医院寻求医疗帮助的人，并不等于住院人数或重伤人数。塞尔维亚政府在此次通报中未给出完整的分级伤情统计。"
+            }
+          ]
+        },
+        {
+          "headline": "美国临时拨款法案签署成法，多数联邦机构获拨款至明年3月",
+          "summary": "白宫确认，特朗普12月12日签署国会已通过的H.R. 1520号拨款法案，避免联邦政府部分停摆。多数机构拨款延至2027年3月19日，国会立法部门及军事建设和退伍军人事务则获得本财年全年拨款。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美国白宫",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+            },
+            {
+              "name": "美国参议院（法案一览）",
+              "url": "https://www.senate.gov/legislative/active_leg_page.htm?sfnsn=mo"
+            },
+            {
+              "name": "美国联邦国会记录",
+              "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6616-6.htm"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/960px-United_States_Capitol_-_west_front.jpg",
+            "credit": "美国国会大厦西侧资料照；Architect of the Capitol / Wikimedia Commons，美国联邦政府公有领域作品"
+          },
+          "glossary": [
+            {
+              "term": "临时拨款",
+              "type": "term",
+              "explanation": "美国国会在全年拨款未确定时，可通过临时立法给机构维持经费。此次为大多数机构延长拨款期限，没有解决全年预算谈判。"
+            },
+            {
+              "term": "联邦政府部分停摆",
+              "type": "term",
+              "explanation": "没有及时获得拨款的机构会暂停一部分非必要业务，已有拨款的部门不一定受影响。此次新法获得总统签署，避免了潜在的部门停摆。"
+            }
+          ]
+        },
+        {
+          "headline": "加泰罗尼亚前主席普伊格德蒙特结束长期流亡，返回西班牙",
+          "summary": "加泰罗尼亚自治区前主席卡莱斯·普伊格德蒙特12月12日从比利时返回西班牙，呼吁重振独立运动。西班牙最高法院11月下旬决定适用特赦法、搁置其余刑事案件，为此次返国铺平道路。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/catalan-separatist-puigdemont-heads-back-spain-belgian-exile-after-amnesty-2026-12-12/"
+            },
+            {
+              "name": "西班牙《国家报》现场报道",
+              "url": "https://elpais.com/espana/2026-12-12/ultima-hora-del-regreso-de-carles-puigdemont-a-espana-y-de-la-actualidad-politica-en-directo.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Carles_Puigdemont_2024_%28cropped%29.jpg/960px-Carles_Puigdemont_2024_%28cropped%29.jpg",
+            "credit": "普伊格德蒙特资料照（2024年6月20日，裁剪版）；Parliament of Catalonia（https://www.parlament.cat/web/galeria-imatges/index.html?p_id=793244#793251），按议会网站署名授权转载"
+          },
+          "glossary": [
+            {
+              "term": "2017年加泰罗尼亚独立危机",
+              "type": "term",
+              "explanation": "当年自治区政府推动独立公投及宣布独立，未获西班牙中央政府承认。时任自治区主席普伊格德蒙特随后前往比利时。"
+            },
+            {
+              "term": "特赦法",
+              "type": "term",
+              "explanation": "特赦法可对法律界定的一类行为消除刑事追责或处罚，不等于法院认定当事人从未实施相关行为。此次法院适用特赦法，处理的是与2017年独立事件相关的其余案件。"
+            }
+          ]
+        },
+        {
+          "headline": "柬埔寨称愿与泰国讨论海界，但不暂停国际调解",
+          "summary": "柬埔寨首相洪玛奈12月12日表示，愿探讨与泰国直接讨论海上划界，但前提是《联合国海洋法公约》下的调解继续，已有陆地边界协议照常执行。他澄清，双方此前的非正式交谈没有讨论重开边境。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "柬埔寨国家通讯社（首相声明）",
+              "url": "https://mail.vps.akp.gov.kh/post/detail/389464"
+            },
+            {
+              "name": "常设仲裁法院（调解委员会公告）",
+              "url": "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2026-35-conciliation-between-the-kingdom-of-cambodia-and-the-kingdom-of-thailand-7/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Koh_Kut%2C_Thailand%2C_Gulf_of_Thailand.jpg/960px-Koh_Kut%2C_Thailand%2C_Gulf_of_Thailand.jpg",
+            "credit": "泰国湾资料照；© Vyacheslav Argenberg / Wikimedia Commons，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）"
+          },
+          "glossary": [
+            {
+              "term": "《联合国海洋法公约》调解",
+              "type": "term",
+              "explanation": "公约针对部分海洋争端规定了调解程序，由调解委员会帮助当事方寻求解决方案。参与调解不等于各方已接受某条海上边界。"
+            },
+            {
+              "term": "柬泰联合边界委员会",
+              "type": "term",
+              "explanation": "这是两国处理陆地边界勘测、划界与立标的双边机制。柬方强调，讨论海上问题不应中断它依据现有协议开展的工作。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "纳斯达克100公布年度换股名单，纳入Anthropic、移出CoreWeave",
+          "summary": "纳斯达克12月11日公布年度调整名单，新增Anthropic、通用汽车等五家，移出CoreWeave等五家。新名单12月21日美股开盘前生效；Anthropic获纳入曾于12月3日预告，五进五出的完整名单此次才公布。",
+          "sources": [
+            {
+              "name": "纳斯达克：12月11日完整名单",
+              "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr"
+            },
+            {
+              "name": "中证指数：沪深300编制方案",
+              "url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/000300_Index_Methodology_cn.pdf"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Nasdaq_Tower_May_2026.jpg/960px-Nasdaq_Tower_May_2026.jpg",
+            "credit": "纽约时代广场纳斯达克大楼资料照；Nielsoncaetanosalmeron；维基共享资源，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "纳斯达克100指数",
+              "type": "term",
+              "explanation": "它主要跟踪在纳斯达克上市的大型非金融公司。正式换股后，跟踪该指数的基金会按新的成分名单调整组合；公告本身并不说明股票未来涨跌。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "沪深300的成分股来自上海和深圳市场，按编制方案通常每半年审核一次。两者都公布成分调整，但覆盖市场和行业条件不同，不能直接比较纳入一家公司的意义。"
+            }
+          ],
+          "importance": "notable"
+        },
+        {
+          "headline": "纽约联储拟重启储备管理购债，规模约100亿美元",
+          "importance": "notable",
+          "summary": "纽约联储12月11日说明，拟在12月14日至明年1月14日购入约100亿美元短期美国国债以管理银行准备金。另有约124亿美元用于到期资金再投资，两笔操作目的不同，目前均是公布的计划。",
+          "sources": [
+            {
+              "name": "纽约联储（国债操作安排）",
+              "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+            },
+            {
+              "name": "中国人民银行（债券买断式回购规定）",
+              "url": "https://www.pbc.gov.cn/zhengwugongkai/attachDir/2025/11/2025111818214032800.pdf"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:Federal_Reserve.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Federal_Reserve.jpg/960px-Federal_Reserve.jpg",
+            "credit": "资料图：华盛顿美联储埃克尔斯大楼，Dan Smith（Rdsmith4）摄，CC BY-SA 2.5（https://creativecommons.org/licenses/by-sa/2.5/）。"
+          },
+          "glossary": [
+            {
+              "term": "储备管理买入",
+              "type": "term",
+              "explanation": "这里的储备指商业银行在央行的准备金，而不是政府持有的外汇储备。购买短期国债旨在维持银行体系所需准备金；到期再投资则主要用于替换原有证券。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国人民银行也可通过逆回购向市场投放流动性，但按买断式回购规则，交易双方事先约定未来买回同种债券。纽约联储这次公布的是现券购买，不宜拿其金额与中国期限固定的逆回购总额直接比较。"
+            }
+          ]
+        },
+        {
+          "headline": "美国称拟在G20峰会期间与越南签贸易协议",
+          "importance": "routine",
+          "summary": "美国官员12月12日称，美方计划在G20峰会期间与越南签署贸易协议，越南外交部此前已确认代表团赴美参加峰会和双边活动。协议尚未签署，最终关税安排和生效时间仍待正式文本。",
+          "sources": [
+            {
+              "name": "路透社（美国官员12月12日简报）",
+              "url": "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/"
+            },
+            {
+              "name": "越南外交部（赴美安排）",
+              "url": "https://mofa.gov.vn/vi/tin-chi-tiet/chi-tiet/hop-bao-thuong-ky-ngay-10-thang-12-nam-2026-63939-254.html"
+            },
+            {
+              "name": "美国贸易代表办公室（美越既有谈判框架）",
+              "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2025/october/fact-sheet-united-states-and-viet-nam-reach-framework-agreement-reciprocal-fair-and-balanced-trade"
+            },
+            {
+              "name": "美国贸易代表办公室（中国海运措施暂缓）",
+              "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Sec%20301%20Ships%20FRN%20Further%20Suspension.pdf"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:07-HAIPHONG_PORT.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/07-HAIPHONG_PORT.jpg/960px-07-HAIPHONG_PORT.jpg",
+            "credit": "资料图：越南海防港，HoangTuanAnh 摄，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "贸易协议框架",
+              "type": "term",
+              "explanation": "框架先列双方谈判方向，并不等于最终协定生效。美方去年发布的对越框架提及维持20%的对等关税并拟筛选部分可获零税率的货品，这些不能代替本次拟签协议文本。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "美越协议不等于中美贸易措施调整。美国贸易代表办公室的另一份通知将针对中国海运、物流和造船业的301措施继续暂缓至2027年1月10日，这是另一项安排，不能与对越产品税率混为一谈。"
+            }
+          ]
+        },
+        {
+          "headline": "英国10月货物进出口均降，近三个月贸易逆差扩大",
+          "importance": "routine",
+          "summary": "英国国家统计局12月11日公布，10月货物进口额环比下降0.7%、出口额下降1.5%。截至10月的三个月，货物与服务贸易逆差比此前三个月扩大56亿英镑，达到117亿英镑。",
+          "sources": [
+            {
+              "name": "英国国家统计局（10月贸易）",
+              "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/uktrade/october2026"
+            },
+            {
+              "name": "国家统计局（中国10月货物贸易）",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261116_1965844.html"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:City_of_London_skyline.Reza_01.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/City_of_London_skyline.Reza_01.jpg/960px-City_of_London_skyline.Reza_01.jpg",
+            "credit": "资料图：伦敦金融城天际线，M R Karim Reza 摄，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "货物与服务贸易差额",
+              "type": "term",
+              "explanation": "它是货物和服务出口额减进口额，结果为负即逆差。英国截至10月三个月的511亿英镑服务顺差抵消了部分货物逆差，却没能扭转总体逆差。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国国家统计局公布10月货物进出口总额4.8683万亿元、同比增长31.2%。这是货物单月同比，而英国这条同时涉及月环比和三个月货物及服务逆差，不能拿它们互算强弱。"
+            }
+          ]
+        },
+        {
+          "headline": "OceanaGold完成收购Ausgold，接手西澳金矿开发项目",
+          "importance": "routine",
+          "summary": "OceanaGold宣布，12月11日通过安排计划完成对Ausgold全部股权的收购，接手其位于西澳大利亚州的卡坦宁金矿项目。这是原先宣布交易的正式交割，不代表项目当天已经投产。",
+          "sources": [
+            {
+              "name": "OceanaGold（交割公告）",
+              "url": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-302964306.html"
+            },
+            {
+              "name": "Allied Gold（紫金黄金国际战略投资交割）",
+              "url": "https://www.globenewswire.com/news-release/2026/08/10/3342298/0/en/index.html"
+            },
+            {
+              "name": "配图档案",
+              "url": "https://commons.wikimedia.org/wiki/File:SuperPit.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/SuperPit.jpg/960px-SuperPit.jpg",
+            "credit": "资料图：西澳卡尔古利Super Pit露天金矿，并非卡坦宁矿区；Bäras 摄，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "安排计划",
+              "type": "term",
+              "explanation": "这是澳大利亚上市公司可采用的一种正式收购程序，通常经股东投票和法院批准后执行。交易交割表示股权转移，金矿仍有其独立的开发和生产时程。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国矿业集团旗下紫金黄金国际今年8月完成对Allied Gold约4.17亿加元的战略入股，形式是认购增发股份。它和本案同属黄金产业跨境投资，但不是收购全部股权，不能直接比较金额或控制权。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "华为披露：昇腾今年发货量突破百万",
+          "summary": "据IT之家刊载的华为供应伙伴大会致辞全文，轮值董事长徐直军说，2026 年昇腾发货量突破百万，超出年初预期。他还预计华为全年经营规模有望超过一万亿元人民币；这不是已公布的年度财报。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "华为心声社区致辞全文（IT之家刊载）",
+              "url": "https://hmos.ithome.com/archiver/1/040/831.htm"
+            },
+            {
+              "name": "每日经济新闻报道",
+              "url": "https://m.nbd.com.cn/articles/2026-12-12/4676896.html"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:HuaweiShenzhen.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/HuaweiShenzhen.jpg/960px-HuaweiShenzhen.jpg",
+            "credit": "华为深圳办公楼资料照；Raysonho／维基共享资源；CC0 1.0。"
+          },
+          "glossary": [
+            {
+              "term": "昇腾",
+              "type": "concept",
+              "explanation": "昇腾是华为的 AI 算力产品线，用于模型训练和推理。致辞没有给出百万发货量的分型号构成，不能把这个数字当成某款芯片的销量。"
+            },
+            {
+              "term": "发货量",
+              "type": "concept",
+              "explanation": "发货量通常反映厂商已向客户或渠道发出的数量，不等于终端实际使用量。它也不同于按金额记录的营业收入。"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI 确认在上海设立供应链公司，服务硬件采购",
+          "summary": "OpenAI 发言人 12 月 11 日向路透社确认，公司在上海设立的实体用于支持供应链运营，包括向中国供应商采购部分专用零部件。据登记资料，该公司在 10 月 12 日注册；这次确认并不意味着 ChatGPT 在中国大陆上线。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "路透社：OpenAI 发言人回应及登记资料",
+              "url": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/"
+            },
+            {
+              "name": "《财经》转引企业登记资料",
+              "url": "https://cj.sina.com.cn/articles/view/1905628462/7195952e01901sdmv"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Shanghai_Free_Trade_Zone.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Shanghai_Free_Trade_Zone.jpg/960px-Shanghai_Free_Trade_Zone.jpg",
+            "credit": "上海自贸试验区外高桥片区资料照，非涉事公司办公地点；Baycrest／维基共享资源；CC BY-SA 2.5。"
+          },
+          "glossary": [
+            {
+              "term": "供应链管理",
+              "type": "concept",
+              "explanation": "供应链管理覆盖供应商选择、零部件采购、交付和物流协调等环节。设立供应链实体并不等于决定在当地制造整机或销售软件。"
+            },
+            {
+              "term": "企业登记",
+              "type": "concept",
+              "explanation": "工商登记记载公司成立日期、注册地和经营范围等事项。10 月是注册时间，12 月的新进展是母公司发言人向媒体说明用途。"
+            }
+          ]
+        },
+        {
+          "headline": "上海约谈哔哩哔哩，要求限期整改平台反诈问题",
+          "summary": "上海市通信管理局 12 月 11 日通报，已就反诈责任落实等问题对哔哩哔哩开展现场检查，并会同市公安局反诈中心约谈平台负责人，责令限期整改。通报没有宣布下架平台。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "上海市通信管理局通报（工信部网站）",
+              "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_b972ba700f854700918204c0544100a5.html"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Bilibili%2C_Guocheng_Centre.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Bilibili%2C_Guocheng_Centre.jpg/960px-Bilibili%2C_Guocheng_Centre.jpg",
+            "credit": "上海幻电科技办公楼资料照，非约谈现场；Jianhui Gong／维基共享资源；CC BY-SA 4.0。"
+          },
+          "glossary": [
+            {
+              "term": "平台反诈主体责任",
+              "type": "concept",
+              "explanation": "在法律框架下，互联网平台有义务识别并处置平台内的涉诈风险，不能只等用户报案。平台依法采取的手段可能包括风险提示、处理涉诈账号及配合有关部门调查。"
+            },
+            {
+              "term": "监管约谈",
+              "type": "concept",
+              "explanation": "监管部门可以通过约谈听取企业说明并提出整改要求。此次通报明确要求限期整改，但不能由此推出已作出罚款或下架决定。"
+            }
+          ]
+        },
+        {
+          "headline": "美国白宫要求 30 天内提出改进联邦网络事件响应的方案",
+          "summary": "美国白宫 12 月 11 日公布总统备忘录，要求有关部门在 30 天内拟订方案，改善联邦网络事件报告和关键基础设施风险沟通，并更新跨部门事件响应手册。备忘录要求启动审查和协调，不代表新规已经生效。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "白宫总统备忘录 NSPM-19",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:North_Lawn.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/North_Lawn.jpg/960px-North_Lawn.jpg",
+            "credit": "美国白宫北草坪资料照；Kurt Kaiser／维基共享资源；CC0 1.0。"
+          },
+          "glossary": [
+            {
+              "term": "网络事件响应手册",
+              "type": "concept",
+              "explanation": "这是机构在发现网络安全事件后，用来明确报告、分工和恢复流程的操作指引。备忘录要求更新手册，以便多个部门同时受影响时也能协调处置。"
+            },
+            {
+              "term": "关键基础设施",
+              "type": "concept",
+              "explanation": "供电、供水、医疗和通信等维持公共生活的系统通常被视为关键基础设施。此备忘录要求加强联邦机构和相关设施运营方就新风险的信息交换。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "中企承建的马来西亚东海岸铁路首段开通，连接四州",
+          "summary": "马来西亚东海岸铁路哥打巴鲁至鹅唛段于 12 月 12 日开通运营，约 520 公里、16 座车站，经过吉兰丹、登嘉楼、彭亨及雪兰莪。线路由中国交通建设集团承建，是马来西亚首条采用标准轨距的电气化客货共线铁路。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "新华社现场报道",
+              "url": "https://www.news.cn/world/20261212/69f3710310534638978ed6313cdc7bf8/c.html"
+            },
+            {
+              "name": "中国外交部：运营启动仪式",
+              "url": "https://www.mfa.gov.cn/web/wjdt_674879/wsrc_674883/202612/t20261210_12076798.shtml"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/ECRL_EMU-001_at_China_National_Railway_Test_Centre_%28Jul_2026%29.jpg/960px-ECRL_EMU-001_at_China_National_Railway_Test_Centre_%28Jul_2026%29.jpg",
+            "credit": "马东铁列车在中国试验时的资料照：kaya-yu / Wikimedia Commons，CC BY 4.0"
+          },
+          "glossary": [
+            {
+              "term": "标准轨距",
+              "type": "term",
+              "explanation": "指两条钢轨内侧间距为 1,435 毫米。不同轨距的列车一般不能直接驶入对方线路，因此轨距相同与否会影响车辆衔接。"
+            },
+            {
+              "term": "客货共线",
+              "type": "term",
+              "explanation": "同一条铁路既可开行客车，也可安排货车。它不等于客车同时运送货运货柜，两种列车通常各有时刻和作业安排。"
+            }
+          ]
+        },
+        {
+          "headline": "海口开幕的中国国际旅游交易会吸引 60 余个国家和地区旅行商",
+          "summary": "2026 中国国际旅游交易会 12 月 12 日在海口开幕，700 余名旅行商参加。展会持续至 14 日，设入境旅游和境外旅游资源等展区，并安排入境旅游专题推介。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "中国文化和旅游部",
+              "url": "https://www.mct.gov.cn/preview/whzx/whyw/202612/t20261212_967904.htm"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Hainan_Exhibition_%26_Convention_Center_2025_12_29_-_01.jpg/960px-Hainan_Exhibition_%26_Convention_Center_2025_12_29_-_01.jpg",
+            "credit": "海南国际会展中心资料照：Anna Frodesiak / Wikimedia Commons，CC0 1.0"
+          },
+          "glossary": [
+            {
+              "term": "旅行商",
+              "type": "term",
+              "explanation": "指开发、组织或销售旅行产品的经营者，例如负责设计行程、联系当地服务商和组织客源的旅行社。700 余名是参会旅行商人数，不是入境游客人数。"
+            },
+            {
+              "term": "入境旅游",
+              "type": "term",
+              "explanation": "从主办地角度看，指境外旅客到境内旅行。它和境外展区展示的海外目的地不是同一个方向，后者也可供境内旅行商开发出境产品。"
+            }
+          ]
+        },
+        {
+          "headline": "东京府中展出邮票和邮筒，开幕周末可盖纪念日戳",
+          "summary": "东京府中市美术馆 12 月 12 日推出《邮政与美术》展，以邮政博物馆藏品为主，从明治时代绘画讲到战后艺术，展览持续至 2027 年 2 月 21 日。开幕周末还提供纪念日戳服务。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "府中市美术馆：展览",
+              "url": "https://www.city.fuchu.tokyo.jp/art/tenrankai/kikakuten/2026_Postal-Art.html"
+            },
+            {
+              "name": "府中市美术馆：邮戳活动",
+              "url": "https://www.city.fuchu.tokyo.jp/art/event_artstudio/events/tenrankai/tenrankai_2026/1212_PostalArt_event.html"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Former_Tonoi_Post_Office_Building_-_historic_post_box_and_entrance.jpg/960px-Former_Tonoi_Post_Office_Building_-_historic_post_box_and_entrance.jpg",
+            "credit": "日本一座旧邮局的红邮筒，非本展展品：Huugo / Wikimedia Commons，CC0 1.0"
+          },
+          "glossary": [
+            {
+              "term": "纪念日戳",
+              "type": "term",
+              "explanation": "这是为特定活动设计、带有日期的印记，不是另售的一张邮票。馆方公告写明，此次盖戳需持有 85 日元或以上的邮票，进入展厅前厅也需要观展票。"
+            },
+            {
+              "term": "邮政博物馆",
+              "type": "term",
+              "explanation": "日本邮政博物馆保存邮票、邮政器具和相关文献，能从通信史解释这些日用品。府中展览以其藏品为主，但举办地点是府中市美术馆。"
+            }
+          ]
+        },
+        {
+          "headline": "珀斯北郊开放公共水上中心，首个周末先让居民体验",
+          "summary": "澳大利亚珀斯北郊阿尔基莫斯的新水上休闲中心 12 月 12 日至 13 日先举行公众体验活动，14 日开始常规运营。中心靠近阿尔基莫斯车站，内有万纳鲁市首个公共 50 米泳池，以及儿童戏水设施和无障碍更衣设施。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "澳大利亚基础设施部门",
+              "url": "https://minister.infrastructure.gov.au/c-king/media-release/new-alkimos-aquatic-and-recreation-centre-officially-opened"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Alkimos_Beach_view_lower_W_1.jpg/960px-Alkimos_Beach_view_lower_W_1.jpg",
+            "credit": "阿尔基莫斯住宅区资料照，非泳池现场：Orderinchaos / Wikimedia Commons，CC BY-SA 4.0"
+          },
+          "glossary": [
+            {
+              "term": "50 米泳池",
+              "type": "term",
+              "explanation": "这里的 50 米指泳道两端之间的长度，也称长池。它和供幼儿戏水或教学的设施用途不同，新中心同时设置了这些空间。"
+            },
+            {
+              "term": "Changing Places 无障碍更衣设施",
+              "type": "term",
+              "explanation": "这种设施为需要照护者协助如厕或更衣的人提供空间与辅助设备。它比普通的无障碍卫生间更强调多人协助和转移所需的条件。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "凯尔特人94比84击败马刺，夺得NBA杯",
+          "summary": "北京时间12月12日，波士顿凯尔特人在印第安纳波利斯击败圣安东尼奥马刺，赢得本赛季NBA杯。保罗·乔治拿下22分，其中15分来自第四节；杰森·塔图姆得到14分、18个篮板，并当选杯赛最有价值球员。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "NBA官方赛后分析",
+              "url": "https://cdn-uat.nba.com/news/takeaways-celtics-spurs-emirates-nba-cup-championship"
+            },
+            {
+              "name": "NBA比赛数据",
+              "url": "https://www.nba.com/game/sas-vs-bos-0062600001"
+            },
+            {
+              "name": "照片授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Hinkle_Fieldhouse_-_01-2012.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Hinkle_Fieldhouse_-_01-2012.jpg",
+            "credit": "决赛场馆欣克尔球馆旧照，非本场实况；Richie Diesterheft，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "NBA杯",
+              "type": "term",
+              "explanation": "NBA杯是赛季中单独设立的杯赛，先分组再打淘汰赛。决赛不计入常规赛战绩，杯赛冠军也不是当季NBA总冠军。"
+            },
+            {
+              "term": "进攻篮板",
+              "type": "term",
+              "explanation": "投篮不中后，原进攻队抢回球，就是进攻篮板。凯尔特人本场以17比5领先这一数据，为自己多争取了二次进攻机会。"
+            }
+          ]
+        },
+        {
+          "headline": "岛田麻央在重庆夺冠，日本选手包揽花滑总决赛女单前三",
+          "summary": "12月12日，日本选手岛田麻央在重庆以247.42分夺得花样滑冰大奖赛总决赛成年组女单冠军。她的自由滑得到162.31分；同队的中井亚美和千叶百音分获银、铜牌。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "国际滑联正式成绩册",
+              "url": "https://results.isu.org/results/season2627/gpf2026/gpf2026_protocol.pdf#page=84"
+            },
+            {
+              "name": "国际滑联项目赛果",
+              "url": "https://results.isu.org/results/season2627/gpf2026/"
+            },
+            {
+              "name": "照片授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Maoshimada.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Maoshimada.jpg/960px-Maoshimada.jpg",
+            "credit": "岛田麻央在2022至2023赛季总决赛的资料照，非重庆现场；CammiBel，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "自由滑",
+              "type": "term",
+              "explanation": "花滑女单分短节目和自由滑，自由滑允许更长的表演时间和更多技术动作。最终排名看两段节目得分之和，不只看自由滑名次。"
+            },
+            {
+              "term": "成年组与青年组",
+              "type": "term",
+              "explanation": "大奖赛总决赛在同一地点举办成年组及青年组比赛，两组分别录取选手和计分。这里的前三名是成年组女单，日本队包揽的是该项目奖牌。"
+            }
+          ]
+        },
+        {
+          "headline": "马梅洛迪日落点球淘汰帕尔梅拉斯，将与巴黎圣日耳曼争冠",
+          "summary": "卡塔尔当地12月12日，南非马梅洛迪日落与巴西帕尔梅拉斯加时后仍是0比0，最终以5比4赢得点球大战。门将罗恩文·威廉姆斯扑出两球，日落队获得12月16日对阵巴黎圣日耳曼的洲际杯决赛资格。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "国际足联官方赛报",
+              "url": "https://www.fifa.com/en/articles/palmeiras-mamelodi-sundowns-match-report-highlights"
+            },
+            {
+              "name": "国际足联官方赛程",
+              "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/match-schedule-announced-qatar-2026"
+            },
+            {
+              "name": "照片授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Ronwen_Williams_AFCON2025Q_35.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Ronwen_Williams_AFCON2025Q_35.jpg/960px-Ronwen_Williams_AFCON2025Q_35.jpg",
+            "credit": "罗恩文·威廉姆斯代表南非出战的2024年资料照，非卡塔尔现场；Gadlee，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "点球大战",
+              "type": "term",
+              "explanation": "淘汰赛踢完加时仍未分胜负时，双方可通过轮流罚点球决定晋级者。点球大战的5比4单列，不把加时结束时的0比0改作5比4。"
+            },
+            {
+              "term": "洲际杯决赛席位",
+              "type": "term",
+              "explanation": "本届挑战杯胜者获得洲际杯决赛资格。巴黎圣日耳曼凭欧冠冠军身份直接进入决赛，无需参加挑战杯。"
+            }
+          ]
+        },
+        {
+          "headline": "新西兰早期齿鲸化石，为海豚回声定位演化提供线索",
+          "summary": "一项发表于《当代生物学》的研究在新西兰南岛北西岸辨认出约2600万至3000万年前的古齿鲸新种。研究人员分析化石耳部后推断，它可能还缺乏现代海豚回声定位所需的高频听觉。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "《当代生物学》论文",
+              "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01605-2"
+            },
+            {
+              "name": "研究报道及论文编号",
+              "url": "https://phys.org/news/2026-12-ancient-toothed-whale-fossil-reveals.html"
+            },
+            {
+              "name": "同属化石图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Olympicetus_thalassodon_skull_(3).png"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Olympicetus_thalassodon_skull_%283%29.png/960px-Olympicetus_thalassodon_skull_%283%29.png",
+            "credit": "同属的另一物种 Olympicetus thalassodon 头骨侧面图，不是本次新种标本；Jorge Velez-Juarbe，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "齿鲸",
+              "type": "term",
+              "explanation": "齿鲸是包括海豚、抹香鲸等在内的一类鲸类，与用鲸须滤食的须鲸不同。化石可帮助研究者比较这个类群早期和现代成员的感官差异。"
+            },
+            {
+              "term": "回声定位",
+              "type": "term",
+              "explanation": "动物发出声音，再从回声判断物体的位置和距离，这就是回声定位。化石耳部结构可以提示动物可能听到的频段，但不能直接重现它当时发出的声音。"
+            }
+          ]
+        },
+        {
+          "headline": "韦布在一颗超木星附近找到三颗候选卫星，尚待复核",
+          "summary": "最新一组《天体物理学杂志通讯》论文称，韦布望远镜在猎户座星云团监测年轻天体时，记录到STORM 58多次变暗。三颗绕行卫星是一种能解释观测的可能性；研究人员也记录到同一区域部分低质量天体出现耀发。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "候选卫星原论文",
+              "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aec1da/pdf"
+            },
+            {
+              "name": "猎户座监测项目原论文",
+              "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aec003/pdf"
+            },
+            {
+              "name": "NASA旧图与说明",
+              "url": "https://science.nasa.gov/asset/webb/orion-bar-collage-nircam-and-miri-images/"
+            }
+          ],
+          "image": {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2023/06/STScI-01H2TX9HDRY87KFD082A74YADF.jpg?fit=clip&h=900&w=1200",
+            "credit": "韦布拍摄的猎户座星云区域旧图，不是候选卫星照片；ESA/Webb、NASA、CSA、PDRs4ALL ERS Team、Mahdi Zamani。"
+          },
+          "glossary": [
+            {
+              "term": "候选系外卫星",
+              "type": "term",
+              "explanation": "绕太阳系外行星或行星级天体运行的卫星称为系外卫星。有规律的变暗可以由卫星经过造成，但还需更多观测排除其他解释。"
+            },
+            {
+              "term": "光变曲线",
+              "type": "term",
+              "explanation": "光变曲线记录天体的亮度随时间如何变化。亮度突然下降可能表示有物体经过其前方，而突然升高则可能是一次短暂耀发。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "《沧海琴声》在中国内地上映，用手绘动画讲述新加坡往事",
+          "summary": "动画长片《沧海琴声》于12月12日在中国内地上映。韩蕴光和劳尔·加西亚共同执导，以一把小提琴串起两位少年在战前新加坡的相识与离散。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "中国电影报",
+              "url": "https://weibo.com/2/detail/5374155639489684"
+            },
+            {
+              "name": "安纳西动画电影节",
+              "url": "https://www.annecyfestival.com/en/the-festival/official-selection/feature-films/2026-feature-films-official/the-violinist"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Shophouses_in_Chinatown_Singapore.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Shophouses_in_Chinatown_Singapore.jpg/960px-Shophouses_in_Chinatown_Singapore.jpg",
+            "credit": "新加坡牛车水店屋资料照，非电影画面；Red Eyes Black Dragon 92／维基共享资源；CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "term",
+              "term": "长片水晶奖",
+              "explanation": "这是法国安纳西国际动画电影节颁给主竞赛长片的最高奖。《沧海琴声》在2026年同时获得最佳原创配乐奖。"
+            },
+            {
+              "type": "term",
+              "term": "韩蕴光",
+              "explanation": "他是新加坡动画导演，也是《沧海琴声》的联合导演和编剧。他与劳尔·加西亚用手绘动画重现故事中的新加坡。"
+            }
+          ]
+        },
+        {
+          "headline": "爱莉安娜·格兰德上线《Eternal Sunshine》巡演现场专辑",
+          "summary": "爱莉安娜·格兰德的《the eternal sunshine tour live》12月12日上线Apple Music，由Republic Records发行。平台曲目页列出24首。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Apple Music／Republic Records",
+              "url": "https://music.apple.com/us/album/the-eternal-sunshine-tour-live/6839351321"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Ariana_Grande_Eternal_Sunshine_Tour_on_Stage.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Ariana_Grande_Eternal_Sunshine_Tour_on_Stage.jpg/960px-Ariana_Grande_Eternal_Sunshine_Tour_on_Stage.jpg",
+            "credit": "格兰德2026年7月布鲁克林巡演现场；Saturnmondays／维基共享资源；CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "term",
+              "term": "巡演现场专辑",
+              "explanation": "现场专辑以演唱会演出录音为主体，不同于在录音室重新录制的专辑。此版本以同名巡演为来源。"
+            },
+            {
+              "type": "term",
+              "term": "《Eternal Sunshine》",
+              "explanation": "这是格兰德2024年发行的录音室专辑，也是此次巡演的命名来源。12月推出的作品以巡演现场为主题，不是这张录音室专辑首次发行。"
+            }
+          ]
+        },
+        {
+          "headline": "弘前用35毫米胶片重映寺山修司《扔掉书本上街去》",
+          "summary": "日本弘前市公布，12月12日当地安排两场《扔掉书本上街去》胶片放映，下午场另设座谈。主演佐佐木英明与当地文笔家世良启列为出席者。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "弘前市",
+              "url": "https://souma.city.hirosaki.aomori.jp/jouhou/seido/ichipercent/2026-1130-1416-373.html"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Hanafuda%2C_texte_de_Shuji_Terayama_-_btv1b10602927c_%2826_of_39%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Hanafuda%2C_texte_de_Shuji_Terayama_-_btv1b10602927c_%2826_of_39%29.jpg/960px-Hanafuda%2C_texte_de_Shuji_Terayama_-_btv1b10602927c_%2826_of_39%29.jpg",
+            "credit": "寺山修司作品《花札》演出档案照，非本片剧照；Roger Pic／法国国家图书馆，作者释入公有领域。"
+          },
+          "glossary": [
+            {
+              "type": "term",
+              "term": "寺山修司",
+              "explanation": "他是日本诗人、戏剧家和电影导演，身兼本片的原作、编剧及导演。弘前将此次放映列入他的诞辰纪念活动。"
+            },
+            {
+              "type": "term",
+              "term": "35毫米胶片",
+              "explanation": "这里说的是放映画面所用的实体胶片规格，不是影像分辨率。重映使用胶片放映机，而不是用数字文件播放。"
+            }
+          ]
+        },
+        {
+          "headline": "WWE珀斯现场秀通过流媒体推向美国观众",
+          "summary": "WWE年度最后一场高级直播活动Wrestlepalooza于12月12日安排在澳大利亚珀斯RAC Arena。美区用户可用ESPN Unlimited观看，有相应订阅的Disney+用户也可在该应用内收看。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Disney+",
+              "url": "https://www.disneyplus.com/explore/articles/wwe-wrestlepalooza"
+            },
+            {
+              "name": "维基共享资源：图片与授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Perth_Arena%2C_seen_from_Central_Park%2C_January_2021.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Perth_Arena%2C_seen_from_Central_Park%2C_January_2021.jpg",
+            "credit": "珀斯RAC Arena资料照；Calistemon／维基共享资源；CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "term",
+              "term": "Wrestlepalooza",
+              "explanation": "这是WWE的职业摔角大型现场秀品牌，2025年在印第安纳波利斯首次举办。2026年这一场移到西澳大利亚珀斯。"
+            },
+            {
+              "type": "term",
+              "term": "高级直播活动",
+              "explanation": "这是WWE对部分大型直播节目的称呼，区别于定期播出的Raw和SmackDown。当地赛程将本场安排在这两档节目之间。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "托马斯·温茨洛瓦获胡安·马加里特国际诗歌奖",
+          "summary": "塞万提斯学院12月11日公布，立陶宛诗人托马斯·温茨洛瓦获第四届胡安·马加里特国际诗歌奖，表彰其诗歌生涯。颁奖计划在2027年上半年举行，他的诗已有高兴的中译本。",
+          "sources": [
+            {
+              "name": "塞万提斯学院",
+              "url": "https://cervantes.org/es/sobre-nosotros/sala-prensa/notas-prensa/poeta-lituano-tomas-venclova-galardonado-premio"
+            },
+            {
+              "name": "中国社会科学院大学：高兴译著",
+              "url": "https://sipe.ucass.edu.cn/info/1070/1892.htm"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Wislawa_Szymborska_and_Ko_Un_and_Tomas_Venclova_Cracow_Poland_October23_2009_Fot_Mariusz_Kubik_05.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Wislawa_Szymborska_and_Ko_Un_and_Tomas_Venclova_Cracow_Poland_October23_2009_Fot_Mariusz_Kubik_05.jpg/960px-Wislawa_Szymborska_and_Ko_Un_and_Tomas_Venclova_Cracow_Poland_October23_2009_Fot_Mariusz_Kubik_05.jpg",
+            "credit": "温茨洛瓦等人2009年在克拉科夫，非本次颁奖现场；Mariusz Kubik；维基共享资源，CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "托马斯·温茨洛瓦",
+              "type": "person",
+              "explanation": "他是立陶宛诗人和翻译家，曾在耶鲁大学教授俄罗斯和波兰文学。他的作品曾由米沃什译成波兰语、布罗茨基译成俄语。"
+            },
+            {
+              "term": "胡安·马加里特国际诗歌奖",
+              "type": "award",
+              "explanation": "这项年度奖表彰在国际上有影响的外国诗人的创作生涯，不为一本新诗集颁发。前三位得主是莎伦·奥尔兹、阿多尼斯和玛格丽特·阿特伍德。"
+            }
+          ],
+          "importance": "notable"
+        },
+        {
+          "headline": "歌野晶午《樱树抽芽时，想你》日文文库本将加印",
+          "summary": "文艺春秋12月12日宣布为歌野晶午这部推理小说的文春文库版加印，该版本累计发行超过100万册。小说2003年首次出版，文库版于2007年发行。",
+          "sources": [
+            {
+              "name": "文艺春秋发布稿",
+              "url": "https://prtimes.jp/main/html/rd/p/000001210.000043732.html"
+            },
+            {
+              "name": "成都图书馆：简体中文书目",
+              "url": "https://opac.cdclib.cn/opac/search?q=%28%E6%97%A5%29%E6%AD%8C%E9%87%8E%E6%99%B6%E5%8D%88%E8%91%97&searchWay=author"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Hirosaki_Castle_sakura_blossoms_%2852086568186%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hirosaki_Castle_sakura_blossoms_%2852086568186%29.jpg/960px-Hirosaki_Castle_sakura_blossoms_%2852086568186%29.jpg",
+            "credit": "日本弘前城樱花资料照，非书封；Raita Futo；维基共享资源，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "歌野晶午",
+              "type": "person",
+              "explanation": "他是日本推理小说家，这部作品获得第57届日本推理作家协会奖。他在本次公告中说，当初一度谢绝约稿，后来在编辑鼓励他不拘泥于本格框架后才接下。"
+            },
+            {
+              "term": "文春文库版",
+              "type": "term",
+              "explanation": "文库版是日本常见的小开本平装版本，可以在单行本推出几年后发行。这里的100万册仅是该文库版本累计发行，不能当成所有版本总销量。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "断金刀小说《丙丁神通》将以《冷盐水》推出纸书",
+          "summary": "漫娱图书12月11日公布两款纸书封面方案，一款以被水浸过的旧胶片表现港岛街景，另一款将金鱼放入邮票边框。最终封面和出版日期均未公布。",
+          "sources": [
+            {
+              "name": "漫娱图书官方原帖",
+              "url": "https://www.sina.cn/news/detail/5374981865214130.html"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:HK_CH_%E4%B8%AD%E7%92%B0_Central_%E5%BE%B7%E8%BC%94%E9%81%93%E4%B8%AD_Des_Voeux_Road_Central_tram_view_August_2025_N13P_09.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/HK_CH_%E4%B8%AD%E7%92%B0_Central_%E5%BE%B7%E8%BC%94%E9%81%93%E4%B8%AD_Des_Voeux_Road_Central_tram_view_August_2025_N13P_09.jpg/960px-HK_CH_%E4%B8%AD%E7%92%B0_Central_%E5%BE%B7%E8%BC%94%E9%81%93%E4%B8%AD_Des_Voeux_Road_Central_tram_view_August_2025_N13P_09.jpg",
+            "credit": "2025年香港中环街景资料照，非书封；HDISMMSY POON YAU；维基共享资源，CC0（https://creativecommons.org/publicdomain/zero/1.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "《冷盐水》",
+              "type": "term",
+              "explanation": "这是出版方为断金刀小说《丙丁神通》公布的纸书书名。作品以香港为背景，故事围绕麦秋宇和陈麟声两人的往事展开。"
+            },
+            {
+              "term": "封面方案",
+              "type": "concept",
+              "explanation": "封面方案是排版和印刷前的设计提案，这次两款都还不是最终书封。两款都用了金鱼，出版方解释这一意象来自人物的一段童年记忆。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "原创漫画《小渝之森》推出纸书预售",
+          "summary": "中信出版·墨狸12月11日公布 biubiu 的纸书签绘，并确认当天开启预售，尚未给出正式出版日期。漫画画的是一名上班族回到重庆老家后的乡间生活。",
+          "sources": [
+            {
+              "name": "中信出版·墨狸原帖",
+              "url": "https://www.sina.cn/news/detail/5374954205348510.html"
+            },
+            {
+              "name": "AOH 编辑部：作品背景",
+              "url": "https://www.sina.cn/news/detail/5296995490072144.html"
+            },
+            {
+              "name": "角川：比赛结果",
+              "url": "https://www.kadokawa.co.jp/topics/10820/"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Wulong%2C_Chongqing.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Wulong%2C_Chongqing.jpg/960px-Wulong%2C_Chongqing.jpg",
+            "credit": "重庆武隆风景资料照，非漫画所画地点；Mattximus；维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "biubiu",
+              "type": "person",
+              "explanation": "biubiu 是《小渝之森》的原创漫画作者，作品最初以竖向滚动的条漫形式连载。纸书出版由中信出版旗下墨狸品牌公布。"
+            },
+            {
+              "term": "角川国际原创条漫大赛",
+              "type": "award",
+              "explanation": "首届赛事按投稿语言分别评选，中文又分简体与繁体。《小渝之森》获简体中文组银奖，不是所有语言组的总奖。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "松本大洋时隔五年推出《昔日故事》新篇",
+          "summary": "小学馆12月11日确认，《昔日故事》（暂译）第四篇《爱的电影》（暂译）已随《Big Comic Superior》新一期发售。松本大洋还为这期杂志新绘了一张封面。",
+          "sources": [
+            {
+              "name": "小学馆漫画编辑部",
+              "url": "https://shogakukan-comic.jp/news/72115"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Shogakukan.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Shogakukan.jpg/960px-Shogakukan.jpg",
+            "credit": "小学馆东京总部资料照，非杂志封面；Akonnchiroll；维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "松本大洋",
+              "type": "person",
+              "explanation": "他是日本漫画家，这次在杂志中回归绘制此前已经连载过的系列。新篇的故事另署名「むかしのはなし研究所」，不能只用封面作者来说明文字构成。"
+            },
+            {
+              "term": "《Big Comic Superior》",
+              "type": "term",
+              "explanation": "这是小学馆出版的漫画杂志。第四篇是在最新一期杂志里发表，不是另行发行的单行本。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "石冢真一山岳救援漫画《岳》完全版将在中国引进",
+          "summary": "新星出版社12月11日宣布，计划于2027年引进石冢真一的《岳》完全版，采用大开本并完整呈现原连载彩页。具体发售日未公布。",
+          "sources": [
+            {
+              "name": "新星出版社官方原帖",
+              "url": "https://www.sina.cn/news/detail/5374880461621724.html"
+            },
+            {
+              "name": "小学馆：日本版第一卷",
+              "url": "https://shogakukan-comic.jp/book?isbn=9784098608140"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Morgenrot_of_Mount_Hotaka_from_Mount_Jii.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Morgenrot_of_Mount_Hotaka_from_Mount_Jii.jpg/960px-Morgenrot_of_Mount_Hotaka_from_Mount_Jii.jpg",
+            "credit": "日本飞驒山脉穗高岳资料照，非漫画书封；Alpsdake；维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "石冢真一",
+              "type": "person",
+              "explanation": "他是日本漫画家，作品包括写山岳救援的《岳》和以爵士乐为主题的《蓝色巨星》。《岳》的主人公岛崎三步以志愿者身份参加山难救援。"
+            },
+            {
+              "term": "完全版",
+              "type": "term",
+              "explanation": "这里指把旧作重新编排的版本，并不是石冢真一新写的续作。新星出版社公布的版本特点是大开本和保留连载彩页。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "约翰·康诺利十三篇怪奇小说将结集推出日译本",
+          "summary": "东京创元社将于12月25日出版爱尔兰作家约翰·康诺利的日文短篇选集《每个幽灵的每座坟墓》（暂译），由田内志文翻译。书中收十三篇，包括一座收留具象化小说人物的图书馆的创办故事。",
+          "sources": [
+            {
+              "name": "东京创元社图书资料",
+              "url": "https://www.tsogen.co.jp/sp/isbn/9784488011680"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:John_Connolly_%28escritor%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/John_Connolly_%28escritor%29.jpg/960px-John_Connolly_%28escritor%29.jpg",
+            "credit": "约翰·康诺利资料照；Esteban Navarro Soriano；维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "约翰·康诺利",
+              "type": "person",
+              "explanation": "他是爱尔兰作家，横跨犯罪小说、恐怖小说与奇幻文学。他的《失落之书》曾获美国图书馆协会亚历克斯奖。"
+            },
+            {
+              "term": "日文原创编选",
+              "type": "concept",
+              "explanation": "出版社把这本书称为日本原创编选的怪奇小说集，这指的是选篇组合，不是原作以日文写成。书中的篇目由田内志文翻译。"
+            }
+          ],
+          "importance": "routine"
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "法国歌手芭芭拉·普拉维，摄于2026年戛纳电影节。",
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:Barbara_Pravi_at_the_2026_Cannes_Film_Festival-69863_%28cropped%29.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Barbara_Pravi_at_the_2026_Cannes_Film_Festival-69863_%28cropped%29.jpg/960px-Barbara_Pravi_at_the_2026_Cannes_Film_Festival-69863_%28cropped%29.jpg",
+            "credit": "Harald Krichel／WikiPortraits；LeeGer 裁剪；维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "电影人阿库奥尔·德·马比奥尔，摄于2026年戛纳电影节。",
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:Akuol_De_Mabior_at_2026_Cannes_Film_Festival_01_%28cropped%29.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Akuol_De_Mabior_at_2026_Cannes_Film_Festival_01_%28cropped%29.jpg/960px-Akuol_De_Mabior_at_2026_Cannes_Film_Festival_01_%28cropped%29.jpg",
+            "credit": "Vbrunophotog／WikiPortraits；共享资源裁剪版；维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "英格兰坎布里亚郡的一只欧亚红松鼠，2026年资料照。",
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:Red_Squirrel_in_Cumbria_-_2026_2.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Red_Squirrel_in_Cumbria_-_2026_2.jpg/960px-Red_Squirrel_in_Cumbria_-_2026_2.jpg",
+            "credit": "Caroline Legg；维基共享资源，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "普通翠鸟，蓝色后背与橙色胸腹形成鲜明对比。",
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:Common_Kingfisher_Alcedo_atthis.jpg"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Common_Kingfisher_Alcedo_atthis.jpg/960px-Common_Kingfisher_Alcedo_atthis.jpg",
+            "credit": "Andreas Trepte；维基共享资源，CC BY-SA 2.5（https://creativecommons.org/licenses/by-sa/2.5/）。"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "芬兰赫尔辛基｜图书馆里补裤脚",
+        "paragraphs": [
+          "在赫尔辛基市中心，从议会大厦朝市民广场走，对面就是中央图书馆 Oodi。楼下是咖啡馆和可举行公共活动的空间，三楼是图书区。馆方把二楼留给比翻书更有声响的事：排练、录音、游戏和做东西。想安静坐一会儿，可以去阅览室，不必在机器旁边找座位。同一栋楼容许这些事同时发生。",
+          "比如裤脚开线，可以约城市工坊的缝纫机。馆方列出的设备还有锁边机，市民通过市政府的 Varaamo 系统查看空档、使用条件、材料和是否需要有效借书证；不是所有设备都按同一规则借。有人会把旧衣带来修，想扫描照片的人也有平板扫描仪，可处理底片、幻灯片和纸质照片。这些设备是平日可以预约的服务，不是节日演示。",
+          "上到三楼，孩子可以在书架间找到一道通向故事室的暗门。成人借阅区的基本馆藏语言是芬兰语、瑞典语和英语；馆方也特意留了一小批芬兰境内三种萨米语的童书和成人书。若架上没有想找的书，还可以去大赫尔辛基的 Helmet 联网馆藏下预约。图书馆并不能让人人都从此爱读书，但它把修衣、存照片、找一本少见语言的书都变成出门一趟能办的日常事。"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Central_Library_Oodi_in_Helsinki%2C_Finland%2C_2019_September.jpg/960px-Central_Library_Oodi_in_Helsinki%2C_Finland%2C_2019_September.jpg",
+            "credit": "Oodi 外观资料照；Eweis Yehia／赫尔辛基市博物馆；楼层与工坊资料 https://oodihelsinki.fi/en/facilities/floors/ 和 https://oodihelsinki.fi/en/services/urban-workshop/；维基共享资源，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Library_Oodi_3rd_floor_2019.jpg/960px-Library_Oodi_3rd_floor_2019.jpg",
+            "credit": "2019年 Oodi 三楼资料照；Vadelmavene；馆藏资料 https://oodihelsinki.fi/en/services/library-services/；维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          }
+        ]
+      }
+    }
+  ]
+}
