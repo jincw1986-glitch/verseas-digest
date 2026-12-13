@@ -68,17 +68,15 @@ final class DigestRepository: @unchecked Sendable {
     }
 
     func fetchIndex() async throws -> IssueIndex {
-        let data = try await fetchData(from: DigestConfig.remoteURL(relativePath: "index.json"))
-        let index = try decode(IssueIndex.self, from: data)
-        try store(data, to: cacheRoot.appendingPathComponent("index.json"))
+        let (index, data) = try await fetchJSON(IssueIndex.self, path: "index.json")
+        try? store(data, to: cacheRoot.appendingPathComponent("index.json"))
         return index
     }
 
     func fetchIssue(_ entry: IndexEntry) async throws -> DigestIssue {
-        let data = try await fetchData(from: DigestConfig.remoteURL(relativePath: entry.path))
-        let issue = try decode(DigestIssue.self, from: data)
+        let (issue, data) = try await fetchJSON(DigestIssue.self, path: entry.path)
         guard issue.date == entry.date else { throw DigestError.undecodable }
-        try store(data, to: issueCacheURL(date: entry.date))
+        try? store(data, to: issueCacheURL(date: entry.date))
         return issue
     }
 
@@ -328,10 +326,27 @@ final class DigestRepository: @unchecked Sendable {
         }
     }
 
-    private func fetchData(from url: URL) async throws -> Data {
+    private func fetchJSON<T: Decodable>(_ type: T.Type, path: String) async throws -> (T, Data) {
+        var raw = URLComponents(url: DigestConfig.remoteURL(relativePath: path), resolvingAgainstBaseURL: false)
+        raw?.queryItems = [URLQueryItem(name: "refresh", value: UUID().uuidString)]
+        do {
+            guard let url = raw?.url else { throw DigestError.undecodable }
+            let data = try await fetchData(from: url, timeout: 9)
+            return (try decode(type, from: data), data)
+        } catch {
+            try Task.checkCancellation()
+            guard let url = DigestConfig.contentsURL(relativePath: path) else { throw error }
+            let data = try await fetchData(from: url, timeout: 9, accept: "application/vnd.github.raw+json")
+            return (try decode(type, from: data), data)
+        }
+    }
+
+    private func fetchData(from url: URL, timeout: TimeInterval = 25, accept: String? = nil) async throws -> Data {
         var request = URLRequest(url: url)
         request.cachePolicy = .reloadIgnoringLocalCacheData
-        request.timeoutInterval = 25
+        request.timeoutInterval = timeout
+        request.setValue("no-cache", forHTTPHeaderField: "Cache-Control")
+        request.setValue(accept, forHTTPHeaderField: "Accept")
         let (data, response) = try await session.data(for: request)
         guard let http = response as? HTTPURLResponse else { throw DigestError.badStatus(-1) }
         guard (200..<300).contains(http.statusCode) else { throw DigestError.badStatus(http.statusCode) }

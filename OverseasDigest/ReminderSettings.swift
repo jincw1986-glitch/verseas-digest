@@ -4,8 +4,9 @@ import UserNotifications
 
 @MainActor
 final class ReminderSettings: ObservableObject {
-    static let requestID = "daily-digest-0800"
-    private let defaultsKey = "dailyReminderEnabled"
+    static let requestID = "daily-digest-0800-v2"
+    private static let oldRequestID = "daily-digest-0800"
+    private static let defaultsKey = "dailyReminderEnabled"
     private let center = UNUserNotificationCenter.current()
 
     @Published var isOn: Bool
@@ -14,7 +15,7 @@ final class ReminderSettings: ObservableObject {
     @Published var needsSystemSettings = false
 
     init() {
-        isOn = UserDefaults.standard.bool(forKey: defaultsKey)
+        isOn = UserDefaults.standard.bool(forKey: Self.defaultsKey)
     }
 
     func sync() async {
@@ -31,7 +32,7 @@ final class ReminderSettings: ObservableObject {
         if !isOn {
             statusMessage = "关闭时不会发出提醒。"
         } else if allowed {
-            statusMessage = "已设好。每天当地时间 8:00 会提示：今天的海外资讯简报已更新。"
+            statusMessage = nextFire == nil ? "提醒尚未排定。请关闭后重新打开试试。" : "已设好。每天当地时间 8:00 提醒你查看最新简报。"
         } else if settings.authorizationStatus == .denied {
             statusMessage = "通知权限已关闭。请到系统设置里允许“猫头鹰”发送通知。"
         } else {
@@ -41,9 +42,9 @@ final class ReminderSettings: ObservableObject {
 
     func setOn(_ on: Bool) async {
         if !on {
-            center.removePendingNotificationRequests(withIdentifiers: [Self.requestID])
+            center.removePendingNotificationRequests(withIdentifiers: [Self.requestID, Self.oldRequestID])
             isOn = false
-            UserDefaults.standard.set(false, forKey: defaultsKey)
+            UserDefaults.standard.set(false, forKey: Self.defaultsKey)
             nextFire = nil
             needsSystemSettings = false
             statusMessage = "每日提醒已关闭。"
@@ -60,9 +61,10 @@ final class ReminderSettings: ObservableObject {
             }
             settings = await center.notificationSettings()
         }
+        guard isOn else { return }
         guard Self.isAllowed(settings.authorizationStatus) else {
             isOn = false
-            UserDefaults.standard.set(false, forKey: defaultsKey)
+            UserDefaults.standard.set(false, forKey: Self.defaultsKey)
             needsSystemSettings = settings.authorizationStatus == .denied
             statusMessage = settings.authorizationStatus == .denied
                 ? "通知权限已关闭。请到系统设置里允许“猫头鹰”发送通知。"
@@ -71,28 +73,45 @@ final class ReminderSettings: ObservableObject {
         }
 
         await schedule()
-        UserDefaults.standard.set(true, forKey: defaultsKey)
+        guard isOn else { return }
+        UserDefaults.standard.set(true, forKey: Self.defaultsKey)
         needsSystemSettings = false
         let pending = await center.pendingNotificationRequests()
         nextFire = nextDate(in: pending)
-        statusMessage = "已设好。每天当地时间 8:00 会提示：今天的海外资讯简报已更新。"
+        statusMessage = nextFire == nil ? "提醒尚未排定。请关闭后重新打开试试。" : "已设好。每天当地时间 8:00 提醒你查看最新简报。"
     }
 
     private func schedule() async {
+        guard isOn else { return }
         var components = DateComponents()
         components.hour = 8
         components.minute = 0
         let content = UNMutableNotificationContent()
         content.title = "猫头鹰"
-        content.body = "今天的海外资讯简报已更新"
+        content.body = "打开猫头鹰，查看最新简报。"
         content.sound = .default
         let trigger = UNCalendarNotificationTrigger(dateMatching: components, repeats: true)
         let request = UNNotificationRequest(identifier: Self.requestID, content: content, trigger: trigger)
         do {
             try await center.add(request)
+            center.removePendingNotificationRequests(withIdentifiers: [Self.oldRequestID])
+            if !isOn { center.removePendingNotificationRequests(withIdentifiers: [Self.requestID]) }
         } catch {
             // 添加失败时保持静默，调用方仍会检查待发送列表。
         }
+    }
+
+    static func notifyOfUpdate(date: String) async {
+        guard UserDefaults.standard.bool(forKey: defaultsKey) else { return }
+        let center = UNUserNotificationCenter.current()
+        let settings = await center.notificationSettings()
+        guard !Task.isCancelled, isAllowed(settings.authorizationStatus),
+              UserDefaults.standard.bool(forKey: defaultsKey) else { return }
+        let content = UNMutableNotificationContent()
+        content.title = "猫头鹰简报已更新"
+        content.body = ChineseDate.string(from: date)
+        content.sound = .default
+        try? await center.add(UNNotificationRequest(identifier: "digest-update-\(date)", content: content, trigger: nil))
     }
 
     private func nextDate(in requests: [UNNotificationRequest]) -> Date? {

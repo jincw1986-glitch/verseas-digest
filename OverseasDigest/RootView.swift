@@ -3,6 +3,7 @@ import SwiftUI
 struct RootView: View {
     @EnvironmentObject private var model: DigestModel
     @EnvironmentObject private var reminders: ReminderSettings
+    @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
         TabView {
@@ -27,7 +28,8 @@ struct RootView: View {
                 Label("设置", systemImage: "gearshape")
             }
         }
-        .task {
+        .task(id: scenePhase) {
+            guard scenePhase == .active else { return }
             await reminders.sync()
             await model.refresh()
         }
