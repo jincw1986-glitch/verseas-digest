@@ -1,0 +1,1366 @@
+{
+  "date": "2026-12-15",
+  "title": "2026年12月15日 · 海外资讯简报",
+  "sections": [
+    {
+      "name": "每日一图",
+      "photo": {
+        "title": "一堂古埃及史课的合影",
+        "interpretation": "画面里是一间摆着成排课桌的教室。美国国会图书馆的目录说明，这张照片拍于约1899至1900年，地点是弗吉尼亚州的汉普顿学院，学生正在上古代史课，学习埃及。\n\n摄影师弗朗西丝·本杰明·约翰斯顿拍过一组汉普顿学院的课堂和校园生活照片。这张里既有非裔美国学生，也有美国原住民学生，原档案特意记下了这一点。\n\n题注保留了课程主题，没有记录老师讲到埃及史的哪一节。除开题注，照片还能让我们看到当时的教室和学生如何坐成数排。",
+        "image": {
+          "url": "https://cdn.loc.gov/service/pnp/cph/3b00000/3b06000/3b06900/3b06960v.jpg",
+          "credit": "弗朗西丝·本杰明·约翰斯顿，约1899至1900年，美国国会图书馆版画与照片部藏，cph 3b06960；无已知出版限制。"
+        },
+        "sources": [
+          {
+            "name": "美国国会图书馆档案",
+            "url": "https://www.loc.gov/item/2001703810/"
+          },
+          {
+            "name": "收藏权利说明",
+            "url": "https://www.loc.gov/rr/print/res/279_john.html"
+          }
+        ]
+      }
+    },
+    {
+      "name": "国际政治与时事",
+      "items": [
+        {
+          "headline": "甘肃会宁5.8级地震已致甘宁两地62人遇难",
+          "summary": "中国地震台网测定，12月14日甘肃白银会宁县发生5.8级地震，截至当天17时20分许，甘肃60人、宁夏2人遇难，甘肃随后在发布会通报142人受伤。应急管理部称，截至21时30分，已有1.3万件中央救灾物资运抵两地并陆续发放。",
+          "importance": "major",
+          "sources": [
+            {
+              "name": "应急管理部转引中国地震台网：震中、震级和初始应急响应",
+              "url": "https://www.mem.gov.cn/xw/yjyw/202612/t20261214_742516.shtml"
+            },
+            {
+              "name": "甘肃省地震局：震源深度及距周边城镇距离",
+              "url": "https://www.gsdzj.gov.cn/info/1026/30715.htm"
+            },
+            {
+              "name": "甘肃地震新闻发布会实录：甘肃142人受伤",
+              "url": "https://gansu.gansudaily.com.cn/system/2026/12/14/031472971.shtml"
+            },
+            {
+              "name": "新华社据甘肃、宁夏有关部门：两地62人遇难",
+              "url": "https://www.xinhuanet.com/politics/20261214/778003158ad444fc992cd0c4a71494fa/c.html"
+            },
+            {
+              "name": "应急管理部：中央救灾物资到达",
+              "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261214_742697.shtml"
+            },
+            {
+              "name": "维基共享资源：会宁会师门资料照及许可",
+              "url": "https://commons.wikimedia.org/wiki/File:%E4%BC%9A%E5%B8%88%E9%97%A8.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/%E4%BC%9A%E5%B8%88%E9%97%A8.jpg/960px-%E4%BC%9A%E5%B8%88%E9%97%A8.jpg",
+            "credit": "甘肃会宁会师门资料照，非震后画面；DarthVachel／维基共享资源，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "震源深度",
+              "type": "term",
+              "explanation": "这是地震起始位置到地表的垂直距离，与衡量地震规模的震级是两回事。中国地震台网给出本次深度为10公里，甘肃省地震局指震中距会宁县城约31公里。"
+            },
+            {
+              "term": "国家自然灾害救助应急响应",
+              "type": "concept",
+              "explanation": "这是组织受灾群众转移安置和保障食物、住所等生活救助的机制，与专门负责地震抢险的响应不完全相同。此次中央调拨物资包括棉帐篷、火炉和防寒服，服务于甘肃、宁夏两地安置。"
+            }
+          ]
+        },
+        {
+          "headline": "俄乌确认三个假日停火时段，执行细节仍待落实",
+          "summary": "俄罗斯国防部12月14日确认，俄方将在圣诞节、跨年和儒略历圣诞节各停火两天，其中12月下旬的圣诞停火是新增确认的一段。乌方同日确认三个停火时段已谈妥，同时表示具体执行仍待协商；停火尚未生效，也不是长期协议。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "乌克兰总统府：三段停火与执行细节",
+              "url": "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821"
+            },
+            {
+              "name": "俄罗斯驻爱尔兰使馆转发国防部公告：三段停火安排",
+              "url": "https://t.me/russiainireland/3647"
+            },
+            {
+              "name": "白宫：峰会开幕发言",
+              "url": "https://www.youtube.com/watch?v=5fVWcERxPSQ"
+            },
+            {
+              "name": "路透社：俄罗斯国防部确认",
+              "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
+            },
+            {
+              "name": "维基共享资源：爱尔兰议会资料照及许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Address_by_President_of_Ukraine_H.E._Volodymyr_Oleksandrovych_Zelenskyy_-_54961307624.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Address_by_President_of_Ukraine_H.E._Volodymyr_Oleksandrovych_Zelenskyy_-_54961307624.jpg/960px-Address_by_President_of_Ukraine_H.E._Volodymyr_Oleksandrovych_Zelenskyy_-_54961307624.jpg",
+            "credit": "泽连斯基2025年在爱尔兰议会发言，资料照，非此次宣布现场；爱尔兰议会／维基共享资源，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "限时停火",
+              "type": "concept",
+              "explanation": "限时停火只在约定范围和时段内暂停交火，不等于和平协议，也不自动延续。此次三段安排彼此分开，是否执行要看后续协调和各方行动。"
+            },
+            {
+              "term": "儒略历圣诞节",
+              "type": "term",
+              "explanation": "一些沿用儒略历安排宗教节庆的教会，把旧历十二月二十五日作为圣诞节。这个日期在现在通行的公历里是翌年一月七日，因此这次安排同时涉及两个公历日期不同的圣诞节。"
+            }
+          ]
+        },
+        {
+          "headline": "迈阿密二十国集团峰会开幕，首场讨论聚焦增长与监管",
+          "summary": "二十国集团峰会12月14日在佛罗里达州多拉尔开幕，首场会议讨论经济增长与监管政策，中国提出加强政策协调、保持产业链和供应链畅通。与会方还将讨论人工智能，截稿时未见峰会联合宣言。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "白宫：峰会开幕发言",
+              "url": "https://www.youtube.com/watch?v=5fVWcERxPSQ"
+            },
+            {
+              "name": "新华社：首场会议中方发言全文",
+              "url": "https://english.news.cn/20261215/d33fd81c8c4d40e8ac842c1a9475370f/c.html"
+            },
+            {
+              "name": "欧盟理事会：两天会期及议题",
+              "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+            },
+            {
+              "name": "维基共享资源：场地资料照及许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Trump_National_Doral.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Trump_National_Doral.jpg/960px-Trump_National_Doral.jpg",
+            "credit": "多拉尔度假设施资料照，非本次会场画面；Albert Boneta／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "二十国集团",
+              "type": "org",
+              "explanation": "这一国际经济协调论坛的正式成员包括十九国、欧盟和非洲联盟。首脑峰会由轮值主席方主办，各方在会上提出政策立场，并不表示它们已经达成一致。"
+            },
+            {
+              "term": "监管政策现代化",
+              "type": "concept",
+              "explanation": "这类议题讨论是否以及怎样调整现有规则、审批和执行流程，使其适合新的技术和经营方式。会议上的发言本身不会改变各地法律，具体措施仍由各自主管机构决定。"
+            }
+          ]
+        },
+        {
+          "headline": "美国延续涉埃博拉入境限制，刚果（金）累计报告逾1.3万例",
+          "summary": "美国《联邦公报》12月14日刊登疾控中心延续入境限制的命令，针对过去21天到过刚果（金）、乌干达或南苏丹的部分非美国公民，设有豁免，命令自10日起适用30天。美国疾控中心同日更新的图表显示，截至13日刚果（金）累计报告已超过1.3万例。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "美国联邦公报：限制措施、期限及豁免",
+              "url": "https://public-inspection.federalregister.gov/2026-25288.pdf"
+            },
+            {
+              "name": "美国疾控中心：疫情更新及累计报告图表",
+              "url": "https://portugues.cdc.gov/ebola/situation-summary/index.html"
+            },
+            {
+              "name": "维基共享资源：金沙萨资料照及许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Kinshasa_Congo.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Kinshasa_Congo.jpg/960px-Kinshasa_Congo.jpg",
+            "credit": "刚果（金）首都金沙萨2007年资料照，非疫情现场；Irene2005／维基共享资源，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "累计报告病例",
+              "type": "term",
+              "explanation": "累计数把此前已经报告的病例计入总量，并不代表这些病例都是当天发生的。疾控中心此图按报告日整理，最新一批数据截至12月13日。"
+            },
+            {
+              "term": "基于旅行史的入境限制",
+              "type": "term",
+              "explanation": "命令根据最近到过哪些地方判断适用范围，而不只是看旅客来自哪个国家。美国公民不在该命令适用范围内，也列出了可走公共卫生评估等程序的例外。"
+            }
+          ]
+        },
+        {
+          "headline": "以色列政府批准成立国家调查委员会",
+          "summary": "以色列内阁12月14日批准成立国家调查委员会，审查此前哈马斯袭击所涉及的政策和安全失误。委员会拟由五名成员组成，由最高法院院长依法律任命；政府此次作出的是设立决定，并未公布调查结论。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "以色列外交部：政府批准设立国家调查委员会",
+              "url": "https://www.gov.il/en/departments/topics/state"
+            },
+            {
+              "name": "以色列总理办公室：内阁会议发言",
+              "url": "https://www.youtube.com/watch?v=LYY5TWgfBGE"
+            },
+            {
+              "name": "美联社：设立决定与成员任命",
+              "url": "https://apnews.com/article/679d844b65bd7cd4eee5a5364dcd658c"
+            },
+            {
+              "name": "维基共享资源：最高法院资料照及许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Israel_Supreme_Court.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Israel_Supreme_Court.jpg/960px-Israel_Supreme_Court.jpg",
+            "credit": "耶路撒冷最高法院，2009年资料照，非内阁会议现场；israeltourism／维基共享资源，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "国家调查委员会",
+              "type": "org",
+              "explanation": "这是以色列依据专门法律成立的调查机构，不是普通内阁工作小组。政府可以设定调查范围，调查委员会负责取证并提出报告，不能把批准设立当成已完成责任认定。"
+            },
+            {
+              "term": "最高法院院长",
+              "type": "term",
+              "explanation": "在这一设立程序中，最高法院院长负责指定调查委员会主席及其他成员。任命角色不同于主导此案审理，也不表示政府已经认可任何调查结果。"
+            }
+          ]
+        },
+        {
+          "headline": "亚马孙原住民领袖拉奥尼去世，终年94岁",
+          "summary": "巴西原住民事务部确认，卡亚波族领袖拉奥尼·梅图克蒂雷12月14日在马托格罗索州去世，终年94岁。他长期为亚马孙森林保护和原住民土地确权奔走，曾与音乐人斯汀发起国际倡议；他晚年支持的一宗领地认定11月已获巴西司法部确认，但实地划界等手续还没完成。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "巴西原住民事务部：逝世消息及贡献",
+              "url": "https://www.gov.br/povosindigenas/pt-br/nota-de-pesar"
+            },
+            {
+              "name": "拉奥尼研究所：生平及领地程序",
+              "url": "https://institutoraoni.org.br/ropni-metyktire-cacique-raoni-a-sabedoria-de-uma-vida-a-servico-da-terra/"
+            },
+            {
+              "name": "维基共享资源：拉奥尼资料照及许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Defensor_ambiental_Raoni_Metuktire_durante_COP30,_Brasil,_2025.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Defensor_ambiental_Raoni_Metuktire_durante_COP30%2C_Brasil%2C_2025.jpg/960px-Defensor_ambiental_Raoni_Metuktire_durante_COP30%2C_Brasil%2C_2025.jpg",
+            "credit": "拉奥尼出席2025年巴西气候大会，资料照；Centro de la Mujer Peruana Flora Tristán／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "卡亚波族",
+              "type": "term",
+              "explanation": "卡亚波族是巴西亚马孙地区的原住民族群，自称梅本戈克雷。拉奥尼是其中一位领袖，并不代表亚马孙地区所有原住民族。"
+            },
+            {
+              "term": "原住民领地划界",
+              "type": "concept",
+              "explanation": "在巴西，政府承认一片土地属于原住民领地，与实际标定边界及最终批准是不同步骤。拉奥尼长期争取的一处领地虽已获得司法部认定，但之后仍需完成实地划界等法定手续。"
+            }
+          ]
+        },
+        {
+          "headline": "欧盟建立针对境外跨国有组织犯罪的新制裁框架",
+          "summary": "欧盟理事会12月14日通过新框架，可针对从欧盟境外从事人口贩运、偷运移民或贩毒等、危及欧盟安全的个人或机构实施限制。措施包括冻结资金、禁止向被列名者提供资金，以及对个人实施入境禁令；本次尚未列名任何个人或机构。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "欧盟理事会：框架及限制措施",
+              "url": "https://www.consilium.europa.eu/sv/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/"
+            },
+            {
+              "name": "欧盟爱尔兰轮值主席国：外长理事会结果",
+              "url": "https://irish-presidency.consilium.europa.eu/en/news/results-of-the-foreign-affairs-council-14-december-2026/"
+            },
+            {
+              "name": "维基共享资源：贝尔莱蒙大厦资料照及许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Berlaymont_EU_Building-Brussels.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Berlaymont_EU_Building-Brussels.jpg/960px-Berlaymont_EU_Building-Brussels.jpg",
+            "credit": "布鲁塞尔欧盟委员会总部资料照，非12月14日会议现场；Acediscovery／维基共享资源，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "列名",
+              "type": "term",
+              "explanation": "列名是把特定个人或机构纳入制裁名单，从而让框架里规定的限制实际适用。此次通过的是可以使用的法律工具，并不意味着此前未被列名的个人或机构已经被冻结资金。"
+            },
+            {
+              "term": "冻结资金",
+              "type": "term",
+              "explanation": "冻结会限制资金移动或使用，并不自动转移财产所有权。新框架还禁止欧盟境内个人和机构向名单上的对象直接或间接提供资金。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济与市场",
+      "items": [
+        {
+          "headline": "美印临时贸易谈判实质结束，最终文本尚待签署",
+          "summary": "印度商工部称，美印临时双边贸易协定谈判已实质完成，印度纺织服装、皮革鞋品等有望获得美国关税优惠，印度则保留乳品、禽肉等进口敏感品类保护。印方明确，最终文本还要签署，并完成国内法律程序后才会生效。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "印度商工部：临时贸易安排、涉及品类与生效条件",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349658&lang=1&reg=48"
+            },
+            {
+              "name": "中国商务部：中美对等降税框架和程序",
+              "url": "https://www.mofcom.gov.cn/xwfb/rcxwfb/art/2026/art_7f879be341ec4137a22f6d0360a5a291.html"
+            },
+            {
+              "name": "维基共享资源：印度尼赫鲁港资料照及许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_Trust_Port.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Jawaharlal_Nehru_Trust_Port.jpg",
+            "credit": "新孟买贾瓦哈拉尔·尼赫鲁港资料照，非签署现场；Jaxer／维基共享资源，CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "临时双边贸易协定",
+              "type": "term",
+              "explanation": "这是两国先就一部分商品待遇和贸易安排达成的协议，并不代表所有双边事项均已谈妥。所谓实质完成指关键条款已有结果，不等于海关今天已经执行新税率。"
+            },
+            {
+              "term": "关税配额",
+              "type": "term",
+              "explanation": "有些关税优惠只适用于一定数量或金额以内的进口，超出配额部分通常适用其他税率。印度公告说美国将对印度汽车零件提供优惠关税配额，但不能据此假定所有这类零件都享受一样的税率。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国商务部9月公布的中美对等降税框架同样区分谈判达成共识和完成国内程序后实际降税，并列出双方各自适用的商品清单。两项安排涉及不同国家和产品，印度享有的优惠不能直接套到中国同类商品，也不宜只比较新闻里的一个平均税率。"
+            }
+          ]
+        },
+        {
+          "headline": "美越签署贸易谈判联合声明，正式协定仍待签",
+          "importance": "notable",
+          "summary": "美越12月14日在佛州多拉尔签署联合声明，确认互惠贸易谈判已基本谈妥，双方将启动各自国内程序，为协定正式签署和生效作准备。白宫称，待协定定稿，越方将取消对几乎所有美国工业品和农产品的关税；联合声明未列美方最终税率、商品清单或生效日期。",
+          "sources": [
+            {
+              "name": "白宫：12月14日美越签署的联合声明",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
+            },
+            {
+              "name": "白宫：尚待定稿的越方准入和减税承诺",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
+            },
+            {
+              "name": "中国商务部：中国与越南共同实施RCEP",
+              "url": "https://www.mofcom.gov.cn/zwjg/scdy/yz/art/2022/art_94266d4fa4ad4012aa87960aa7200566.html"
+            },
+            {
+              "name": "中国海关总署：RCEP原产地管理办法",
+              "url": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=101347"
+            },
+            {
+              "name": "维基共享资源：图片与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:07-HAIPHONG_PORT.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/07-HAIPHONG_PORT.jpg/960px-07-HAIPHONG_PORT.jpg",
+            "credit": "资料图：越南海防港，并非签署现场。HoangTuanAnh 摄，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "联合声明与正式协定",
+              "type": "term",
+              "explanation": "本次签署的是确认谈判已有实质成果的声明，声明本身又明确要求双方为正式协定完成国内程序。货物何时能按新税率清关，要等正式文本、实施日和适用范围公布。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国和越南已经共同实施RCEP，协定优惠按税号、减让表及原产地条件确定。中国商品即使经越南转运，也不能仅凭途经地判断原产地；对美国的具体待遇还要看美方规则和最终美越文本。"
+            }
+          ]
+        },
+        {
+          "headline": "甲骨文季度云收入增80%，预计财年下半年自由现金流仍为负",
+          "importance": "notable",
+          "summary": "甲骨文12月14日公布2027财年第二季收入221亿美元、同比增38%；云业务收入143亿美元、增80%，其中云基础设施收入100亿美元、增146%。公司表示，当季新签云基础设施合同共420亿美元；按资本开支、预付款及供应商融资的预期节奏，财年下半年自由现金流预计约为负50亿美元。",
+          "sources": [
+            {
+              "name": "甲骨文投资者关系：季度财报与现金流指引",
+              "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+            },
+            {
+              "name": "中国国家统计局：10月服务业生产指数",
+              "url": "https://www.stats.gov.cn/sj/xwfbh/fbhwd/202611/t20261116_1965844.html"
+            },
+            {
+              "name": "维基共享资源：图片与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Oracle_headquarters.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Oracle_headquarters.jpg",
+            "credit": "资料图：甲骨文在美国加州红木城的原总部，不是得州新数据中心。Peter Kaminski 摄，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "自由现金流",
+              "type": "term",
+              "explanation": "经营活动产生的现金减去资本开支，可以看出企业经营所得是否够应付当期投资。企业即使收入上升，大规模添置服务器或建设机房也可能让自由现金流为负；这里的负50亿美元是甲骨文对未来半年的估计。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国国家统计局公布，2026年10月信息传输、软件和信息技术服务业生产指数同比增9.2%。这是剔除价格因素后的行业产出指标，涵盖范围远大于云服务，不能与甲骨文单家公司以美元计的云营收增幅直接相比。"
+            }
+          ]
+        },
+        {
+          "headline": "加拿大11月通胀降至2.4%，汽油涨幅收窄",
+          "importance": "notable",
+          "summary": "加拿大统计局12月14日公布，11月消费者物价指数同比涨2.4%，低于10月的3.1%，主要因为汽油同比涨幅从30.9%收窄到11.1%。11月总指数季调后环比跌0.3%，统计局从本月起停止发布CPI-common核心通胀指标。",
+          "sources": [
+            {
+              "name": "加拿大统计局：11月CPI与核心指标变更",
+              "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
+            },
+            {
+              "name": "中国国家统计局：11月CPI、核心CPI和汽油价格",
+              "url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261209_1966047.html"
+            },
+            {
+              "name": "维基共享资源：图片与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Bank_of_Canada_Facade.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bank_of_Canada_Facade.jpg/960px-Bank_of_Canada_Facade.jpg",
+            "credit": "资料图：加拿大央行渥太华总部立面，非统计发布现场。方畢可 摄，CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "CPI-common",
+              "type": "term",
+              "explanation": "这一指标曾试图估算加拿大不同消费项目价格共同变动的部分，用来观察底层通胀。本月加拿大统计局停发的是这项估计，不是总CPI，也不是取消所有核心通胀指标。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国国家统计局公布，2026年11月全国CPI同比涨0.6%，与加拿大均是同月全国总CPI同比，但各自消费篮子不同。中国同期汽油价格同比涨23.7%，涨幅比10月扩大1.3个百分点，与加拿大的涨幅收窄方向不同。"
+            }
+          ]
+        },
+        {
+          "headline": "日本央行短观：大企业制造业景气升至正27",
+          "importance": "routine",
+          "summary": "日本央行12月14日公布短观调查，大型制造企业景气判断指数由9月的正24升至正27，大型非制造企业则由正35升至正36。受访大企业对2027年3月的制造业景气判断为正23，低于本期实际值；短观是企业调查，不是产出数据或利率决定。",
+          "sources": [
+            {
+              "name": "日本央行：12月短观调查明细",
+              "url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm"
+            },
+            {
+              "name": "中国国家统计局：11月制造业PMI",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+            },
+            {
+              "name": "维基共享资源：图片与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Head_Office_-_Main_building_from_south.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Bank_of_Japan_Head_Office_-_Main_building_from_south.jpg/960px-Bank_of_Japan_Head_Office_-_Main_building_from_south.jpg",
+            "credit": "资料图：日本央行东京本店。Hohoho 摄，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "短观景气判断指数",
+              "type": "term",
+              "explanation": "日本央行的季度调查问企业眼下经营形势是好、一般还是差。指数以认为好的企业占比减去认为差的企业占比，正27不是产量增长27%。"
+            },
+            {
+              "term": "中国对照",
+              "type": "concept",
+              "explanation": "中国国家统计局11月制造业PMI为49.4，大型企业为50.5。中国PMI是衡量月度经营变化的扩散指数，以50为分界；日本短观用正负评价占比之差，以0为分界，不能把两个数字相减。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科技与人工智能",
+      "items": [
+        {
+          "headline": "DeepSeek更新Flash模型，披露与华为昇腾芯片混合训练",
+          "importance": "notable",
+          "summary": "DeepSeek于12月14日上线V4.1-Flash-1214，网页、App和API同步换用新版，模型权重也已公开。公司披露训练混用了英伟达芯片和华为昇腾950DT，但未公布两者分别承担的比例。",
+          "sources": [
+            {
+              "name": "DeepSeek｜12月14日发布公告",
+              "url": "https://api-docs.deepseek.com/news/news261214/"
+            },
+            {
+              "name": "DeepSeek｜官方更新日志",
+              "url": "https://api-docs.deepseek.com/updates/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/HuaweiShenzhen.jpg/960px-HuaweiShenzhen.jpg",
+            "credit": "资料照：华为深圳办公楼，非训练现场；Raysonho / Wikimedia Commons，CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "混合硬件训练",
+              "type": "concept",
+              "explanation": "模型训练使用不同加速芯片时，需要分别适配算子、通信和计算框架。厂商披露使用两类芯片，不代表两类芯片的用量、训练份额或性能相同。"
+            },
+            {
+              "term": "模型权重",
+              "type": "concept",
+              "explanation": "权重是训练得到的一组数值，决定模型如何处理输入。开放权重允许其他人在符合许可的硬件和软件环境中运行模型，但不等于公开训练数据或全部训练步骤。"
+            }
+          ]
+        },
+        {
+          "headline": "苹果更新27.3，部分Apple Intelligence功能在中国大陆开放",
+          "importance": "notable",
+          "summary": "苹果12月14日推出27.3系统，在支持的中国大陆设备上开放简体中文和英文的写作工具、通知摘要等功能，用户也可选择接入通义千问。国际版Siri AI同日新增繁体中文等四种语言，仍处于测试阶段，不等于大陆开放了同一套功能。",
+          "sources": [
+            {
+              "name": "苹果｜12月14日系统更新公告",
+              "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+            },
+            {
+              "name": "苹果支持：中国大陆功能清单与条件",
+              "url": "https://support.apple.com/en-us/127035"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Apple_Park_aerial_view%2C_June_2024.jpg/960px-Apple_Park_aerial_view%2C_June_2024.jpg",
+            "credit": "资料照：苹果园区，非更新界面；Nils Huenerfuerst / Wikimedia Commons，CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "Apple Intelligence",
+              "type": "term",
+              "explanation": "这是苹果写作工具、照片处理和摘要等功能的总称，并不等于新版Siri AI。苹果在中国大陆另行公布可用功能，要求支持的设备、对应系统版本及简体中文或英文设置。"
+            },
+            {
+              "term": "通义千问",
+              "type": "term",
+              "explanation": "这是阿里巴巴开发的模型系列。苹果说，中国大陆用户可以选择把它接入Siri、写作工具和视觉智能，并非更新后默认启用。"
+            }
+          ]
+        },
+        {
+          "headline": "亚马逊云与新加坡签署谅解备忘录，拟增加100兆瓦数据中心容量",
+          "importance": "routine",
+          "summary": "亚马逊云服务与新加坡经济发展局12月14日签署谅解备忘录，讨论分配100兆瓦新增数据中心容量。双方仍在谈分配条款，未宣布新容量已获批或投入使用。",
+          "sources": [
+            {
+              "name": "亚马逊新闻中心｜AWS与新加坡经济发展局联合事项公告",
+              "url": "https://press.aboutamazon.com/aws/2026/12/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Amazon_AWS_us-west-2_morrow_east_AZ_01.jpg/960px-Amazon_AWS_us-west-2_morrow_east_AZ_01.jpg",
+            "credit": "资料照：美国俄勒冈州AWS机房，并非新加坡拟议扩容地点；Tedder / Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "兆瓦（MW）",
+              "type": "term",
+              "explanation": "兆瓦是功率单位，100兆瓦等于10万千瓦。数据中心公告用它描述可承载的电力规模，不是全年耗电量，也不能直接换算成服务器数量。"
+            },
+            {
+              "term": "新生水（NEWater）",
+              "type": "term",
+              "explanation": "这是新加坡对经过深度净化的再生水的称呼，可用于部分工业用途。AWS表示其在当地用这种水冷却机房，以减少冷却对可饮用淡水的需求。"
+            }
+          ]
+        },
+        {
+          "headline": "美国跨党派参议员要求商务部加强先进AI芯片出口监管",
+          "importance": "routine",
+          "summary": "美国参议院银行委员会四名成员12月14日公开联署，要求商务部长卢特尼克防止先进AI芯片被转售至未经批准的目的地。委员会安排他12月17日作证，信函本身不是新规。",
+          "sources": [
+            {
+              "name": "美国参议院银行委员会｜跨党派公开信",
+              "url": "https://www.banking.senate.gov/newsroom/minority/ahead-of-public-testimony-bipartisan-banking-committee-members-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/"
+            },
+            {
+              "name": "美国参议院银行委员会｜12月17日听证说明",
+              "url": "https://www.banking.senate.gov/newsroom/minority/ahead-of-lutnick-testimony-warren-seeks-complete-information-from-commerce-about-licenses-authorizing-the-export-of-advanced-ai-chips-to-china/"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hart_Senate_Office_Building_Hearing_Room.jpg/960px-Hart_Senate_Office_Building_Hearing_Room.jpg",
+            "credit": "资料照：美国参议院办公楼听证室，非本次发函或听证现场；Architect of the Capitol / Wikimedia Commons，美国公共领域。"
+          },
+          "glossary": [
+            {
+              "term": "国会监督听证",
+              "type": "concept",
+              "explanation": "国会委员会可让政府官员陈述政策并回答问题，以检查行政部门是否落实法律。听证本身不改变已经生效的出口规则。"
+            },
+            {
+              "term": "出口许可",
+              "type": "concept",
+              "explanation": "部分受管制商品在出口前须取得主管机关许可，机关会考察目的地、最终用户和用途。获准出售的商品更换最终用户或目的地时，仍可能需要另行批准。"
+            }
+          ]
+        },
+        {
+          "headline": "数据库厂商ClickHouse完成5亿美元E轮融资",
+          "importance": "routine",
+          "summary": "ClickHouse于12月14日宣布完成5亿美元E轮融资，由高盛另类投资旗下成长股权业务领投。公司披露本轮估值250亿美元，上一轮为150亿美元，并宣布帕洛阿尔托网络董事长兼首席执行官尼凯什·阿罗拉加入其董事会。",
+          "sources": [
+            {
+              "name": "ClickHouse｜12月14日融资公告",
+              "url": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wikimedia_Foundation_Servers-8055_13.jpg/1280px-Wikimedia_Foundation_Servers-8055_13.jpg",
+            "credit": "资料照：维基媒体基金会的服务器，非ClickHouse设备；Victorgrigas / Wikimedia Commons，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "列式数据库",
+              "type": "concept",
+              "explanation": "列式数据库将同一字段的数据集中存放，例如把所有价格放在一起。查询若只需少数几个字段，通常可以少读其他字段，因此常用来分析大批记录。"
+            },
+            {
+              "term": "E轮融资",
+              "type": "term",
+              "explanation": "E轮是创业企业融资轮次的一种命名，通常表示已历经数轮注资，不代表必然上市。这里的250亿美元是此次私人融资确定的公司估值，并非融到的钱或公开市场市值。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会与荒诞",
+      "items": [
+        {
+          "headline": "英国铁路冬季时刻表启用，盖特威克机场快线增班",
+          "summary": "英国铁路新时刻表12月13日起实行。英国交通部说，公营运营商每周增加逾2000班和逾70万个座位；盖特威克机场快线周一至周六从每小时两班增至四班，黑斯廷斯工作日新增进伦敦的快车。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "英国交通部：公营铁路运力",
+              "url": "https://www.gov.uk/government/news/over-700000-extra-train-seats-every-week-on-publicly-owned-services-from-december"
+            },
+            {
+              "name": "英国国家铁路：生效时刻表与各线路变化",
+              "url": "https://www.nationalrail.co.uk/travel-information/timetable-changes/"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Gatwick_Express_at_Victoria%2C_21_February_2026.jpg",
+            "credit": "伦敦维多利亚站的盖特威克机场快线，2026年2月资料照。hugh llewelyn 摄，维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "英国国家铁路（National Rail）",
+              "type": "org",
+              "explanation": "它汇总全英各客运公司的列车时刻、票务和出行变更。新时间表不是一家公司的计划；旅客可按实际运营商查看各线路的变化。"
+            },
+            {
+              "term": "盖特威克机场快线",
+              "type": "term",
+              "explanation": "这项客运服务连通伦敦维多利亚站与盖特威克机场。此次增加的是周一至周六的班次，机场乘客白天可约每15分钟搭乘一班。"
+            }
+          ]
+        },
+        {
+          "headline": "东帝汶把逾四万份历史资料数字化，帝力档案中心可供公众查询",
+          "summary": "联合国教科文组织12月14日公布五年项目成果：东帝汶已将逾四万份历史资料数字化，逾700名教师接受历史与和平教育培训。公众可到帝力的新档案中心查找文献、照片与证词；本国首个大学历史系预计明年1月迎来首届学生。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "联合国教科文组织：东帝汶项目成果",
+              "url": "https://www.unesco.org/en/articles/timor-leste-expands-access-its-history-advance-education-peace-and-human-rights"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Centro_Nacional_Chega%21%2C_2023_%2806%29.jpg",
+            "credit": "帝力全国记忆中心的2023年资料照，非本次发布现场。Bahnfrend 摄，维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "Centro Nacional Chega!",
+              "type": "org",
+              "explanation": "东帝汶保存和传播本国历史记录的机构。它在本项目中与联合国教科文组织合作，整理馆藏并引入新的档案和图书管理系统。"
+            },
+            {
+              "term": "接纳、真相与和解委员会（CAVR）",
+              "type": "org",
+              "explanation": "东帝汶曾设立这一委员会记录过去的人权侵害和亲历者证词。帝力档案中心向公众提供查询的资料包含委员会的部分记录。"
+            }
+          ]
+        },
+        {
+          "headline": "欧洲疾控中心报告流感病例上升，目前医院受到的影响仍有限",
+          "summary": "欧洲疾控中心12月14日说，欧盟及欧洲经济区的流感病例稳步上升，呼吸道合胞病毒病例近期也开始增加，尤其是幼儿。中心说目前对医院和死亡率的整体影响仍有限，尚难判断本季严重程度；它提醒医疗和养老机构加强防护。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "欧洲疾病预防控制中心：12月14日通报",
+              "url": "https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/ECDC_Tomtebodaskolan_2005-09-02.jpg",
+            "credit": "欧洲疾控中心在瑞典索尔纳使用过的办公地点，2005年资料照，非本次报告现场。Daniel Faensen 摄，维基共享资源，公有领域。"
+          },
+          "glossary": [
+            {
+              "term": "欧洲疾病预防控制中心（ECDC）",
+              "type": "org",
+              "explanation": "该机构汇总欧洲各国的传染病监测信息，并向成员国提供防控建议。它发布的区域通报并不等于各成员国已有相同的流行强度。"
+            },
+            {
+              "term": "呼吸道合胞病毒（RSV）",
+              "type": "term",
+              "explanation": "这种常见呼吸道病毒与引起流感的病毒不同。欧洲疾控中心这次提示，监测中的病例增多尤见于年龄较小的儿童。"
+            }
+          ]
+        },
+        {
+          "headline": "伦敦移民博物馆增聘三名理事，永久馆仍计划2028年开放",
+          "summary": "英国移民博物馆12月14日宣布任命三名理事。该馆称伦敦金融城的新址已获规划批准，1290万英镑募款目标已筹逾700万英镑；永久馆预计2028年春开放，公众可使用的面积比此前的临时馆多四成以上。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "英国移民博物馆：新理事与永久馆进度",
+              "url": "https://www.migrationmuseum.org/migration-museum-appoints-three-new-trustees-to-help-deliver-the-uks-missing-museum/"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Entrance_to_the_Migration_Museum_in_Lewisham%2C_London.jpg",
+            "credit": "伦敦刘易舍姆的原临时馆入口资料照，不是永久馆。Hanyu001（原图说明署名 Migration Museum），维基共享资源，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "英国移民博物馆",
+              "type": "org",
+              "explanation": "这家机构展出人们迁入和迁出英国的历史及个人经历。原临时馆设在伦敦刘易舍姆，永久馆拟搬至伦敦金融城。"
+            },
+            {
+              "term": "社区策展人",
+              "type": "term",
+              "explanation": "由当地居民或熟悉社区的人参与决定该怎样讲述本地故事，而非只由博物馆人员选题。移民博物馆已招募十名社区策展人，计划让他们在2027年参与创作并为新馆提供材料。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "科学与体育",
+      "items": [
+        {
+          "headline": "南加州部分海域今年逾百天刷新同期海温纪录",
+          "summary": "NASA地球观测站12月14日说，截至12月初，南加州外海部分站点今年有逾100天创下各自的同期海表温度纪录，12月9日多处海域比平均值高出5℃以上。海洋热浪叠加强化的厄尔尼诺，影响了沿岸海平面、渔业和海洋生态。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "NASA地球观测站：海温实况",
+              "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
+            }
+          ],
+          "image": {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california%E2%80%99s-coastal-waters/marineheatwave_mur_20261209.jpg?w=1152&fit=clip",
+            "credit": "12月9日海温距平图：NASA Earth Observatory／Lauren Dauphin，使用MUR项目数据"
+          },
+          "glossary": [
+            {
+              "term": "海表温度距平",
+              "type": "term",
+              "explanation": "把某一天的实测海温减去同一地点、同一时段的历史平均值，就是距平。比常年高5℃说的是多出来的温度，不是该处海水的实际温度。"
+            },
+            {
+              "term": "海水热膨胀",
+              "type": "term",
+              "explanation": "同样质量的海水变暖后会占据更大体积，所以即使没有额外的水流进来，海面也可以升高。沿岸碰上高潮位或风暴潮时，这一点会抬高积水和侵蚀风险。"
+            }
+          ]
+        },
+        {
+          "headline": "望远镜首次在土卫六大气中确认甲亚胺",
+          "summary": "美国国家射电天文台12月14日说，加州理工学院领衔的团队用智利ALMA阵列首次在土卫六大气中确认甲亚胺。它可能参与与生命起源有关的化学反应，但本次并未发现氨基酸或生命。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "美国国家射电天文台原始新闻稿",
+              "url": "https://www.newswise.com/articles/home-chevron-right-news-chevron-right-news-release-december-14-2026-at-12-00-pm-est-stepping-stone-to-amino-acids-discovered-on-titan/?ad2f=1&aid=860381"
+            },
+            {
+              "name": "研究团队：论文预印本",
+              "url": "https://arxiv.org/abs/2611.19063"
+            }
+          ],
+          "image": {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia14/pia14630/PIA14630.jpg",
+            "credit": "卡西尼号2012年拍摄的土卫六资料图：NASA／JPL-Caltech／Space Science Institute"
+          },
+          "glossary": [
+            {
+              "term": "土卫六",
+              "type": "term",
+              "explanation": "土卫六又叫泰坦，是土星最大的卫星，拥有浓厚的大气。卡西尼号曾侦测到大气中有许多有机分子，但未能确认其中一些的精确身份。"
+            },
+            {
+              "term": "分子转动光谱",
+              "type": "term",
+              "explanation": "分子在不同转动能级之间切换时，会在特定频率发出或吸收辐射。天文学家可以拿望远镜测得的谱线与实验室记录比对，识别远处的气体成分。"
+            }
+          ]
+        },
+        {
+          "headline": "杭州羽球总决赛中国队三金两银，主要国际赛告别21分制",
+          "summary": "世界羽联总决赛12月13日在杭州收官，王祉怡以21比19、21比7击败陈雨菲，中国队还拿下女双与混双冠军。按新规，国际赛事从2027年1月4日起采用三局两胜、每局15分制。",
+          "importance": "notable",
+          "sources": [
+            {
+              "name": "国家体育总局：总决赛赛果",
+              "url": "https://www.sport.gov.cn/n20001280/n20067662/n20067613/c30236154/content.html"
+            },
+            {
+              "name": "国家体育总局：新赛制生效时间",
+              "url": "https://www.sport.gov.cn/n20001280/n20067662/n20067613/c30236306/content.html"
+            },
+            {
+              "name": "欧洲羽联：成员协会表决通过的新计分制",
+              "url": "https://cms-prod.badmintoneurope.com/en/web/guest/w/new-scoring-system-3-x-15"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Shuttlecock_on_a_badminton_court.jpg/1280px-Shuttlecock_on_a_badminton_court.jpg",
+            "credit": "羽球场地资料图，非杭州赛事现场：Syed Ahmad Fathi／Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；原图说明：https://commons.wikimedia.org/wiki/File:Shuttlecock_on_a_badminton_court.jpg"
+          },
+          "glossary": [
+            {
+              "term": "世界巡回赛总决赛",
+              "type": "term",
+              "explanation": "这是世界羽联巡回赛的年度收官站，不是按国家组队的团体世锦赛。参赛名额由赛季表现决定，分别争夺两个单打和三个双打项目的冠军。"
+            },
+            {
+              "term": "三局两胜15分制",
+              "type": "term",
+              "explanation": "先赢两局就赢下整场比赛，每局的基本目标由21分降到15分。打到14平后通常要领先两分才算赢该局；若来到20平，则先拿到第21分的一方胜出。"
+            }
+          ]
+        },
+        {
+          "headline": "哈萨克斯坦签署《阿尔忒弥斯协定》，成为第79个参与国",
+          "summary": "NASA称，哈萨克斯坦12月13日在迈阿密海滩G20会场侧边签署《阿尔忒弥斯协定》，成为第79个签署国，也是2026年第20个新加入的国家。协定提供和平、透明的太空探索合作原则；签署并不等于哈萨克斯坦已获得登月任务名额。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "NASA：哈萨克斯坦签署原公告",
+              "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+            },
+            {
+              "name": "NASA：协定原则及各参与国",
+              "url": "https://www.nasa.gov/artemis-accords/"
+            }
+          ],
+          "image": {
+            "url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg?w=1024",
+            "credit": "签署后的美哈会谈：NASA／Joel Kowsky"
+          },
+          "glossary": [
+            {
+              "term": "《阿尔忒弥斯协定》",
+              "type": "term",
+              "explanation": "美国与七个初始伙伴在2020年推出的一套太空合作原则，涉及公开科研数据、减少相互干扰等。它不是一份分配飞行席位的项目合同，个别合作仍要另谈。"
+            },
+            {
+              "term": "拜科努尔航天发射场",
+              "type": "term",
+              "explanation": "这座发射场位于哈萨克斯坦，长期用于发射载人飞船。美国航天员自1995年起曾从这里搭乘俄方飞船升空，因此这次签字并不是两国第一次在航天领域发生联系。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "影视与明星",
+      "items": [
+        {
+          "headline": "圣丹斯公布65部短片，匡灵秀参与编剧的《作家对谈》入选",
+          "summary": "圣丹斯电影节12月14日公布65部短片，广州出生的小说家匡灵秀参与编剧的《作家对谈》（暂译）将举行世界首映。周雨歌的纪录短片《华人女子》（暂译）也入选，借档案和一株古银杏追索早期华人移民史。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "圣丹斯电影节：短片完整名单",
+              "url": "https://www.sundance.org/blogs/2027-sundance-film-festival-announces-short-film-program-for-its-first-edition-in-boulder-colorado/"
+            },
+            {
+              "name": "短片制作方：编剧名单",
+              "url": "https://www.booktalkfilm.com/cast-crew"
+            },
+            {
+              "name": "瓜达拉哈拉国际书展：匡灵秀背景",
+              "url": "https://www.fil.com.mx/prensa/boletin.asp?id=3440&ids=1"
+            },
+            {
+              "name": "导演周雨歌：作品与档案说明",
+              "url": "https://yugezhou.com/the-chinese-lady"
+            },
+            {
+              "name": "维基共享资源：原图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Rf_kuang_2023_5.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Rf_kuang_2023_5.jpg",
+            "credit": "资料图：匡灵秀2023年在大英图书馆，非本届电影节现场；The British Library／维基共享资源，CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "term",
+              "term": "圣丹斯电影节",
+              "explanation": "这是圣丹斯学会组织的独立电影节，兼设长片、短片和剧集展映。2027年是电影节迁往科罗拉多州博尔德后的第一届，日期为1月21日至31日。"
+            },
+            {
+              "type": "person",
+              "term": "匡灵秀",
+              "explanation": "她是出生于广州的小说家，英文名R.F. Kuang。在《作家对谈》中，她与导演格蕾丝·桑尼·孙共同署名编剧，故事围绕文学偶像与仰慕她的年轻写作者碰面展开。"
+            }
+          ]
+        },
+        {
+          "headline": "乐元素《白银之城》全球同步上线，结合城市探案与动作战斗",
+          "summary": "12月14日，乐元素自研的《白银之城》在PC、PS5、iOS及安卓上线，玩家在一座具有维多利亚时代风格的虚构城市收集线索、推理和战斗。发行方称上线前预约超过3500万，这不是活跃用户数。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Elementa：全球上线公告",
+              "url": "https://www.gamespress.com/zh-CN/Silver-Palace-Officially-Launches-Today"
+            },
+            {
+              "name": "哔哩哔哩游戏：国内介绍及入口",
+              "url": "https://app.biligame.com/page/detail_share.html?id=108090&sourceFrom=23006"
+            },
+            {
+              "name": "乐元素《白银之城》官服公告",
+              "url": "https://www.taptap.cn/moment/880178663713145952"
+            },
+            {
+              "name": "维基共享资源：原图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Cheapside%2C_London%2C_England-LCCN2002696937.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Cheapside%2C_London%2C_England-LCCN2002696937.jpg",
+            "credit": "资料图：约1890至1900年伦敦齐普赛德街景，不是游戏画面；Detroit Publishing Co.／美国国会图书馆，经维基共享资源，公有领域。"
+          },
+          "glossary": [
+            {
+              "type": "term",
+              "term": "开放世界动作角色扮演",
+              "explanation": "玩家可以在比较开放的地图上探索，而不只是沿着固定关卡前进。《白银之城》将探索、线索调查和即时战斗放在同一座城市。"
+            },
+            {
+              "type": "term",
+              "term": "预约量",
+              "explanation": "游戏公司在开服前用预约量统计报名接收消息或预约下载的规模。这个数字不能当作开服后实际下载或活跃玩家规模。"
+            }
+          ]
+        },
+        {
+          "headline": "《冰汽时代2》最后一个剧情扩展《涌动》上线",
+          "summary": "波兰开发商11 bit studios于12月14日推出《冰汽时代2》最后一个剧情扩展《涌动》（暂译），新故事发生在冰封的特斯拉谷。工作室说，此后将以小型修复和改良为主。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "11 bit studios：Steam本体动态及后续计划",
+              "url": "https://store.steampowered.com/app/1601580/Frostpunk_2/?curator_clanid=33526&l=english"
+            },
+            {
+              "name": "开发商Steam扩展内容页",
+              "url": "https://store.steampowered.com/app/4124760/Frostpunk_2_The_Surge/"
+            },
+            {
+              "name": "维基共享资源：原图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Tesla-coil-discharge.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Tesla-coil-discharge.jpg",
+            "credit": "资料图：2006年英国Teslathon活动上的特斯拉线圈放电，非游戏画面；Caroline Tresman摄，Iantresman上传／维基共享资源，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "term",
+              "term": "剧情扩展（DLC）",
+              "explanation": "DLC是依赖本体运行的下载内容，也可能单独销售。这个扩展新增由故事推动的特斯拉谷场景，不是独立续作。"
+            },
+            {
+              "type": "term",
+              "term": "城市生存经营",
+              "explanation": "这种游戏不只让人扩张城市，还要求优先照顾居民在极端环境中的生存需要。《冰汽时代2》的城市还存在诉求不同的派系，决定如何用资源也会牵涉不同群体。"
+            }
+          ]
+        },
+        {
+          "headline": "奈飞释出意大利惊悚片《无面人》预告，定于1月6日上线",
+          "summary": "奈飞12月14日释出意大利电影《无面人》（暂译）预告，埃多阿尔多·莱奥饰演早已退出警界的卧底，有命案发生后，他成了嫌疑人，女儿则是可能帮他洗清嫌疑的证人。影片定于2027年1月6日上线。",
+          "importance": "routine",
+          "sources": [
+            {
+              "name": "Netflix：预告、剧情与发行日期",
+              "url": "https://about.netflix.com/en/news/the-official-trailer-of-faceless-the-new-action-film-starring-edoardo-leo-coming-on-january-6-only-on-netflix"
+            },
+            {
+              "name": "Netflix：影片页面",
+              "url": "https://www.netflix.com/title/81906584"
+            },
+            {
+              "name": "维基共享资源：原图及授权",
+              "url": "https://commons.wikimedia.org/wiki/File:Edoardo_leo_%2814570507223%29.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Edoardo_leo_%2814570507223%29.jpg",
+            "credit": "资料图：2014年的埃多阿尔多·莱奥，非电影剧照；Pietro（PIOTRPANZ）／维基共享资源，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "type": "person",
+              "term": "埃多阿尔多·莱奥",
+              "explanation": "他是意大利演员和编剧，在片中扮演加布里埃莱·科斯塔。他也是奈飞片方列出的电影编剧之一。"
+            },
+            {
+              "type": "person",
+              "term": "法比奥·瓜廖内",
+              "explanation": "他是这部意大利动作惊悚片的导演，同时参与故事创作与编剧。作品由意大利制作公司Colorado Film制作，再由奈飞独家上线。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与作家",
+      "items": [
+        {
+          "headline": "莫言、刘震云和东西在人大谈手稿与AI写作",
+          "summary": "中国人民大学12月12日展出百位作家的200余件手稿，三位作家随后对谈。莫言谈的是作品怎样保留个人的生活经验，刘震云则说手稿比电子文档更容易让人看见作者犯错和修改的痕迹。",
+          "sources": [
+            {
+              "name": "中国新闻网报道（中国人民大学转载）",
+              "url": "https://news.ruc.edu.cn/2132283637646962689.html"
+            },
+            {
+              "name": "人民大学转载的展览报道",
+              "url": "https://news.ruc.edu.cn/2132021841585451009.html"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Mo_Yan_1_2012.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mo_Yan_1_2012.jpg/960px-Mo_Yan_1_2012.jpg",
+            "credit": "莫言2012年资料照，非人大活动现场：Bengt Nyman／维基共享资源，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "作家手稿",
+              "type": "term",
+              "explanation": "手稿不一定是整齐的定稿，也可能保留删改甚至原句旁边的备选写法。会上刘震云谈的正是这类痕迹的价值。"
+            },
+            {
+              "term": "两块砖公益基金",
+              "type": "org",
+              "explanation": "该基金与莫言共同发起了这项手稿展。按已公布计划，展品巡展结束后将拍卖，所得用于帮助孤独症儿童及家庭。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "木匠为什么放下那只碗？山本晋也出版第一部小说",
+          "summary": "山本晋也的《指向月亮》（暂译）12月14日在日本出版：叙述者用录像和AI整理木碗的做法，却解释不了师傅为何把测量结果相同的两只碗中的一只放到一边。作者披露写作与修订曾用Claude辅助。",
+          "sources": [
+            {
+              "name": "作者所属公司公告",
+              "url": "https://prtimes.jp/main/html/rd/p/000000134.000142960.html"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Bowl_turning.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Bowl_turning.jpg/960px-Bowl_turning.jpg",
+            "credit": "木碗在旋床上加工的资料图，非书中人物：Grwoodturning／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "木地师",
+              "type": "term",
+              "explanation": "日本以木材制作碗、盘等木胎的工匠。小说里的木地师使用旋床，让木坯转动，再手持工具切削。"
+            },
+            {
+              "term": "默会知识",
+              "type": "concept",
+              "explanation": "熟练者会做、会判断，却不一定能把判断完整说成几条规则。例如工匠能辨出两只木碗有别，但不能仅靠记录尺寸来说明差别。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "詹姆斯·帕特森与亚当·哈姆迪的《私人侦探：摩纳哥》在美国发行",
+          "summary": "Little, Brown于12月14日在美国发行《私人侦探：摩纳哥》（暂译）。这部曾于2024年在英国出版的小说，把私人调查员杰克·摩根带到蒙特卡洛。",
+          "sources": [
+            {
+              "name": "美国版出版社",
+              "url": "https://www.hachettebookgroup.com/titles/james-patterson/private-monaco/9780316600200/"
+            },
+            {
+              "name": "英国版出版社",
+              "url": "https://www.penguin.co.uk/books/457292/private-monaco-by-hamdy-james-patterson-and-adam/9781804946190"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Port_Hercules%2C_Monaco.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Port_Hercules%2C_Monaco.jpg/960px-Port_Hercules%2C_Monaco.jpg",
+            "credit": "摩纳哥赫库勒港资料照，非书封：Uhooep／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "Private系列",
+              "type": "term",
+              "explanation": "这是以杰克·摩根和他经营的私人调查机构为中心的系列小说。摩纳哥这一册最先在英国发行，这次的新进展是美国版出版。"
+            },
+            {
+              "term": "亚当·哈姆迪",
+              "type": "person",
+              "explanation": "哈姆迪是英国小说家和编剧。他与帕特森共同署名这部作品。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "博尔哈·塞古拉获瓦伦西亚Lletraferit小说奖",
+          "summary": "瓦伦西亚12月11日公布第九届Lletraferit小说奖，博尔哈·塞古拉凭写一个家族与当地社会变迁的《三只眼的眼睑》（暂译）获奖。主办方随后公布，青少年小说奖由本哈明·马丁内斯获得。",
+          "sources": [
+            {
+              "name": "奖项共同主办方Lletraferit",
+              "url": "https://lletraferit.com/jorn-a-jorn/borja-segura-guanya-el-ix-premi-lletraferit-amb-la-novella-parpella-de-tres-ulls/"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:Centre_cultural_la_Benefic%C3%A8ncia_de_Val%C3%A8ncia.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Centre_cultural_la_Benefic%C3%A8ncia_de_Val%C3%A8ncia.jpg/960px-Centre_cultural_la_Benefic%C3%A8ncia_de_Val%C3%A8ncia.jpg",
+            "credit": "颁奖地点瓦伦西亚慈善文化中心资料照，非当晚现场：Joanbanjo／维基共享资源，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "Lletraferit小说奖",
+              "type": "award",
+              "explanation": "该奖由当地杂志和Llibres de la Drassana出版社合办。小说奖与面向年轻读者的Diafebus奖是不同奖项。"
+            },
+            {
+              "term": "博尔哈·塞古拉",
+              "type": "person",
+              "explanation": "他是记者、作家，也是中学哲学教师。此前已有西班牙语小说出版，这一获奖作以瓦伦西亚语写成。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "卡尼萨莱斯在马略卡同时获两种语言的插画童书奖",
+          "summary": "马略卡文学创作奖12月12日在比尼萨莱姆颁发，哈罗德·希门尼斯·卡尼萨莱斯获加泰罗尼亚语和西班牙语两个插画童书奖。叙事奖由玛丽亚·德尔卡门·罗维拉与卡洛斯·安德烈斯·哈拉米略分别获得。",
+          "sources": [
+            {
+              "name": "马略卡岛议会新闻索引",
+              "url": "https://www.conselldemallorca.es/es/noticias"
+            },
+            {
+              "name": "当地报道及分语种名单",
+              "url": "https://www.ultimahora.es/noticias/cultura/2026/12/12/2768405/premis-mallorca-baten-record-participacion-773-obras-literarias-coronan-canizales-por-partida-doble.html"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:CanLloren%C3%A7Villalonga.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/CanLloren%C3%A7Villalonga.jpg/960px-CanLloren%C3%A7Villalonga.jpg",
+            "credit": "比尼萨莱姆洛伦斯·比利亚隆加故居资料照，非颁奖现场：Joan Gené／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "马略卡文学创作奖",
+              "type": "award",
+              "explanation": "由马略卡岛议会颁发。2026年的文学奖按加泰罗尼亚语和西班牙语分别评选，不能把双语奖写成同一类别并列。"
+            },
+            {
+              "term": "比尼萨莱姆",
+              "type": "term",
+              "explanation": "这座小镇位于西班牙马略卡岛内陆。颁奖礼所在的故居以曾在此生活的马略卡作家洛伦斯·比利亚隆加命名。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "前田理容在《二十世纪的岔路》中写生活里的小尴尬",
+          "summary": "前田理容的随笔集《二十世纪的岔路》（暂译）12月14日在日本发售。这个写自由律俳句的作者把别人的手表、拥挤的电车等不起眼的小事写进随笔。",
+          "sources": [
+            {
+              "name": "出版社发售公告",
+              "url": "https://prtimes.jp/main/html/rd/p/000000657.000046294.html"
+            },
+            {
+              "name": "Parade Books书目",
+              "url": "https://books.parade.co.jp/category/genre02/978-4-434-38876-7.html"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:On_a_JR_commuter_train_in_Tokyo.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/On_a_JR_commuter_train_in_Tokyo.jpg/960px-On_a_JR_commuter_train_in_Tokyo.jpg",
+            "credit": "东京通勤电车资料照，非书中情景：Dquai／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "自由律俳句",
+              "type": "term",
+              "explanation": "这是不强求传统五七五节奏的俳句写法，也可以突破季语惯例。本书作者平时写这种短诗，但这本书收的是随笔。"
+            },
+            {
+              "term": "前田理容",
+              "type": "person",
+              "explanation": "这是作者使用的笔名，他出生于京都。本书之前已出版其他随笔，也为日本文学杂志《文学界》撰稿。"
+            }
+          ],
+          "importance": "routine"
+        },
+        {
+          "headline": "麻希一树写女子学院的手铃社团",
+          "summary": "麻希一树的《清鸠女子学院手铃部：奏出自己的声音》（暂译）定于12月15日在日本上市。一个初一女生被手铃声吸引而入社，却夹在朋友间的争执和社团里不同年级学生的冲突之间。",
+          "sources": [
+            {
+              "name": "JTB Publishing发售公告",
+              "url": "https://prtimes.jp/main/html/rd/p/000000679.000024732.html"
+            },
+            {
+              "name": "JTB Publishing作品书目",
+              "url": "https://books.jtbpublishing.co.jp/book/60001-202612710570-000/"
+            },
+            {
+              "name": "维基共享资源：原图与许可",
+              "url": "https://commons.wikimedia.org/wiki/File:IMG_HandBell.jpg"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/IMG_HandBell.jpg/960px-IMG_HandBell.jpg",
+            "credit": "一组演奏手铃资料照，非小说插图：Ani Momjian／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "glossary": [
+            {
+              "term": "手铃合奏",
+              "type": "term",
+              "explanation": "演奏者手里的铃各有固定音高，往往一人只负责若干音。要让一条旋律连起来，得依靠不同的人按时接上各自的音。"
+            },
+            {
+              "term": "社团前辈",
+              "type": "concept",
+              "explanation": "日本校园里的先辈、后辈称谓与年级或入社时间有关。新生进入社团后，既要学演奏，也要和较早加入的同学建立合作关系。"
+            }
+          ],
+          "importance": "routine"
+        }
+      ]
+    },
+    {
+      "name": "美女与野兽",
+      "gallery": [
+        {
+          "kind": "person",
+          "caption": "英国演员琼·柯林斯走上2026年戛纳电影节开幕红毯。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Joan_Collins_at_the_2026_Cannes_Film_Festival.jpg/960px-Joan_Collins_at_the_2026_Cannes_Film_Festival.jpg",
+            "credit": "2026年戛纳开幕红毯：Gabriel Hutchinson／WikiPortraits／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:Joan_Collins_at_the_2026_Cannes_Film_Festival.jpg"
+          }
+        },
+        {
+          "kind": "person",
+          "caption": "卡梅莉娅·乔丹在2026年戛纳电影节。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Cam%C3%A9lia_Jordan-69977.jpg/960px-Cam%C3%A9lia_Jordan-69977.jpg",
+            "credit": "2026年戛纳电影节照片：Harald Krichel／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:Cam%C3%A9lia_Jordan-69977.jpg"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "丹麦锡尔克堡的一只欧亚水獭。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Eurasian_otter.1.JPG/960px-Eurasian_otter.1.JPG",
+            "credit": "丹麦锡尔克堡，欧亚水獭：Erik Christensen／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:Eurasian_otter.1.JPG"
+          }
+        },
+        {
+          "kind": "animal",
+          "caption": "美国路易维尔动物园的一只雪鸮。",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/SnowyOwl01.jpg/960px-SnowyOwl01.jpg",
+            "credit": "路易维尔动物园雪鸮：Ltshears／维基共享资源，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。"
+          },
+          "source": {
+            "name": "维基共享资源：原图与许可",
+            "url": "https://commons.wikimedia.org/wiki/File:SnowyOwl01.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "天涯海角",
+      "place": {
+        "name": "墨西哥城｜十二月的花摊、果茶与借宿歌",
+        "paragraphs": [
+          "墨西哥城过十二月，往往从买东西开始。牙买加市场一年到头卖花，临近圣诞，节令摊位多了成排的一品红，也就是当地人说的 nochebuena。同一个词也指平安夜。买花的人把盆栽带回家；走到索诺拉市场，想找的又成了聚会用的彩色皮纳塔。城里的市场各有分工，买花和挑皮纳塔不一定要到同一个市场。",
+          "一些社区从十二月十六日起举行传统的 posadas，直到平安夜。名字有借宿的意思，歌也分里外两组：门外唱求宿，门内唱回应。进门后可以分一杯热果饮，锅里常见番石榴、甘蔗段和墨西哥山楂；也有加罗望子或干梅子的做法，不同家庭不必照同一张方子。节令摊上成筐的小果子，最后就出现在邻居家的杯子里。孩子们期待打破装了糖果的皮纳塔；墨西哥城的节庆介绍也记载了用陶罐做的传统版本。",
+          "社区聚会之外，科约阿坎、圣安赫尔和历史中心的剧场、广场还会安排 pastorelas，以戏剧演绎往伯利恒去的故事。剧场演出有节目单，巷子里的借宿歌则是邻里聚会的一部分，两者不是一回事。聚会方式也会因家庭和街区而异。"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Flower_Market_Scene_-_Mercado_de_Jamaica_-_Mexico_City_-_Mexico_-_01_%2838784286262%29.jpg/960px-Flower_Market_Scene_-_Mercado_de_Jamaica_-_Mexico_City_-_Mexico_-_01_%2838784286262%29.jpg",
+            "credit": "墨西哥城牙买加市场花摊资料照，非今年节庆现场：Adam Jones／维基共享资源，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）。 资料：墨西哥城官网 https://mexicocity.cdmx.gob.mx/capital-nocturna/festivales-y-celebraciones/ ；当季市场走访 https://www.infobae.com/mexico/2026/12/10/donde-comprar-todo-para-las-posadas-guia-de-mercados-y-precios-en-cdmx/ 。 墨西哥农业部：家庭借宿歌和果饮 https://www.gob.mx/agricultura/es/articulos/las-posadas-mexicanas?tab= 。",
+            "caption": "墨西哥城牙买加市场的花摊。"
+          }
+        ]
+      }
+    }
+  ]
+}
